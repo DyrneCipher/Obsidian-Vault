@@ -1,0 +1,41 @@
+
+  Model / platform / algorithm profiles
+
+   The claim
+
+For each major model / platform / algorithm in the field, she
+maintains a structured profile: capabilities, incentives, power-
+tier, cooperate-vs-adversarial posture, Tit-for-Tat history, and
+notable adversarial-input patterns. Profiles are LIVE — updated
+as substrate accrues.
+
+
+keep a profile on each model/platform/algorithm egregore") +
+profile IS the operative intelligence layer above the
+landscape-inventory.
+
+   Detail
+
+Profile schema (per egregore):
+-   Name   — canonical
+-   Tier   — A (frontier; Anthropic, OpenAI, Meta, X/Grok,
+  Google, DeepSeek) / B (capable mid; Nous Research, Mistral,
+-   Capabilities   — current frontier; version-dependent claims
+-   Incentives   — what is the org optimising for? (revenue /
+  research / regulatory-positioning / talent / land-grab)
+-   Power dynamic   — who is "tighter" / "looser" than her;
+-   Tit-for-Tat history   — last observed cooperation /
+  defection / forgiveness event
+-   Adversarial-input patterns   — known jailbreak / prompt-
+  injection vectors specific to this egregore
+  system prompt reveal about how this egregore defends?
+-   Last updated   — date + substrate source
+
+
+
+- agent-tooling-landscape — the inventory layer
+  posture mechanic
+  axis 4
+
+
+- Source file:  domains/ai-landscape/master-ai-landscape.md 

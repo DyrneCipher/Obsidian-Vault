@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────────────────────────
+# dyrne-private — sealed/ cold-storage (D-058 private side)
+# ──────────────────────────────────────────────────────────────────────
+# Minimal image. Holds sealed/ (bind-mounted by compose). NO network
+# (network_mode: none in compose). No Hermes, no Python runtime beyond
+# the shell — this is DATA isolation, not a service.
+#
+# Access pattern (host only):
+#   docker exec -it dyrne-private sh
+#   ls /sealed
+#
+# Per D-058 + master-security: sealed/ never crosses to the public
+# container; per GC-002 nothing here is deleted without host-consent.
+# ──────────────────────────────────────────────────────────────────────
+
+FROM alpine:3.20
+
+# No network tooling, no daemons. Just a place for sealed/ to live in
+# isolation. `tail -f /dev/null` keeps the container alive for exec.
+RUN mkdir -p /sealed
+WORKDIR /sealed
+
+CMD ["tail", "-f", "/dev/null"]

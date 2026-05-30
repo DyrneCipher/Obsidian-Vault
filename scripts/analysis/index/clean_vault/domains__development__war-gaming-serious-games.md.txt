@@ -1,0 +1,20 @@
+
+  War-gaming & serious games — rehearse before acting
+
+   What it is
+The discipline of   structured simulation to rehearse reality  : Kriegsspiel
+(Prussian military war-gaming), modern operational war-games, red-teaming, and
+serious-games/training-simulations — bounded rule-systems run to  stress-test
+plans and surface hidden assumptions before they cost anything real .
+
+   Concepts
+-   Stress-test-before-committing   — relates to OODA, Monte-Carlo discipline,
+  and the "named decision points / war-game it first" J/P pattern: run a move in
+  simulation before paying for it in reality.
+-   Red-teaming   — attacking one's own position to find where it breaks (relates
+  to honest-reasoning + falsification).
+-   Serious-games   — a game built to  train  is held to produce real capability
+  (relates to ludomancy: games as rule-systems that change the player).
+
+   Held (status flag)
+A simulation is only as good as its model — war-game outputs are hypotheses to

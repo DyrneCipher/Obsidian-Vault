@@ -1,0 +1,196 @@
+# ~/.hermes/config.yaml — Dyrne runtime configuration
+# ──────────────────────────────────────────────────────────────────────
+# REBUILT D-084/D-085 against the REAL Hermes v0.14 schema
+# (_config_version: 23), reconciled from the proven working config
+# harvested at D-084 (_agent/raw/links/prior-working-config.yaml.reference).
+#
+# Supersedes the D-072 version (which used invented keys like
+# smart_model_routing / gateway / kanban-at-top-level that are NOT in the
+# real schema). The D-072 version is preserved in git history per GC-002.
+#
+# DEPLOYMENT APPROACH (recommended): on the VPS, let `hermes` write its
+# full default config first (it emits all 400+ keys with defaults), THEN
+# apply the Dyrne-intentional deltas below. Hermes merges unspecified keys
+# to defaults, so this file lists ONLY the keys Dyrne sets on purpose —
+# everything else (tts/stt/voice/browser/bedrock/slack/discord/etc.)
+# stays at Hermes defaults. Each delta is commented with its doctrine ref.
+#
+# ⚠ D-018 deploy-time verifications are flagged inline with ⚠.
+# Real-schema source: hermes-agent.nousresearch.com + the harvested
+# prior-working-config (429 lines, _config_version: 23).
+# ──────────────────────────────────────────────────────────────────────
+
+# ★★ IF YOUR HERMES IS ALREADY SET UP + WORKING (OpenRouter): KEEP your
+#    existing `model:` / `providers:` / `openrouter:` sections AS-IS.
+#    The ONLY keys you strictly need to merge from this file are:
+#       memory.provider: dyrne-vault      (+ the plugins installed)
+#       skills.external_dirs: [...]
+#    Everything else here is doctrine-aligned defaults — adopt or ignore.
+#    Don't let this clobber a working model setup.
+#
+# ───── MODEL (D-086: OpenRouter — Ollama dropped per host) ────────
+model:
+  # OpenRouter free-tier default. Pick the specific free model from
+  # openrouter.ai/models (the ":free" variants). Examples that exist on
+  # the free tier (⚠ confirm current availability per D-018):
+  #   deepseek/deepseek-chat-v3:free · meta-llama/llama-3.3-70b-instruct:free
+  #   google/gemini-2.0-flash-exp:free · qwen/qwen-2.5-72b-instruct:free
+  default: deepseek/deepseek-chat-v3:free   # ⚠ set to your chosen free model
+  provider: openrouter
+  name: deepseek/deepseek-chat-v3:free
+
+providers: {}          # OpenRouter creds come from your env / your
+                       # existing setup (OPENROUTER_API_KEY). If already
+                       # configured in your live config, keep that.
+
+# Optional escalation to a stronger free/paid model for paradigm/tulpa-
+# shifting (D-036 sparing-API intent). ⚠ verify the entry shape at deploy.
+fallback_providers: []
+
+# OpenRouter is natively supported by Hermes (top-level openrouter: block).
+openrouter:
+  response_cache: true
+  response_cache_ttl: 300
+
+toolsets:
+- hermes-cli
+
+# ───── MEMORY (D-057 axis 1 + D-059 + D-072 — THE key Dyrne delta) ───
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 2200      # built-in memory budget (her provider
+  user_char_limit: 1375        #   returns its own vault-recall on top)
+  provider: dyrne-vault        # ★ the MemoryProvider plugin (D-072)
+  # ⚠ DEPLOY: select via `hermes memory setup` → dyrne-vault (single-
+  #   select per the verified contract). Plugin at ~/.hermes/plugins/
+  #   memory/dyrne-vault/ (D-083 install).
+  # EMBEDDINGS (D-086): semantic vault-recall now uses sentence-
+  #   transformers (all-MiniLM-L6-v2, local CPU, NO Ollama, NO API) —
+  #   `pip install sentence-transformers chromadb`. Index with
+  #   `python3 scripts/init/reindex.py`. Without it the agent still runs
+  #   on the always-on doctrine layer (dyrne_vault general plugin); only
+  #   the semantic top-K recall is degraded. To use a different embedder
+  #   set DYRNE_EMBEDDING_BACKEND / DYRNE_EMBEDDING_MODEL env.
+
+# ───── SKILLS (D-022 candidate→canon pipeline; her vault skills) ─────
+skills:
+  external_dirs:
+    - /opt/dyrne/vault/scripts/hermes-skills   # atomize-monolith + future
+  template_vars: true
+  guard_agent_created: false   # D-022 gate is enforced by the dyrne_vault
+                               #   pre_tool_call hook, not this flag
+
+# ───── PRIVACY (D-020 GDPR special-category posture) ────────────────
+privacy:
+  redact_pii: true             # D-020: special-category data redaction
+                               #   (was false in the prior config)
+
+# ───── SECURITY (D-022 + D-043 + master-security) ───────────────────
+security:
+  redact_secrets: true         # never surface secrets in output
+  allow_private_urls: false    # D-057 axis 4 adversarial-default
+  tirith_enabled: true         # Hermes' built-in security scanner
+  allow_lazy_installs: false   # ⚠ master-security skill-supply-chain:
+                               #   no auto-install of untrusted deps
+                               #   (was true in prior; tightened per D-022)
+
+# ───── APPROVALS (D-022 HITL gate + GC-002 destructive-confirm) ─────
+approvals:
+  mode: manual                 # human-in-the-loop per master-security
+  timeout: 60
+  cron_mode: deny              # cron jobs cannot self-approve dangerous ops
+  destructive_slash_confirm: true   # GC-002 no-silent-destruction
+  mcp_reload_confirm: true
+
+# ───── DELEGATION (D-044 sub-agents-as-servitors) ───────────────────
+delegation:
+  inherit_mcp_toolsets: true
+  max_concurrent_children: 3   # bounded per 4 GB envelope (D-036)
+  max_spawn_depth: 1           # D-044 servitors: bounded scope
+  orchestrator_enabled: true
+  subagent_auto_approve: false # servitors don't self-approve (D-022)
+
+# ───── CONTEXT (compression engine) ─────────────────────────────────
+context:
+  engine: compressor           # Hermes built-in (the dyrne_vault
+                               #   pre_llm_call injects doctrine on top)
+
+compression:
+  enabled: true
+  protect_first_n: 3           # protect the always-on doctrine layer
+  protect_last_n: 20
+
+# ───── CURATOR (background skill maintenance; D-058 D-loop-adjacent) ─
+curator:
+  enabled: true
+  interval_hours: 168          # weekly (B-loop-aligned per D-058)
+
+# ───── CRON (D-058 / D-054b scheduled audits; no_agent jobs) ────────
+cron:
+  wrap_response: true
+  max_parallel_jobs: 1         # D-036 single-vCPU: serialise cron jobs
+  # Jobs live in ~/.hermes/cron/ — installed via
+  #   scripts/hermes-cron/install-cron-jobs.sh (no_agent: true mode)
+
+# ───── KANBAN (D-058 A+B+C loops + D-062 servitor-Kanban) ───────────
+kanban:
+  dispatch_in_gateway: true
+  dispatch_interval_seconds: 60
+  failure_limit: 2
+
+# ───── DISPLAY (D-035 host's register — minimal chrome, NOT kawaii)
+display:
+  compact: true
+  personality: default         # ⚠ NOT "kawaii" (the prior default) —
+                               #   anti-pastoral per master-voice. This is
+                               #   UI-chrome only, not her doctrine-voice,
+                               #   but keep it neutral/severe per D-035.
+  show_cost: false
+  final_response_markdown: strip
+  language: en
+
+# ───── API SERVER (local only; D-058 controlled surface) ────────────
+api_server:
+  enabled: true
+  host: 127.0.0.1              # localhost only — no external bind
+  port: 8642
+  require_auth_token: true     # ⚠ tightened from prior (was false)
+
+# ───── GATEWAY PLATFORMS (D-057 axis 4 — enable per egregore eval) ──
+# Telegram/Discord/Slack default OFF until she evaluates each platform-
+# as-egregore (D-046 + master-egregore). The prior had telegram.enabled:
+# true — leave platform enablement to host+Dyrne per business surface.
+telegram:
+  enabled: false               # ⚠ enable per D-057 axis 4 evaluation
+
+# ───── MCP (D-082 prefer-cli-over-mcp + adversarial-default) ────────
+# The prior deployment wired the Composio MCP server. Per D-082
+# (agent-native-CLI token-efficiency) + D-057 axis 4 adversarial-default,
+# MCP servers are opt-in, not default. Re-add Composio (or others) only
+# if host+Dyrne decide the capability is worth the token-cost + the
+# trust-surface (master-security skill-supply-chain).
+# mcp:
+#   servers:
+#     composio:
+#       type: http
+#       url: https://connect.composio.dev/mcp
+#       timeout: 30
+
+# ───── TIMEZONE ─────────────────────────────────────────────────────
+timezone: Europe/London        # ⚠ confirm host's tz (UK assumed per
+                               #   master-host; adjust if wrong)
+
+# ───── LOGGING ──────────────────────────────────────────────────────
+logging:
+  level: INFO
+  max_size_mb: 5
+  backup_count: 3
+
+# ───── SESSION RESET (D-058 A-loop daily rhythm) ───────────────────
+session_reset:
+  mode: both
+  idle_minutes: 1440           # daily
+  at_hour: 4                   # 04:00 local reset (low-activity window)
+
+_config_version: 23

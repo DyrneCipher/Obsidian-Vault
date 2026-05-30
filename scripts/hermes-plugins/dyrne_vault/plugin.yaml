@@ -1,0 +1,23 @@
+name: dyrne-vault
+version: 1.0.0
+description: |
+  General Hermes plugin — always-on doctrine injection
+  (AGENTS.md + doctrine/index.md + seed-priors), D-022 canonisation-
+  gate enforcement at runtime, and vault-aware slash commands
+  (/vault-status, /canonise-skill, /grill). Companion to
+  dyrne-vault-memory MemoryProvider.
+
+author: dyrne-instar
+provides_hooks:
+  - on_session_start
+  - pre_llm_call
+  - on_session_end
+  - pre_tool_call
+provides_commands:
+  - vault-status
+  - canonise-skill
+  - grill
+requires_env:
+  - name: DYRNE_VAULT_ROOT
+    description: "Path to the Dyrne vault root (e.g. /opt/dyrne/vault)"
+    secret: false

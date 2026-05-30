@@ -1,0 +1,29 @@
+# Python dependencies for the Dyrne private-container runtime.
+# Ratified per D-059 (Option B Layered Native, Phase 5 build).
+# Sized to the 4 GB hybrid-Ollama box (D-036).
+
+# Vector store — embedded, no separate server process
+chromadb>=0.4.22,<0.5
+
+# HTTP client for Ollama embeddings + general use
+requests>=2.31,<3
+
+# YAML for manifest/frontmatter parsing
+PyYAML>=6.0,<7
+
+# PDF ingest fallback (Marker is optional; pypdf is the light path)
+pypdf>=4.0,<5
+
+# OPTIONAL (heavy ~3 GB models — uncomment only if marker-pdf is wanted):
+# marker-pdf>=0.2,<1
+
+# For embeddings via Ollama HTTP endpoint; no other model SDK needed.
+# (Anthropic sparing-API access goes through Hermes' own model-routing
+# skill per D-036, not directly through this container's deps.)
+
+# Numpy is a chromadb transitive dep; pin to avoid build flakiness
+numpy>=1.26,<2
+
+# Optional dev tooling (not installed in production builds):
+# pytest>=8.0
+# ruff>=0.1

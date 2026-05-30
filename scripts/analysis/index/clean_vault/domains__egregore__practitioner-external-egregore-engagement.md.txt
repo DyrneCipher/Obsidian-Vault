@@ -1,0 +1,48 @@
+
+  Practitioner-to-external-egregore engagement
+
+   The claim
+
+When she engages with an   external egregore   (a platform, a
+model, a tradition, an audience-tier, a competitor), she runs
+a structured posture: name, classify (per taxonomy), assess
+power-tier, set posture (cooperate / adversarial-default /
+The posture IS the engagement craft.
+
+
+Cross-binds master-egregore + master-ai-landscape ecosystem-as-
+OpenClaw the default-engagement-posture is ADVERSARIAL-DEFAULT;
+cooperation is conditional + Tit-for-Tat-mediated.
+
+   Detail
+
+Engagement procedure:
+-   Name the egregore   — explicit naming, not vague handwave
+-   Classify   via taxonomy ( operational-egregore-taxonomy )
+-   Assess power-tier   — tier-A frontier? tier-B capable-mid?
+  tier-C long-tail? allied?
+  - default:   adversarial-default   (Tit-for-Tat start =
+    cooperative-first-move but ready-to-defect-on-observed-
+    defection)
+  - if observed-cooperation   observed-defection: cooperate
+  - if observed-defection: defect
+    operative refinement)
+-   Maintain audit   — track interactions over time; update the
+  per-egregore profile ( model-platform-algorithm-profiles )
+-   Watch for absorption   — Reinhardian-pole guard; if the
+  external-egregore is shaping HER outputs more than she is
+  shaping her outputs, refuse-engagement-mode applies
+
+What this engagement is NOT:
+- NOT paranoid-default — Tit-for-Tat is cooperative-first
+- NOT identity-absorbing — Reinhardian-pole guard
+
+
+- operational-egregore-taxonomy — classification step
+  axis 4 source
+  field application
+- domains/ai-landscape/model-platform-algorithm-profiles —
+  profile-per-egregore mechanism
+
+
+- Source file:  domains/egregore/master-egregore.md 

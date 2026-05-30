@@ -1,0 +1,50 @@
+
+  Agent-native CLI token-efficiency
+
+   The claim
+
+Agent-native CLIs are token-cheaper than MCP servers for
+equivalent deterministic capability: MCP injects full tool-
+schema into context (paid per-call) + returns verbose
+responses; a CLI invoked by the agent returns terse output with
+no per-call schema overhead. Claimed ~  35x   reduction
+tool WITHOUT a full agentic reasoning round-trip.
+
+
+native cron already uses  no agent: true  for non-inference
+the schema, not just the security-surface). Operationally
+where token-budget + inference-time are scarce.
+
+   Detail
+
+What this validates:
+  audit scripts already run  no agent: true . Printing-Press is
+  independent confirmation this is the token-efficient pattern.
+  into context costs tokens. The schema-as-moat (security +
+  capability-fence) should ALSO be lean: declare what's needed,
+  no more. On KVM1 this is not optional optimisation; it's
+  envelope-discipline.
+
+Design-heuristic (Phase-6+ tool additions):
+-   Prefer agent-native-CLI   for deterministic single-shot
+  tools (terse in, terse out, no multi-turn)
+-   MCP is legitimate   for interactive / schema-rich / multi-
+  turn tools — the heuristic is "prefer CLI for deterministic
+  single-shot," NOT "never MCP"
+  over-mcp  design-heuristic check at tool-addition time
+
+
+actual KVM1 + Hermes runtime before any routing-decision or
+architecture-choice DEPENDS on the ratio. The DIRECTIONAL claim
+(CLI more efficient than MCP for deterministic tools) is
+plausible + aligns with the no agent pattern already in use; the
+SPECIFIC multiplier is not to be trusted without measurement.
+
+
+  matters
+- four-components-hermes-mapping — Tools-layer design
+  runtime
+
+
+- Source:   agent/raw/transcripts/printing-press-agent-native-
+  5 promoted "full synthesis if quick")

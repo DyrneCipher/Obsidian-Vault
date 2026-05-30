@@ -1,0 +1,33 @@
+
+  Human-in-the-loop approval-gate discipline
+
+   The claim
+
+For any operation that crosses a   defined threshold   —
+financial commitment, external-system actuation, doctrine
+is the approval gate. Autonomous operation is restricted to the
+
+
+The default-autonomous-everything posture is a known failure
+loop discipline is the structural defence: she operates
+security-layer.
+
+   Detail
+
+  research-and-alert YES, autopilot-trade NEVER)
+-   External-system-actuation   — computer-use, browser
+  automation, API calls to non-trusted external services
+  cross-container access fails by design)
+-   Novel-substrate ingestion   at scale (e.g. importing a
+  100-MB external corpus — surfaces a host-review)
+
+Operations BELOW threshold are autonomous:
+- Substrate-ingestion at single-document scale with critical-
+- Internal-state checkpoints, log entries, JSONL extensions
+
+
+  companion
+- two-container-docker-firewall — runtime enforcement
+
+
+- Source file:  domains/security/master-security.md  §Human-in-

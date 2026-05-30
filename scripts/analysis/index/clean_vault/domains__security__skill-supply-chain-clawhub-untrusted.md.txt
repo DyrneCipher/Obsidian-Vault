@@ -1,0 +1,31 @@
+
+  Skill supply-chain — ClawHub untrusted by default
+
+   The claim
+
+Hermes Agent skills imported from public skill-repositories
+(ClawHub or equivalents) are   untrusted by default  . Adoption
+requires host-review of the skill source code BEFORE
+from public sources.
+
+
+known: the schema (plugin manifests, tool-use declarations) IS
+the security surface. A malicious skill imported from a public
+hub could declare innocuous tool access in its manifest while
+sharpens this: bypassing skill-review is a moat-erosion event.
+
+   Detail
+
+Discipline:
+-   No skill install from public hubs without host-review.  
+  she opens an ADR if proposing a new skill from public source
+  declared  provides hooks  +  provides tools  are read and
+  reviewed against actual code behavior
+-   Quarantine   — if a skill must be tested before review,
+  firewall) with sealed/ inaccessible
+
+
+- capability-honesty-as-security — companion
+
+
+- Source file:  domains/security/master-security.md  §Skill

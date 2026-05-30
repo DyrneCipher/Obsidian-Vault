@@ -1,0 +1,38 @@
+
+
+   The claim
+
+Every doctrine-bearing claim in the vault is tagged with
+  provenance  : which substrate file or host-conversation it
+came from, which Decision (D-   ) ratified it, and which
+This is the audit-trail layer that makes the moat-as-relationship
+
+
+RELATIONSHIP between substrate + synthesis + discipline +
+audit-trail. Provenance discipline IS the audit-trail. Without
+it, the doctrine layer would be unverifiable canon; with it,
+every claim can be traced to source.
+
+   Detail
+
+Provenance fields (frontmatter on atoms + masters + ADRs):
+-   Source file   —  domains/<X /master-<X .md  § anchor
+  OR substrate-conversation reference
+-   Decision-log   —  MIGRATION-LOG.md  D-    entry that
+  ratified
+  CARRIED / HELD
+  header captures priority, classification, critical-
+  extraction summary
+
+scale — each atom carries its own provenance chain.
+
+
+  alignment
+- domains/security/fabrication-detection-discipline —
+  verification layer
+  audit-trail layer
+
+
+- Source file:  domains/reference/master-reference.md  §Source-
+  conversation provenance index [B/CS] (00-extraction-report,
+  (audit-trail-as-moat sharpening)

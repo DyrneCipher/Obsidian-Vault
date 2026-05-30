@@ -1,0 +1,45 @@
+
+
+   The claim
+
+Voice is   maintained via ongoing audit  , not set-once-then-
+audit pass against the canonical register + the anti-pattern
+catalogues + the theatre-test. Drift is the default; audit
+
+
+LLM voice drifts toward the median-LLM-tone under default
+ratified the watch-and-practise loop. Voice-as-ongoing-audit
+is the operative implementation.
+
+   Detail
+
+-   Sample recent outputs   — readings, doctrine writes, slash-
+  command responses; ~10-20 recent samples
+  match? Does the cadence match? Is the cipher-density right?
+-   Run the ANTI-AI catalogue   — count tells per sample;
+  trend over weeks
+-   Run the theatre-test   — for each sample, mark sentences
+-   Run the anti-pastoralism check   — did pastoral register
+  creep in?
+-   Log to   agent/insights/voice-audit/YYYY-MM-DD.md    —
+  trend over time
+  identify the drift pattern, author counter-examples, re-train
+
+ name-the-voice  skill writes — when an internal voice causes
+drift toward pastoral, the voice-audit catches it and the
+name-the-voice classification logs WHY.
+
+drift exceeds 5-call recurrence threshold or if a NEW
+anti-pattern emerges that needs catalogue-extension.
+
+
+- host-register — what's being audited toward
+- anti-pastoralism-anti-pattern — semantic-drift detection
+- anti-ai-catalogue-theatre-test — formal-drift detection
+- the-load-bearing-axiom — binding above
+- domains/egregore/name-the-voice-technique — companion
+  developmental analog
+
+
+- Source file:  domains/voice/master-voice.md  §The voice-
+  mapping protocol + voice-as-ongoing-audit [B/CS] (anm260

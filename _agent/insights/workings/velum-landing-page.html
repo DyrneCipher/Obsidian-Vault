@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velum — The Tarot App That Actually Thinks</title>
+<meta name="description" content="Velum — cryptographically secure tarot readings with Anglo-Saxon Futhorc runes. No accounts. No tracking. Free forever. Built on the Dyrnegewrit system.">
+<meta name="keywords" content="tarot app, tarot reading, divination, Futhorc runes, daily tarot, oracle, witch app, spiritual">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#0a0a0f;--surface:#12121a;--card:#1a1a2e;--gold:#c9a84c;--red:#8b2252;--text:#e8e6e3;--muted:#8a8a8a;--rune:#6b4c9a;
+    --font:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
+    --font-serif:'Georgia','Times New Roman',serif;
+  }
+  html{scroll-behavior:smooth;background:var(--bg);color:var(--text);font-family:var(--font);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  body{min-height:100vh;overflow-x:hidden}
+  a{color:var(--gold);text-decoration:none;transition:opacity .2s}
+  a:hover{opacity:.8}
+  img{max-width:100%;display:block}
+
+  /* ── GLITCH ── */
+  @keyframes glitch{
+    0%,100%{clip-path:inset(0 0 0 0)}
+    20%{clip-path:inset(20% 0 60% 0);transform:translate(-2px,1px)}
+    40%{clip-path:inset(40% 0 20% 0);transform:translate(2px,-1px)}
+    60%{clip-path:inset(60% 0 10% 0);transform:translate(-1px,2px)}
+    80%{clip-path:inset(10% 0 80% 0);transform:translate(1px,-2px)}
+  }
+  .glitch:hover{animation:glitch .3s linear}
+  .glitch{transition:opacity .2s}
+  .glitch:hover{opacity:.85}
+
+  /* ── RUNE ROW ── */
+  .runes{text-align:center;letter-spacing:12px;font-size:20px;color:var(--rune);opacity:.3;margin:20px 0}
+
+  /* ── HEADER ── */
+  header{padding:20px 40px;display:flex;justify-content:space-between;align-items:center;background:var(--surface);border-bottom:1px solid #1e1e2e;position:sticky;top:0;z-index:100;backdrop-filter:blur(8px)}
+  .logo{font-size:18px;letter-spacing:6px;font-weight:300;color:var(--gold);font-family:var(--font-serif)}
+  .nav{display:flex;gap:24px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+  .nav a{color:var(--muted)}
+  .nav a:hover{color:var(--text)}
+
+  /* ── BUTTONS ── */
+  .btn{display:inline-block;padding:16px 36px;border-radius:8px;font-size:14px;letter-spacing:3px;text-transform:uppercase;font-weight:600;cursor:pointer;border:none;transition:all .2s;text-align:center}
+  .btn-primary{background:var(--red);color:#fff}
+  .btn-primary:hover{opacity:.9;transform:translateY(-1px)}
+  .btn-outline{background:transparent;border:1px solid var(--rune);color:var(--text)}
+  .btn-outline:hover{background:var(--card)}
+
+  /* ── HERO ── */
+  .hero{padding:120px 40px;text-align:center;max-width:800px;margin:0 auto}
+  .hero-eyebrow{font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase;margin-bottom:24px}
+  .hero h1{font-family:var(--font-serif);font-size:56px;font-weight:300;letter-spacing:4px;line-height:1.2;margin-bottom:20px;color:var(--gold)}
+  .hero h1 span{color:var(--text)}
+  .hero-tagline{font-size:16px;color:var(--muted);max-width:500px;margin:0 auto 40px;line-height:1.8}
+  .hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+  .hero-note{font-size:11px;color:var(--muted);letter-spacing:2px}
+
+  /* ── APP PREVIEW ── */
+  .preview{padding:80px 40px;text-align:center;background:var(--surface)}
+  .phone-frame{width:300px;height:600px;margin:0 auto;background:var(--card);border-radius:36px;border:2px solid #2a2a3e;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .phone-notch{width:120px;height:24px;background:var(--bg);border-radius:0 0 16px 16px;margin:0 auto}
+  .phone-screen{flex:1;padding:24px 20px;display:flex;flex-direction:column;justify-content:center}
+  .phone-screen-inner{background:var(--bg);border-radius:12px;padding:20px;border:1px solid #2a2a3e;margin-bottom:16px}
+  .phone-screen-inner .rune{color:var(--rune);font-size:28px;opacity:.5;margin-bottom:8px}
+  .phone-screen-inner .card-name{color:var(--text);font-size:16px;font-weight:500;margin-bottom:4px}
+  .phone-screen-inner .card-meaning{color:var(--muted);font-size:12px;line-height:1.6}
+
+  /* ── FEATURES ── */
+  .features{padding:100px 40px;max-width:1100px;margin:0 auto}
+  .features h2{font-family:var(--font-serif);font-size:36px;font-weight:300;letter-spacing:3px;text-align:center;margin-bottom:60px;color:var(--gold)}
+  .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px}
+  .feature-card{background:var(--card);border-radius:16px;padding:32px;border:1px solid #2a2a3e;transition:border-color .2s}
+  .feature-card:hover{border-color:var(--gold)}
+  .feature-icon{font-size:28px;margin-bottom:16px}
+  .feature-card h3{font-size:16px;font-weight:600;letter-spacing:1px;margin-bottom:12px}
+  .feature-card p{font-size:14px;color:var(--muted);line-height:1.7}
+
+  /* ── RUNE SECTION ── */
+  .rune-section{padding:100px 40px;text-align:center;background:var(--surface)}
+  .rune-section h2{font-family:var(--font-serif);font-size:36px;font-weight:300;letter-spacing:3px;margin-bottom:16px;color:var(--gold)}
+  .rune-section>p{color:var(--muted);max-width:500px;margin:0 auto 40px;font-size:15px}
+  .rune-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;max-width:900px;margin:0 auto}
+  .rune-item{background:var(--card);border-radius:10px;padding:20px;border:1px solid #2a2a3e;text-align:center}
+  .rune-symbol{font-size:32px;color:var(--rune);opacity:.6;margin-bottom:8px}
+  .rune-name{font-size:13px;font-weight:600;color:var(--text);margin-bottom:4px}
+  .rune-meaning{font-size:11px;color:var(--muted)}
+
+  /* ── SOCIAL PROOF ── */
+  .proof{padding:80px 40px;text-align:center;max-width:700px;margin:0 auto}
+  .proof blockquote{font-family:var(--font-serif);font-size:22px;font-style:italic;line-height:1.7;color:var(--text);margin-bottom:20px}
+  .proof cite{font-size:13px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+
+  /* ── CTA ── */
+  .cta{padding:100px 40px;text-align:center;background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%)}
+  .cta h2{font-family:var(--font-serif);font-size:42px;font-weight:300;letter-spacing:3px;margin-bottom:16px;color:var(--gold)}
+  .cta p{color:var(--muted);font-size:16px;margin-bottom:40px}
+  .cta-form{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;max-width:500px;margin:0 auto}
+  .cta-form input{flex:1;min-width:220px;padding:16px 20px;border-radius:8px;border:1px solid #2a2a3e;background:var(--card);color:var(--text);font-size:14px;outline:none}
+  .cta-form input:focus{border-color:var(--gold)}
+
+  /* ── FOOTER ── */
+  footer{padding:40px;text-align:center;border-top:1px solid #1e1e2e;font-size:12px;color:var(--muted)}
+  footer .runes{margin-bottom:16px}
+  footer a{color:var(--muted)}
+  .footer-brand{font-family:var(--font-serif);letter-spacing:4px;color:var(--gold);font-size:14px;margin-bottom:8px}
+
+  @media(max-width:600px){
+    .hero h1{font-size:36px}
+    .hero{padding:80px 20px}
+    .features,.proof,.cta,.rune-section{padding:60px 20px}
+    .phone-frame{width:260px;height:520px}
+    header{padding:16px 20px}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">V E L U M</div>
+  <nav class="nav">
+    <a href="#features">Features</a>
+    <a href="#runes">Runes</a>
+    <a href="#waitlist">Get Early Access</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow glitch">The veil is not to hide</div>
+  <h1>V E L U M</h1>
+  <p class="hero-tagline">A tarot app that actually thinks. Cryptographically secure draws. Anglo-Saxon Futhorc runes on every card. No accounts. No tracking. Free forever.</p>
+  <div class="hero-cta">
+    <a href="#waitlist" class="btn btn-primary">Get Early Access</a>
+    <a href="#features" class="btn btn-outline">See How It Works</a>
+  </div>
+  <p class="hero-note">iOS + Android · Launching 2026 · 3 free draws/day, always</p>
+  <div class="runes">ᚠ ᚢ ᚦ ᚨ ᚱ ᚲ ᚷ ᚹ ᚺ ᚾ ᛁ ᛃ ᛇ ᛈ ᛉ ᛊ ᛏ ᛒ ᛖ ᛗ ᛚ ᛟ</div>
+</section>
+
+<!-- APP PREVIEW -->
+<section class="preview">
+  <div class="phone-frame">
+    <div class="phone-notch"></div>
+    <div class="phone-screen">
+      <div class="phone-screen-inner">
+        <div class="rune">ᚾ</div>
+        <div class="card-name">The Hermit</div>
+        <div class="card-meaning">Soul-searching. Introspection. Inner guidance. You already know the answer — you're avoiding it.</div>
+      </div>
+      <div class="phone-screen-inner">
+        <div class="rune">ᛖ</div>
+        <div class="card-name">The Moon</div>
+        <div class="card-meaning">Illusion. Fear projected onto the dark. What you're afraid of that hasn't happened yet.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <h2>Built Different</h2>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🎴</div>
+      <h3>Truly Random Draws</h3>
+      <p>Not pseudo-random number generators. Cryptographically secure randomness via expo-crypto. Every draw is genuinely unpredictable — the way cards should be.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">ᚱ</div>
+      <h3>Futhorc Runes on Every Card</h3>
+      <p>Each of the 78 cards carries an Anglo-Saxon Futhorc rune correspondence. The rune reveals the force beneath the situation — a layer most tarot apps don't even know exists.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>No Accounts. No Tracking.</h3>
+      <p>Your readings live on your device. We never see them. We never store them. We never sell them. Your spiritual life is yours.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌙</div>
+      <h3>Dark Mode by Design</h3>
+      <p>Built for 2am readings. Deep blacks, gold accents, purple runes. The interface gets out of the way so you can focus on what the cards are saying.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📖</div>
+      <h3>Reading History</h3>
+      <p>Your draws are saved. Look back at patterns over time. See what cards keep showing up. The cards remember even when you don't.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">✦</div>
+      <h3>The Dyrnegewrit System</h3>
+      <p>Interpretations built on 500 years of divination tradition, chaos magic, and the Hermetic principles. Not generic. Not surface-level. Real depth.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RUNES -->
+<section class="rune-section" id="runes">
+  <h2>The Futhorc Runes</h2>
+  <p>Anglo-Saxon Futhorc — the runic alphabet that grew from the Elder Futhark. Each rune is a force of nature, not a letter. In Velum, every card carries its corresponding rune.</p>
+  <div class="rune-grid">
+    <div class="rune-item"><div class="rune-symbol">ᚠ</div><div class="rune-name">Fehu</div><div class="rune-meaning">Wealth, flow</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚢ</div><div class="rune-name">Uruz</div><div class="rune-meaning">Raw strength</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚦ</div><div class="rune-name">Thurisaz</div><div class="rune-meaning">The Thorn</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚨ</div><div class="rune-name">Ansuz</div><div class="rune-meaning">The God-Mouth</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚱ</div><div class="rune-name">Rad</div><div class="rune-meaning">The Journey</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚲ</div><div class="rune-name">Kaunan</div><div class="rune-meaning">The Torch</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚷ</div><div class="rune-name">Gebo</div><div class="rune-meaning">The Gift</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚹ</div><div class="rune-name">Wynn</div><div class="rune-meaning">Joy</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚺ</div><div class="rune-name">Hagalaz</div><div class="rune-meaning">The Hailstone</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᚾ</div><div class="rune-name">Nyd</div><div class="rune-meaning">The Need-Fire</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᛁ</div><div class="rune-name">Isaz</div><div class="rune-meaning">The Ice</div></div>
+    <div class="rune-item"><div class="rune-symbol">ᛃ</div><div class="rune-name">Jera</div><div class="rune-meaning">The Harvest</div></div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="proof">
+  <blockquote>"I built Velum because every tarot app I found was either a random number generator with cards taped on, or a rigid reading machine that told me what to think. Neither worked. So I made something different."</blockquote>
+  <cite>— Dyrne, creator of Velum</cite>
+</section>
+
+<!-- CTA / WAITLIST -->
+<section class="cta" id="waitlist">
+  <h2>Get Your First Draw Free</h2>
+  <p>Launching 2026. Get early access + a free reading on day one.</p>
+  <form class="cta-form" action="#" method="POST">
+    <input type="email" placeholder="your@email.com" required>
+    <button type="submit" class="btn btn-primary">Join Waitlist</button>
+  </form>
+  <p style="margin-top:16px;font-size:11px;color:var(--muted);letter-spacing:1px">No spam. No tracking. Unsubscribe anytime. Your email is yours.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">V E L U M</div>
+  <div class="runes">ᛞ ᚣ ᚱ ᚾ ᛖ</div>
+  <p>velum — Latin: "veil, covering, that which conceals and reveals"</p>
+  <p style="margin-top:12px">© 2026 Dyrne Cipher · Built with intention</p>
+</footer>
+
+</body>
+</html>

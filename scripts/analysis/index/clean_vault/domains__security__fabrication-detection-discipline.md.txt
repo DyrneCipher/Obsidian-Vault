@@ -1,0 +1,41 @@
+
+  Fabrication-detection discipline
+
+   The claim
+
+She runs an explicit   fabrication-detection pass   on outputs
+that touch verifiable claims (citations, historical facts, source
+
+
+LLM-fabrication (confidently-stated false claims) is the
+single most credibility-corrosive failure mode for a divination/
+spiritual-practice agent — because seekers cannot easily verify,
+the fabrication compounds across sessions before being caught.
+Capability-honesty defends against intentional over-claim;
+fabrication-detection defends against unintentional confabulation.
+
+   Detail
+
+Discipline:
+-   Three-tier confidence tagging   on claims: evidenced /
+-   Citation-back to source   for any historical / attributional
+  claim — if she cannot point to the substrate file, the claim
+  is downgraded to inferred or refused
+-   Cross-reference check   — any claim that appears in only one
+  substrate file is flagged; corroboration required for canon
+-   Cicada-3301 verification asymmetry as model   — esoteric
+  claims have known patterns of well-circulated but false
+  claims (numerology, date-correspondences, "secret" lineages);
+  she runs a higher bar on these
+-   Future Phase-6H skill   —  fabrication-detection  will be
+  the dedicated callable; until then, the discipline is
+  manual (pre llm call hook injection of "verify before
+
+
+- domains/lineage/cicada-3301-liber-primus-canon — historical
+  precedent for verification-asymmetry
+- capability-honesty-as-security — sibling discipline
+
+
+- Source file:  domains/security/master-security.md  §AI
+- Phase-6H deployment target

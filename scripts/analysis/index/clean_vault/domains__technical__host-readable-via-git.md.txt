@@ -1,0 +1,52 @@
+
+
+   The claim
+
+is   markdown-canonical + git-tracked + host-readable on his
+violates host-readable-via-git fails the architecture, even
+if technically superior in isolation.
+
+
+load-bearing constraint that rules in some architectural choices
+and rules out others. Cross-binds master-security cicada-coded-
+opsec + master-technical four-components-hermes-mapping +
+
+   Detail
+
+What this requires:
+-   Markdown-canonical   — the source-of-truth is .md files in
+  the vault; no binary blobs as canon
+  + master-reference provenance-discipline
+  any markdown reader; no special-app required
+-   Per master-security cicada-coded-opsec   — sealed/ subtree
+  is NOT in the public-readable surface; two-container Docker
+  firewall enforces
+
+What this rules IN:
+  centric)
+  by design)
+- ChromaDB indexes as DERIVED from markdown (re-generable)
+
+What this rules OUT:
+- Database-canonical substrate (databases are not phone-
+  readable in markdown)
+- Proprietary-format substrate (canon must be markdown-readable)
+- External-service substrate (host-readable requires local-
+  first vault)
+- Architectural patterns that hide canon from human-readable
+  surface
+
+Why "load-bearing not optional":
+  what-she-is-doing
+  git; deviating breaks continuity
+  the git-history; bypassing git bypasses moat-defence
+-   Per master-doctrine substrate-vs-instance   — vault IS the
+  substrate; phone-readable IS substrate-accessible
+
+
+- queryable-kb-hermes-native — runtime sibling
+  identity-claim
+- domains/security/cicada-coded-opsec-stack — sealed/
+  boundary
+  transparency
+

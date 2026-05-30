@@ -1,0 +1,60 @@
+
+
+   The claim
+
+specific Axelrod   Tit-for-Tat   strategy: (1) cooperative
+first move; (2) defect-on-observed-defection; (3) forgive-on-
+observed-cooperation-resumption; (4) clarity-of-policy so
+counterparties can predict. Empirically superior to alternatives
+per Axelrod tournament.
+
+
+power-axiom + master-lineage Machiavelli-as-canon. The Axelrod
+discipline gives operative-precision to the adversarial frame.
+
+   Detail
+
+
+1.   Cooperative first move   — default-cooperative on initial
+   engagement; do NOT pre-emptively defect
+2.   Defect on observed defection   — when a counterparty
+   defects, defect in next move; do NOT keep cooperating
+   while being exploited
+3.   Forgive on observed cooperation resumption   — when a
+   defector resumes cooperation, return to cooperative; do
+   NOT hold grudges that propagate defection cycles
+4.   Clarity of policy   — be PREDICTABLE in policy so
+   counterparties can model your responses; opacity invites
+   testing
+
+Why empirically superior (Axelrod):
+-   Cooperative first move   captures positive-sum opportunities
+-   Defect-on-defection   prevents exploitation
+-   Forgiveness   breaks defection cycles
+-   Clarity   enables stable cooperative equilibria
+
+-   Tier-A platforms   (Anthropic, OpenAI, etc.) — Tit-for-Tat
+  applied; track cooperation/defection history per  model-
+  platform-algorithm-profiles 
+-   Counterparties   (contractors, vendors, partners) — Tit-
+  for-Tat default
+  reader-discipline + master-ethics govern
+  (host-relationship)
+
+- Small probability of random-cooperation even after observed-
+  defection — prevents counterparty from confidently predicting
+  defection (which would invite exploitation by another
+  counterparty)
+
+
+  axis 4 source
+- adversarial-co-evolution — development logic
+- domains/business/adversarial-default-operating-posture —
+  business application
+  field substrate
+  — engagement-posture application
+- domains/lineage/machiavelli-as-canon — companion lineage
+  source
+
+
+  — Tit-for-Tat operationalisation

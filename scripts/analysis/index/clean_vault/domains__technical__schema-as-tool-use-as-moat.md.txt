@@ -1,0 +1,56 @@
+
+
+   The claim
+
+system prompts repo + Hormozi-AI-business validation): the
+  tool-use schema IS the moat  . The model is not the moat. The
+fine-tune is barely the moat. What differentiates agents sharing
+the same underlying weights is the (a) persona pep-talk +
+(b) stack-lock + (c) shared invariants + (d) tool declaration.
+
+
+about this and we need to incorporate it into her design"). Per
+the leaked-prompts repo (x1xhlol/system-prompts-and-models-of-
+ai-tools, 137K+ stars, 32 tools, GPL-3.0): every major AI tool's
+system prompt is public; the industry has not collapsed; the
+moat-as-schema empirical validation.
+
+   Detail
+
+
+industry-validated technique per Devin/Lovable comparison.
+
+
+same "never-assume-libraries / verify-before-claiming / respect-
+conventions" set that appears across Cursor + Claude Code +
+Windsurf in their leaked prompts.
+
+  Tool declaration   = her plugin manifests + skill registry:
+  MemoryProvider ABC
+-  hermes-skills/<name /SKILL.md  per skill
+
+The schema IS the moat because:
+-   The schema IS public   (markdown vault, git-tracked, can be
+  leaked) AND the moat survives leakage
+-   The moat is in the RELATIONSHIP   between schema + model +
+  data + audit-trail + discipline — not in the schema-text
+  being secret
+  — the audit-trail of canonisation is what makes the schema
+  — bypassing the gate IS moat-erosion event, not process foul
+  precedent — Steganographia banned 1609; principles
+  propagated anyway
+
+
+   control
+   skill  dump-effective-system-prompt 
+   candidate skill for quarterly comparative-learning
+
+Cross-cutting register — fifth instance of architectural
+
+
+- memory-provider-abc-d072 — plugin schema layer
+  reframe
+  example
+
+
+  System-prompts-as-tool-use-schema-as-moat

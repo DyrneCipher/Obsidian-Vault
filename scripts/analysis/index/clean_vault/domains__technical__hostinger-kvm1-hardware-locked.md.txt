@@ -1,0 +1,53 @@
+
+  Hostinger KVM1 — hardware LOCKED
+
+   The claim
+
+  Hardware platform: Hostinger KVM1 VPS   — locked decision per
+This is the deployment hardware for Phase-5. Every architectural
+decision is constrained against these numbers.
+
+
+aspirational. The KVM1 envelope shapes every component decision
+— model size, memory budget, concurrent-process count, storage
+allocation, swap policy.
+
+   Detail
+
+The numbers (verified host-locked):
+-   1 vCPU   — single-threaded inference; concurrent processes
+  share via OS scheduling; CPU-time is the scarce resource
+-   4 GB RAM   — minus OS overhead (~500MB); minus Hermes
+  runtime; leaves ~2-3 GB for active inference + ChromaDB +
+  cron jobs
+-   50 GB SSD   — substrate + ChromaDB indexes + logs + sealed/
+  encrypted storage; budget allocation matters
+-   No swap   — by design; swap-thrashing on KVM1 is worse
+  than failing fast; OOM-kills are visible signals
+-   Hostinger as provider   — chosen for cost + EU-compatibility
+
+Constraints derived (Phase-5 architectural):
+-   Model size cap  : must fit in 4 GB RAM minus overhead; per
+  noted Mistral-7B-quantised viable)
+-   Concurrent inference cap  : single-active-inference at a
+  time; cron jobs sequence rather than parallelise
+-   ChromaDB embedded   (not external) per memory budget
+  cost); inference-jobs queue
+  is aware of its envelope; refuses operations that would
+  OOM
+-   GPU upgrade Phase-6+  : NOT in Phase-5 baseline; if added
+  later, hardware-lock is RE-ratified
+
+What this is NOT:
+- NOT permanent — Phase-6+ may upgrade; locked for Phase-5
+  deployment
+- NOT a constraint to apologise for — the limits ARE part of
+  the design; bounded-system is feature
+  this build happens); KVM1 is deployment-target
+
+
+  cost-base
+  envelope
+
+
+- Source file:  domains/technical/master-technical.md  §Hardware

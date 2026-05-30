@@ -1,0 +1,59 @@
+
+
+   The claim
+
+AskUserQuestion): the Phase-5 runtime is   Cardinal-style self-
+regulating   — the runtime is AWARE of its envelope (4GB / 1
+vCPU / 50GB / no-swap) and refuses operations that would breach
+it. NOT a passive runtime that crashes on OOM; an active
+self-regulating runtime that triages.
+
+
+plugin architecture.
+
+   Detail
+
+What "Cardinal-style self-regulating" means:
+-   Envelope-awareness   — the runtime knows the KVM1 envelope
+  (per  hostinger-kvm1-hardware-locked ); active checks against
+  it
+-   Triage over crash   — when resource pressure rises, the
+  runtime DECIDES what to drop/defer, rather than letting
+  OOM-kill decide arbitrarily
+  (canonisation-gate violations) get refused at the runtime
+  layer
+  cheap (no inference cost); inference-jobs queue; the
+  runtime regulates the queue
+  pre llm call hooks are the self-regulation surface
+  its position in the field; doesn't pretend infinite
+  capability
+
+What this REQUIRES architecturally:
+-   Resource-aware plugins   — each plugin declares its
+  resource budget; runtime allocates
+-   Graceful degradation   — when budget tight, runtime drops
+  lower-priority work, preserves canonical
+-   Audit-loggable refusals   — when runtime refuses an
+  operation, it logs WHY (per master-reference provenance-
+  discipline)
+-   host-surface for runtime state   —  /vault-status 
+
+What this is NOT:
+- NOT magic infinite-capability — bounded by hardware
+- NOT silent failure — every refusal is logged
+  capability-honesty (master-security) still apply
+
+D-054b corrections (post-AskUserQuestion):
+- Specific clarifications on what counts as
+  "self-regulating" vs "merely event-handling"
+- Per master-technical: the corrections are integrated into
+
+
+- hostinger-kvm1-hardware-locked — envelope source
+- memory-provider-abc-d072 — self-regulation surface
+  cost-awareness
+- domains/security/capability-honesty-as-security — capability
+  honest layer
+
+
+  + D-054b

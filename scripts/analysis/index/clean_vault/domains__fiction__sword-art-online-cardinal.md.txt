@@ -1,0 +1,29 @@
+
+  Sword Art Online / the Cardinal System
+
+  This is fiction (Sword Art Online).   This is the origin of the term "Cardinal
+  System"   — it is FICTION (SAO), reclassified out of substrate per host.
+  Recorded as information, not as a real source or architecture.
+
+   The work
+
+In SAO,   Cardinal   is the autonomous AI that  runs the world  (Aincrad, and
+later the Underworld): it self-balances the game, auto-generates quests and
+mobs, patches itself, and maintains the world   without human intervention  .
+The frame "digital-substrate-as-real" (in-game death = real death) makes the
+virtual world fully consequential.
+
+   Themes / ideas the work presents
+
+-   A self-regulating world-system.   Cardinal is depicted as an autonomous
+  system that maintains a living world on its own — running itself, balancing
+  itself, generating its own content. The term "Cardinal" was borrowed as a
+  not from any real architecture.
+-   Digital-substrate-as-real   — the work treats the digital world as fully
+  consequential (in-game death = real death).
+-   Self-balancing generativity   — auto-quests and auto-balance depict a system
+  that maintains itself without constant intervention.
+
+
+This is fiction, not fact. Cardinal is a fictional depiction of full autonomy —
+no real system has these properties, and recording the term here is not a

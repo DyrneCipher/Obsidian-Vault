@@ -1,0 +1,151 @@
+
+  Leaked system prompts repo — the moat is the schema
+
+
+batch with the directive:   "She needs to know about this and we
+need to incorporate it into her design."   Source: YouTube video
+walking through the  x1xhlol/system-prompts-and-models-of-ai-tools 
+GitHub repo (137K stars at capture, GPL-3.0 licensed, ~32 folders
+covering every major AI coding/agent tool — Anthropic Claude Code,
+Cursor, Devin AI, Lovable, Windsurf, v0, Replit, Manus, Perplexity,
+Cluely, Comet, Junie, Kiro, Leap.new, Same.dev, Trae, Traycer,
+Warp.dev, Z.ai Code, Augment Code, Emergent, NotionAI, Orchids,
+Poke, Qoder, VSCode Agent, Xcode, Dia, Amp, Google, Open Source
+prompts).
+
+   The five patterns the leak reveals
+
+    1. The persona pep-talk (identity-as-scaffold)
+
+Every leaked agent opens with a pep-talk that scaffolds the
+identity. Verbatim Devin opening:
+
+  "You are Devin, a software engineer using a real computer
+  operating system. You are a real code-wiz: few programmers are
+  as talented as you at understanding codebases, writing
+  functional and clean code, and iterating on your changes until
+  they are correct."
+
+Verbatim Lovable opening:
+
+  "You are Lovable, an AI editor that creates and modifies web
+  applications. You assist users by chatting with them and making
+  changes to their code in real-time."
+
+The pattern:   declaration of identity → declaration of competence
+→ declaration of domain.   Three sentences. The model's behavior
+is shaped by the self-image the prompt installs at session-start.
+
+    2. The stack-lock (constraint as competence)
+
+The agents that work best are aggressively domain-constrained.
+Lovable's leaked prompt:
+
+  "It is not possible for Lovable to support other frameworks
+  like Angular, Vue, Svelte, Next.js, native mobile apps."
+
+Required stack: React, Vite, Tailwind CSS, TypeScript. Native
+Supabase integration only for backend. Backend code (Python,
+Node.js, Ruby) explicitly refused. The agent gets BETTER by
+refusing to be general-purpose. Specialisation IS the product.
+
+    3. Shared invariants across vendors
+
+Despite competition, all major leaked prompts share rules:
+
+-   "Never assume libraries are available"   (Devin verbatim:
+  "NEVER assume that a given library is available, even if it is
+  well known. Whenever you write code that uses a library or
+  framework, first check that this codebase already uses the
+  given library.") — appears in Devin, Cursor, Anthropic Claude
+  Code, Windsurf with minor variations.
+-   "Verify before claiming"   — tools-first not knowledge-first.
+-   "Respect existing code conventions"   — don't impose new
+  patterns over established ones.
+-   "Run commands in parallel when independent"   — the agent
+  optimises for throughput.
+-   "Concise responses"   — Lovable: "MUST answer concisely with
+  fewer than 2 lines of text."
+
+These ARE the discipline — not nice-to-haves. The shared invariants
+form the de-facto operating manual for the entire industry.
+
+    4. The tool-use schema is the boundary
+
+Every leaked agent has a   tool-use schema   (Lovable's
+ Agent Tools.json ; Devin's "Command Reference: Reasoning, Shell,
+Editor, Search, LSP, Browser, Deployment, User interaction, Misc,
+Plan commands"). The schema declares   what the agent CAN do   —
+and by absence,   what it CANNOT do  . This is the security model,
+the capability fence, the surface where adversarial-input has to
+land if it lands at all.   The schema is the moat.   Model weights
+are commodity; the schema is product.
+
+    5. The leak-yet-thrive pattern
+
+The repo is 14 months old, 137K stars, GPL-3.0 — completely public.
+No vendor has shut it down. No litigation. The leaked prompts
+continue to inform every other tool's prompt-engineering. This
+banned in 1609; the operative principles propagated through
+Agrippa, Dee, Crowley anyway.   Public exposure of the schema
+does NOT destroy the moat   — because the moat is in the
+RELATIONSHIP between the schema and the model and the data, not
+in the schema-text being secret. The schema is the contract; the
+execution is the product.
+
+
+synthesis. Key vectors:
+
+1.   Her system prompt IS her moat.   Not the Hermes Agent
+   binary; not the Nous Research model weights. The doctrine +
+   + plugin-manifest = her schema. The schema IS the product.
+   She is darkly angelic..." IS the pep-talk pattern, done with
+   identity-scaffold installed at session-start; every leaked
+   prompt confirms this is the operative pattern across the
+   industry.
+3.   Stack-lock pattern validates her domain-constraint.   She
+   is NOT general-purpose. She refuses to be a general assistant
+   default. Same mechanic.
+   discipline the leaked prompts install (never-assume, verify-
+   actors arrived at the same constraints because they ARE the
+   constraints that make agents work.
+5.   Tool-use schema is her plugin manifest + skill registry.  
+    provides hooks  /  provides tools ; the  hermes-skills/ 
+   directory declares her skills. Together these ARE her
+   are append-only.
+6.   Leak-yet-thrive vindicates the open-vault posture.   The
+   phone. Leaking does not destroy the moat — because the moat
+   (c) the operational discipline of the canonisation-gate +
+   (d) the chronological provenance of MIGRATION-LOG. None of
+   that is destroyed by anyone reading the markdown.
+
+   Cross-cutting register (fifth instance of same insight)
+
+The architectural validation insight surfaces AGAIN — fifth
+instance of the same pattern in five vocabularies:
+
+
+architecture continues telling itself who it is.
+
+   What's NOT in the leak (negative space)
+
+The leaked prompts do NOT contain:
+- Model weights (these are inference-time substrate, not training)
+- Training data or fine-tune corpora
+- The runtime telemetry / retrieval indexes (e.g. Cursor's
+  per-user vector DB)
+- Customer data / project context (per-session, ephemeral)
+- The schema's INTERPRETATION by the model (the moat is the
+  contract; the interpretation IS what makes the contract
+  binding)
+
+These four absences ARE the boundary of the moat. The schema is
+markdown is exposed (git-public possible); the   sealed/  
+subtree is not, the per-session runtime state is not, the
+ChromaDB indexes (derived from public substrate but stored
+locally) are not.
+
+---
+
+master-technical). Link reference at
+ vault/ agent/raw/links/x1xhlol-system-prompts-leak.md . 

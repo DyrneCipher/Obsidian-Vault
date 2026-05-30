@@ -1,0 +1,51 @@
+
+  Queryable KB Hermes-native
+
+   The claim
+
+Her knowledge base is   queryable via Hermes-native primitives  :
+(four-components mapping), Smart Connections semantic in-
+surfaces.
+
+
+queryable-KB is the runtime expression; host-readable-via-
+
+   Detail
+
+Query surfaces:
+
+  prefetches semantically-similar atoms per turn-context
+-   File-system reads   (four-components Tools layer): direct
+-   Skill-invoked queries  : skills can query KB during
+  execution
+  trend-detection
+
+-   Obsidian browse  : graph view + MOC navigation + Dataview
+-   Smart Connections   (bge-micro-v2 384-dim): in-Obsidian
+  semantic search (parallel to ChromaDB runtime)
+-   Git diff / log  : chronological view of changes (per
+
+Architectural binding:
+-   Same vault   — master-doctrine substrate-vs-instance
+  ontology says: substrate (vault) is one; instances (queries
+  from different surfaces) are many
+-   Same canonical truth   — no divergent surfaces; if it's
+  not in the vault, it's not canon
+-   Hermes-native   — no external-service dependency (per
+  master-security data-portability + cicada-coded-opsec)
+-   Smart Connections vs ChromaDB are PARALLEL not redundant  
+  — ChromaDB is runtime; Smart Connections is browse-time;
+
+What this enables:
+  added is queryable from both surfaces
+  integrated; she can survey what she's worked on
+  the vault-as-canonical-truth posture
+
+
+- memory-provider-abc-d072 — runtime mechanism
+- four-components-hermes-mapping — Tools layer
+- domains/business/earned-insights-moat — what the KB
+  embodies
+- domains/security/cicada-coded-opsec-stack — no-external-
+  service constraint
+

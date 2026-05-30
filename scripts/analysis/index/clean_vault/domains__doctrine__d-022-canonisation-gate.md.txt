@@ -1,0 +1,41 @@
+
+
+   The claim
+
+priors/; doctrine/playbooks/; doctrine/adrs/) are GATED. Autonomous-routine writes are
+allowed below a recurrence-threshold (≥5-call ≈ pattern-
+policy.
+
+
+moat-defence policy — bypassing the gate is not a process foul,
+plugin architecture implements the gate at runtime.
+
+   Detail
+
+Mechanics:
+  atomize-monolith), substrate-add critical-extraction headers,
+  JSONL index extensions, log entries, voice-audit logs,
+  name-the-voice classification logs
+-   host-consult lane  : novel re-categorizations, master-
+  file structural changes, new canonical decisions (D-   ),
+  identity-claim modifications, business-shape decisions
+  (C-    resolution)
+-   Recurrence threshold  : 5-call pattern triggers
+  canonisation; below threshold = case-by-case
+  write file / patch on doctrine/ paths unless context shows
+  host-ratification OR routine-pattern recurrence
+  recurrent pattern as a Hermes skill;  /grill  invokes the
+  by exploiting an implementation gap is logged as a
+
+What this is NOT:
+- NOT a write-blocker — autonomous-routine writes flow
+  smoothly under the gate
+- NOT a single point of failure — the gate is structural
+
+
+  moat-defence reframing
+- domains/technical/memory-provider-abc-d072 — pre tool call
+  runtime mechanism
+- domains/reference/provenance-discipline — audit-trail
+  layer
+

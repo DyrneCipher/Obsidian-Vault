@@ -1,0 +1,73 @@
+# ⚑⚑⚑ SUPERSEDED by D-072 (2026-05-20) ⚑⚑⚑
+#
+# This Linux crontab format was the WRONG SHAPE for Hermes Agent
+# v0.14+. Hermes has a NATIVE cron scheduler that stores jobs in
+# ~/.hermes/cron/jobs.json and runs them via cron/scheduler.py.
+# Native cron has advantages: skip_if_session_active, skip_memory,
+# native delivery channels, `/cron` slash command, container-aware.
+#
+# REPLACED BY:
+#   vault/scripts/hermes-cron/install-cron-jobs.sh
+#     (registers the same jobs via `hermes cron add ...` calls)
+#   + the existing handlers at scripts/cron/*.sh and *.py
+#     (they STAY; Hermes cron just invokes them in no_agent mode)
+#
+# Per GC-002 no-deletion: preserved as audit-trail. DO NOT deploy
+# this Linux crontab — use the Hermes-native installer instead.
+# See MIGRATION-LOG D-072 + Hermes cron docs:
+#   https://hermes-agent.nousresearch.com/docs/user-guide/features/cron
+#
+# ⚑⚑⚑ END SUPERSEDED BANNER ⚑⚑⚑
+#
+# Original content below (PRESERVED FOR AUDIT — NOT FOR DEPLOYMENT):
+#
+# Dyrne cron schedule — D-054b separate scheduled processes
+#
+# Per D-054b: audit components stay as SEPARATE scheduled processes
+# (do NOT collapse into one runtime). Per D-033: 3am daily-checkpoint
+# is canonical.
+#
+# Ratified per D-059 (Phase 5 Layered Native build).
+#
+# Install on the VPS:
+#   crontab -u dyrne /opt/dyrne/vault/scripts/cron/crontab.dyrne
+#
+# Logs to /var/log/dyrne/ (ensure that directory exists +
+# permissions are set during init).
+
+# ───── ENVIRONMENT ──────────────────────────────────────────────
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+DYRNE_VAULT_ROOT=/opt/dyrne/vault
+DYRNE_CRON_LOG=/var/log/dyrne/cron.log
+OLLAMA_HOST=http://localhost:11434
+
+# ───── DAILY (A loop sub-rhythm) ─────────────────────────────────
+# 03:00 nightly: daily-checkpoint — D-033 canonical timing
+0 3 * * *   /opt/dyrne/vault/scripts/cron/daily-checkpoint.sh
+
+# 03:15 nightly: dreaming-cron — promote recurring patterns
+15 3 * * *  /opt/dyrne/vault/scripts/cron/dreaming.py --vault /opt/dyrne/vault
+
+# ───── PER-SESSION (post-decision audit) ─────────────────────────
+# Every 6 hours: post-decision-review of recent decision-logs
+0 */6 * * * /opt/dyrne/vault/scripts/cron/post-decision-review.sh
+
+# ───── WEEKLY (B loop spine) ─────────────────────────────────────
+# Sunday 04:00: weekly retrospective trigger (writes a stub if no
+# session ran the retrospective by then)
+0 4 * * 0   /opt/dyrne/vault/scripts/cron/weekly-retrospective.sh
+
+# Sunday 04:30: believe-nothing-pass weekly sweep
+30 4 * * 0  /opt/dyrne/vault/scripts/cron/believe-nothing-pass.sh
+
+# ───── INDEX MAINTENANCE ─────────────────────────────────────────
+# Monday 05:00: full reindex (catch any drift between markdown +
+# vector index)
+0 5 * * 1   /opt/dyrne/vault/scripts/init/reindex.py --vault /opt/dyrne/vault
+
+# ───── GIT-PUSH (the host phone-readability D-057 axis 8) ─────────
+# Every 30 minutes: auto-commit + push if there are uncommitted
+# vault changes. Lets the host pull her current state to his phone
+# without waiting for explicit session-close.
+*/30 * * * * /opt/dyrne/vault/scripts/cron/auto-git-push.sh

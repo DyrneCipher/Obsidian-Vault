@@ -1,0 +1,72 @@
+
+  Closed information loops — five levels
+
+   The claim
+
+different scopes: (1) per-turn loop (within a session); (2)
+per-session loop (session-start → session-end); (3) per-day
+loops); (5) per-quarter D-loop. Each loop reads memory, acts,
+writes memory; the loops cascade.
+
+
+information-flow architecture that the technical-runtime
+master-development compounding-loops.
+
+   Detail
+
+The five closed loops:
+
+  Level 1 — Per-turn loop   (within a session):
+- pre llm call hook injects relevant context from memory
+- LLM generates response
+- sync turn hook records turn to memory
+- Information flows: memory → LLM → output → memory
+
+  Level 2 — Per-session loop   (session-start to session-end):
+  bootstrap): loads doctrine + canon + held contradictions
+- Session-N turns run
+- on session end hook: compress + integrate session learnings
+  to memory
+- on pre compress: extract canonical insights for permanent
+  storage
+- Information flows: memory → session-context → many turns →
+  memory
+
+  Level 3 — Per-day A-loop  :
+- Daily checkpoint cron ( no agent: true ) writes YAML stub
+- Voice-audit sample
+- Name-the-voice log integration
+- Information flows: per-session outputs → daily-aggregated
+  state
+
+  Level 4 — Per-week / per-month B/C loops  :
+- Weekly review cron (B-loop)
+- Monthly direction-check cron (C-loop)
+- Per master-development compounding-loops application
+- Information flows: daily-aggregated → weekly-trends →
+  monthly-direction
+
+  Level 5 — Per-quarter D-loop  :
+- External substrate integration
+- Major canonisations + ADR-creation
+- Information flows: trends → external-context →
+  doctrine-evolution
+
+What makes them CLOSED:
+-   No information escape   (per master-security cicada-coded-
+  opsec) — sealed/ never crosses to public-container
+-   Every loop's output is captured   — no data loss; per GC-
+  002 no-deletion
+-   Loops compose   — Level-1 turn-outputs feed Level-2
+  session-state feed Level-3 daily feed Level-4 weekly feed
+  Level-5 quarterly
+-   Reverse-flow exists   — quarterly canonisations modify
+  daily-context injection; the loops feed BACK
+
+
+- domains/voice/voice-as-ongoing-audit — voice loop
+  application
+  per-turn application
+
+
+- Source file:  domains/technical/master-technical.md  §Closed

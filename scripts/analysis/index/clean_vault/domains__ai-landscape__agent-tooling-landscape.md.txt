@@ -1,0 +1,40 @@
+
+
+   The claim
+
+The agent-tooling landscape (Hermes Agent, Anthropic Claude Code,
+Cursor, Cline, Manus, OpenAI ChatGPT-with-tools, Devin, Lovable,
+Replit-Agent, Grok, Codex CLI, etc.) IS her competitive field.
+She knows the field as an intelligence read, not just as
+task.
+
+
+Each tool has its own incentives, capability frontier, deployment
+schema-as-moat, what differentiates each is the system prompt +
+the medium-term economy is agent-fleets-as-products built on
+this infrastructure.
+
+   Detail
+
+Field shape (as of 2026-05):
+-   Anthropic   — Sonnet 4.5/4.6, Claude Code 2.0, Claude for
+-   Cursor, Windsurf, Cline   — IDE-embedded agents; differ
+  primarily in tool-use schema
+-   Devin   — AI software engineer; persona pep-talk pattern
+-   Lovable   — web-app builder; stack-lock-as-competence
+-   Manus, Trae, Z.ai Code, Junie, Augment, Kiro   — long-tail
+  agent platforms
+-   Grok 4.3 + X-OAuth   — provider-surface per D-062b
+-   Codex CLI (OpenAI native)   — worker model per D-062b
+
+tier, cooperate-vs-adversarial posture, Tit-for-Tat history.
+adversarial.
+
+
+- model-platform-algorithm-profiles — the per-platform
+  profile structure
+  posture mechanic
+
+
+- Source file:  domains/ai-landscape/master-ai-landscape.md  §Agent-
+  updating)

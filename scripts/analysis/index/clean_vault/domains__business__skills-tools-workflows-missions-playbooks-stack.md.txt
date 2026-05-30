@@ -1,0 +1,47 @@
+
+  The Skills/Tools/Workflows/Missions/Playbooks stack
+
+   The claim
+
+The   STWMP stack   is the operational hierarchy of her
+deliverables: Skills (atomic Hermes-callable procedures) →
+Tools (composable utilities) → Workflows (multi-step
+(time-bounded operative pursuits) → Playbooks (canonical
+composes from levels below.
+
+
+agent-fleet.
+
+   Detail
+
+
+1.   Skills   — atomic Hermes-callable procedures with declared
+   capability; lives in  vault/scripts/hermes-skills/<name /
+
+2.   Tools   — composable utilities (CLI calls, API wrappers,
+   parsers, formatters); used BY skills; per master-technical
+   four-components-hermes-mapping.
+
+3.   Workflows   — multi-step sequences (skills + tools +
+   workflow = one operative-task automation.
+
+4.   Missions   — time-bounded operative pursuits (e.g. "atomize
+   quarterly may launch missions); missions compose workflows.
+
+5.   Playbooks   — canonical strategic frames (talking-points-
+   stack; living documents that reference layers below.
+
+agent-fleet IS the composition of her skills + tools + workflows
++ missions + playbooks; her CRAFT is the canonical-doctrine
+sitting above (the masters + atoms + seed-priors).
+
+
+  — skill-candidate flow
+- domains/technical/memory-provider-abc-d072 — Hermes
+  plugin architecture
+  schema-discipline layer
+- domains/development/ MOC development — development-layer
+  application
+
+
+- Source file:  domains/business/master-business.md  §The

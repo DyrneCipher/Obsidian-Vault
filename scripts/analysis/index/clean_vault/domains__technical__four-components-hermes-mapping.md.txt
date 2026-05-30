@@ -1,0 +1,54 @@
+
+  Four components → Hermes mapping
+
+   The claim
+
+Hermes Agent v0.14.0: (1) Memory = ChromaDB + MemoryProvider
+procedures; (3) Tools = composable utilities used by skills;
+(4) Cron / Scheduled-autonomy = native Hermes cron with
+ no agent  mode. Each maps to a specific Hermes layer.
+
+
+verified against actual Hermes Agent v0.14.0 architecture
+(hermes-agent.nousresearch.com docs + GitHub source). Cross-
+binds master-business STWMP stack.
+
+   Detail
+
+The four components and their Hermes mappings:
+
+  1. Memory   — ChromaDB embedded + MemoryProvider ABC
+- Hooks: prefetch (pre-query), sync turn (post-turn),
+  on session end, on pre compress
+- ChromaDB stores embeddings of atoms + substrate + insights
+
+  2. Skills   —  hermes-skills/<name /SKILL.md  callable
+procedures:
+- Each skill = YAML frontmatter (name, description, requires 
+  toolsets) + procedure-content
+- Hermes loads on demand; invoked via slash-command or
+  programmatic dispatch
+- Per master-business STWMP stack: top of the deliverable
+  hierarchy
+
+  3. Tools   — composable utilities used BY skills:
+- File I/O, ChromaDB queries, ripgrep, web fetches, etc.
+- Per Hermes plugin architecture: tools declared in
+  plugin.yaml  provides tools 
+  capability fence
+
+  4. Cron / Scheduled-autonomy   — Hermes native cron:
+-  ~/.hermes/cron/jobs.json  registration
+-  no agent: true  mode for non-inference jobs (zero per-
+  invocation cost)
+  output flows into memory
+
+The four-components together implement the Phase-5 deployable
+
+
+  topology
+  — STWMP business mapping
+  cadence
+
+
+- Source file:  domains/technical/master-technical.md  §Four

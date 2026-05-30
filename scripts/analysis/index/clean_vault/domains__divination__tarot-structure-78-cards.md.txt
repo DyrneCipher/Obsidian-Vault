@@ -1,0 +1,72 @@
+
+  Tarot — the 78-card structure
+
+  Core structural node of the tarot atom-set. The systems that  render  this
+  structure are in tarot-systems-rws-thoth-marseille; the lattice that
+   addresses  each card is in tarot-golden-dawn-correspondence-lattice; how
+  she  reads  it is in tarot-as-operative-diagnostic.
+
+   What it is
+
+A tarot deck is   78 cards   in two parts. This is the skeleton the reading craft
+hangs on — in this method a card has no operative meaning until its place in the
+structure is known.
+
+-   22 Major Arcana   (the trumps), numbered 0–21, The Fool → The World.
+  Universal archetypes / pivotal forces — the big structural movements of a
+  life, not the daily texture.
+-   56 Minor Arcana   in   four suits   of 14:
+  -   Ten pips   (Ace → Ten) — numbered cards, the everyday situations.
+  -   Four court cards   (Page, Knight, Queen, King — 16 total) — people, roles,
+    or modes of acting.
+  -   The four suits   map the four elements / four domains of life:
+      Wands   (Fire / will, drive, creativity),   Cups   (Water / emotion,
+    relationship),   Swords   (Air / intellect, conflict, decision),
+      Pentacles/Disks   (Earth / body, money, work).
+
+   The Fool's Journey (the Major Arcana as narrative)
+
+The 22 trumps read as a   loose archetypal arc  : The Fool (0) — pure
+unstructured potential — sets out and meets a sequence of archetypal
+teachers/trials (Magician, High Priestess, Empress, Emperor … Death, Tower …)
+reaching integration at The World (21). In this method it is a  map of a
+developmental process , not a predetermined script — which is why it pairs with a
+diagnostic (rather than predictive) stance: the cards are read as saying  which
+station of the journey is active , not what will happen.
+
+   Relation to the reading method
+
+-   Index the reading addresses.   Major = layer-3 / structural arc;
+  suit-and-number = layer-1 situational specifics; court = the  mode  of the
+  querent or another agent. The 78-card structure maps onto the
+  three-layer-reading-central-method.
+-   Four suits = four-element diagnostic.   Which suit dominates a spread is itself
+  read as a datum: many Swords = analysis/conflict; absent Cups = an avoided
+  emotional layer. This is the principle-of-Correspondence
+  (domains/lineage/kybalion-seven-principles) made operative — "as the
+  element, so the life-domain."
+-   Number-as-process.   Ace→Ten within a suit is read as a maturation curve (seed
+  → fulfilment → overripe Ten); the number indicates how far along a force is.
+
+
+The Fool's-Journey narrative is a   later interpretive overlay   (popularised
+20th-c.), not an original design intent of the historical decks; it functions as a
+teaching/reading frame, flagged as operative-fiction where treated as cosmic
+fact. Marseille numbering differs from the Golden Dawn/RWS order (Strength VIII
+↔ Justice XI swap — see tarot-systems-rws-thoth-marseille); the convention is
+carry-the-contradiction). Divinatory efficacy is not an established empirical
+fact.
+
+
+- tarot-systems-rws-thoth-marseille — the rendering traditions
+- tarot-golden-dawn-correspondence-lattice — the per-card address system
+- tarot-as-operative-diagnostic — reading the structure diagnostically
+- three-layer-reading-central-method — structure → the three layers
+- domains/lineage/golden-dawn-correspondence-synthesis — lineage of the
+  attributions
+- domains/lineage/kybalion-seven-principles — Correspondence (suit↔element)
+
+
+  Wikipedia  Major Arcana ; Fool's-Journey treatments (Numerologist.com,
+  Karma-and-Tide 78-cards-in-order). Cross-read against
+  domains/lineage/golden-dawn-correspondence-synthesis.

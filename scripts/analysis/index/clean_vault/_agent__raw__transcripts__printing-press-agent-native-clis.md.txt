@@ -1,0 +1,63 @@
+
+  Printing Press — agent-native CLIs (topic-record)
+
+   The claim (topic-evidenced; 35x UNVERIFIED)
+
+Agent-native CLIs are dramatically more token-efficient than
+MCP servers for equivalent capability:
+-   MCP servers   inject the full tool-schema into context on
+  (or near) every call + tend to return verbose structured
+  responses. The schema-overhead is paid repeatedly.
+-   Agent-native CLIs   are invoked by the agent like a shell
+  command; they return terse output; no per-call schema
+  injection.
+-   Claimed ratio  : ~35x token reduction (UNVERIFIED — see
+-    no agent  mode  : the agent calls the tool WITHOUT a full
+  agentic round-trip (no extra LLM-reasoning loop just to
+  invoke a deterministic tool).
+
+   Why kept — VALIDATES existing architecture
+
+
+   inference jobs (the daily-checkpoint, auto-git-push, audit
+   scripts). The Printing-Press substrate is independent
+   confirmation that no agent invocation is the token-efficient
+
+   SECURITY-surface + capability-fence. Printing-Press adds:
+   the schema also has a TOKEN-COST. Every tool-schema injected
+   into context is tokens spent. This is operationally relevant
+   token-budget + inference-time are scarce. The schema-as-moat
+   should be schema-as-LEAN-moat: declare what's needed, no
+   more.
+
+   Integration vectors
+
+  validates no agent cron pattern; informs the plugin
+  manifest design (lean tool-schemas)
+  adds the token-cost dimension to the schema-as-moat frame
+  token-efficiency matters acutely on the constrained envelope
+  tools, prefer agent-native-CLI pattern over MCP-server
+  pattern where the capability is deterministic
+  over-mcp  (a design-heuristic for tool-additions Phase-6+)
+
+
+routing-decision or architecture-choice DEPENDS on the 35x
+ratio, benchmark it at deployment-time on the actual KVM1 +
+Hermes runtime. The DIRECTIONAL claim (agent-native CLIs are
+more token-efficient than MCP servers) is plausible and
+SPECIFIC multiplier is not to be trusted without measurement.
+
+   Negative space (NOT carried)
+
+- The specific "Printing Press" tool itself — not adopted;
+  the PATTERN (agent-native-CLI + no agent) is what transfers
+- Any claim that MCP is "always wrong" — false; MCP has
+  legitimate uses (interactive, schema-rich, multi-turn
+  tools); the heuristic is "prefer CLI for deterministic
+  single-shot tools," not "never MCP"
+- The 35x figure as a planning-number — UNVERIFIED; do not
+  budget against it
+
+---
+
+claim requires deployment-time verification. Synthesised into

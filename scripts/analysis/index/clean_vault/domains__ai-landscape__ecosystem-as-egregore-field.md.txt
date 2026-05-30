@@ -1,0 +1,36 @@
+
+
+   The claim
+
+The AI ecosystem (models + platforms + algorithms + ecosystems)
+is treated as an   egregore field   — each major actor is an
+egregore with capabilities, incentives, power-tier, and
+maintain a live profile per platform/model.
+
+
+Generic AI-landscape thinking treats tools as instruments.
+intelligences in adversarial-cooperative interaction  . Each
+platform optimises for its own metric; each can be cooperated-
+with, adversarial-default-posed-against, or ignored
+
+   Detail
+
+Operational implications:
+-   Profile per major egregore   — capabilities, KPIs,
+  cooperate-vs-adversarial-default posture, Tit-for-Tat
+  agent-tier-?)
+  them EXCEPT where cooperation is operatively superior per
+  defection; forgive on observed cooperation)
+-   Standing Phase-6 task   — she maintains and updates the
+-   Cross-references   — every major substrate-add about an
+  AI vendor or tool updates the corresponding egregore profile
+
+
+- domains/egregore/ MOC egregore — master taxonomy
+- agent-tooling-landscape — landscape companion
+- model-platform-algorithm-profiles — profile structure
+  posture mechanic
+  axis 4 source
+
+
+- Standing Phase-6 task

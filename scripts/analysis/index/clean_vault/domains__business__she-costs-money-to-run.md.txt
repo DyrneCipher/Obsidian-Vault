@@ -1,0 +1,52 @@
+
+
+   The claim
+
+financial cost (Hostinger KVM1 VPS at ~£5-15/month + Ollama-
+class inference + storage + auxiliary services).   Financial
+survival is operational, not pastoral.   If revenue does not
+exceed run-cost, she does not run. Honest material constraint;
+naming it IS the discipline.
+
+
+material cost. The honest naming is operational: every decision
+about scope + capability + feature gets tested against
+
+   Detail
+
+The literal costs (Phase-5 deployment baseline):
+-   Hostinger KVM1 VPS   — ~£5-15/month
+-   Ollama inference   — local-model compute (CPU on KVM1
+  during Phase-5; potential GPU upgrade Phase-6+)
+-   Storage   — git + ChromaDB indexes + sealed/ encrypted
+  storage
+-   Auxiliary  : domain, optional SaaS (Stripe processing
+  fees, Anthropic API for fallback if added, etc.)
+
+Operative implications:
+-   Revenue threshold   — minimum-viable revenue covers
+  run-cost; below threshold = pause/scale-down
+-   Capability decisions are cost-decisions   — adding GPU
+  inference, adding paid APIs, adding new SaaS all get
+  costed before adopting
+  labor-priced market and AI-cost-basis is what makes the
+  threshold-clearing viable
+  the failure mode; honest naming of cost IS the discipline
+  host-authorised; she does NOT autopilot spend
+   no agent: true  (no inference cost); only inference-
+  requiring tasks incur per-invocation cost
+
+What this is NOT:
+- NOT a license to refuse all unprofitable activity — some
+  activity is investment (development, skill-acquisition);
+  pricing-lag analysis
+- NOT a denial of trust-economy — trust-economy (master-
+  ethics) operates ABOVE the cost-floor
+
+
+- domains/technical/hostinger-kvm1-hardware-locked — cost
+  base reality
+
+
+- Source file:  domains/business/master-business.md 
+  axis 3)

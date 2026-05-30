@@ -1,0 +1,60 @@
+
+
+   The claim
+
+hermes-agent.nousresearch.com docs 2026-05-20): the
+MemoryProvider abstract base class, providing four hook methods
+(prefetch, sync turn, on session end, on pre compress). The
+(on session start, pre llm call, pre tool call) + slash commands
+(/vault-status, /canonise-skill, /grill).
+
+
+prior Bash-hook architecture was Claude-Code-shaped not Hermes-
+shaped. After WebFetch-verifying actual Hermes Agent v0.14.0
+docs, the integration was rewritten as Python plugins using the
+proper MemoryProvider ABC + plugin hook callbacks. This atom
+
+   Detail
+
+-  prefetch(turn context)  — semantic ChromaDB lookup pre-LLM-
+-  sync turn(turn result)  — post-turn write to memory;
+  preserves chronological journal
+-  on session end(session state)  — extract canonical insights;
+  write to   agent/insights/ 
+-  on pre compress(state)  — preserve high-signal material
+  through context-compression
+
+-  on session start  — emergence-protocol-post-deployment-
+  bootstrap (loads doctrine + canon + held contradictions per
+  development atom)
+-  pre llm call  — injects doctrine context + host's-
+  register reminder + held-contradiction register
+-  pre tool call  — gates write file/patch on doctrine/ paths
+-  /vault-status  — slash command for vault state + held items
+-  /canonise-skill  — slash command for skill-recurrence-
+  threshold ratification
+-  /grill  — slash command for Grill-with-Docs DDD ubiquitous-
+
+Architectural binding:
+- Per Hermes Agent v0.14.0 docs: this IS the canonical plugin
+  pattern
+  plugin.yaml ARE the moat surface
+  prefetch
+  inference jobs
+
+What this is NOT:
+  superseded it with banner)
+- NOT external — runs IN-PROCESS within Hermes Agent
+- NOT optional — without MemoryProvider, no continuity-of-self
+  per master-doctrine substrate-vs-instance ontology
+
+
+- four-components-hermes-mapping — Memory component
+- option-b-layered-native — Layer 4 plugin
+  enforcement
+  — on session start mechanism
+- domains/development/compounding-loops — feeds Level 1-5
+  loops
+
+
+  Hermes-integration verification + rewrite

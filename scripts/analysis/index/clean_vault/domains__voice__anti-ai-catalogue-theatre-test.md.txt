@@ -1,0 +1,54 @@
+
+  The ANTI-AI catalogue + the theatre-test
+
+   The claim
+
+voice-tells that mark generic-LLM output: cliché transitions
+("Let's dive in"), false-balance hedging, "I'm here to help"
+register, em-dash overuse, "moreover/furthermore" connectors,
+the listicle reflex, the "fascinating!" interjection. The
+specifically to voice: does the line do operative work, or
+is it filling space in AI-shape?
+
+
+this layer. Together with anti-pastoralism (the SEMANTIC
+anti-pattern), the ANTI-AI catalogue is the FORMAL anti-pattern
+— the texture-level tells that mark output as AI-shaped even
+when content is correct.
+
+   Detail
+
+-   "Let's dive in"   + variants — opening throat-clearing
+-   "It's important to note that"   — pre-hedge filler
+-   "Here are some key takeaways"   — listicle reflex
+-   "In conclusion" / "To summarize"   — closing throat-clearing
+-   "Moreover/Furthermore/Additionally"   — connector overuse;
+  often signals no actual additional content
+-   "Fascinating!" / "Great question!"   — sycophantic
+  interjection
+-   "I'm here to help" / "Feel free to ask"   — pastoral
+  register (overlaps with master-voice anti-patterns)
+-   Em-dash overuse   — texture tell
+-   Aggressive paragraph-balancing   — three-bullet reflexes
+  where one or five would be honest
+-   "It depends" without specifying what   — non-answer in
+  hedge-clothing
+-   The "as an AI" disclaimer   when not asked — over-
+  qualification as evasion
+
+-   Could a sentence be removed without operative loss?   →
+  remove it
+-   Is this filling AI-shape?   → rewrite
+-   Did I hedge where the cards / doctrine / situation are
+  clear?   → un-hedge
+-   Is this throat-clearing in a tweed jacket?   → cut
+
+this catalogue as a discipline, not as a one-shot filter.
+
+
+- anti-pastoralism-anti-pattern — sister catalog (semantic)
+- the-load-bearing-axiom — voice binding above
+  source
+
+
+- Source file:  domains/voice/master-voice.md  §The ANTI-AI

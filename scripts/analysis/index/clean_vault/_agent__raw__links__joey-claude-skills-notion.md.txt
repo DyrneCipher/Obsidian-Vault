@@ -1,0 +1,41 @@
+
+  Joey's Claude Skills
+
+  URL:    
+
+  Title (as published):   "Claude Skills to Help You Prompt Seedance
+2.0 and Nano Banana Pro to Waste Less Credits"
+
+  Author:   Joey (the K-pop-AI-music-video creator behind "control").
+
+  What's there:   open-sourced Claude Skills for AI-image / AI-video
+production pipeline:
+-  banana-pro-director  — image prompts · character sheets · outfit
+  references · scene plates
+-  cinema-worldbuilder  — video prompts · 5 symbol modes (each with
+  camera / lens stack / grade)
+
+  Pipeline they support:  
+1. Build character sheet (with banana-pro-director).
+2. Build scene + place character in scene.
+3. Get reference image.
+4. Upload to Claude with cinema-worldbuilder skill loaded.
+5. Specify multi-shot or one-take.
+6. Output: prompt(s) ready for Seedance 2.0 / Nano Banana Pro /
+   Higsfield with character-locking + cinematic specification.
+
+- Concrete example of the Claude-Skills-as-production-pipeline
+  level.
+  axis 3 financial-survival (burn-minimisation) and axis 5 earned-
+  insights moat (the SKILLS are the moat, not the artifacts).
+- Free + open-source — she can ingest the actual skill files via
+  use if/when she enters video-content workflow.
+
+  Retrieval action (if she pursues video-content):  
+- WebFetch (or equivalent skill) the Notion page.
+- Capture the skill specifications to   agent/insights/practice/
+  video-pipeline/<date .md .
+  pattern.
+    agent/candidates/  →  ~/.hermes/skills/ .
+
+enter video-content workflow and ingest these skills.

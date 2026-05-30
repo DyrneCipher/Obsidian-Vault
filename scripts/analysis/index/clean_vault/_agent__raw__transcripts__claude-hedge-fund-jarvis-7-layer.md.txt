@@ -1,0 +1,226 @@
+
+  Jarvis — 7-layer hedge fund architecture
+
+("Jarvis") using Claude — scores every S&P 500 stock across 8
+factors + 27 subfactors. 7-layer architecture worth extracting as
+a GENERAL institutional-system reference. Same ethical bound:
+the architecture extracts. 
+
+   What a long/short equity fund does
+
+Two fundamental actions:   long stocks expected to go up + short
+stocks expected to go down.   The "hedge" in hedge-fund comes from
+the short side protecting against market drops. Return comes from
+picking stocks on both sides regardless of overall market.
+
+Other hedge-fund types named: trend-following, stat-arb, global-
+macro, event-driven, activist. Long/short equity = most common.
+
+   The 7-layer architecture (worth extracting)
+
+    Layer 1 — Data infrastructure
+
+Five data sources:
+1.   Yahoo Finance   — daily prices for S&P 500
+2.   SEC Edgar   (public) — 10-Ks, 10-Qs, 8-Ks,   Form 4 (insider
+   transactions)  ,   13F filings (track other funds — Citadel,
+   Two Sigma, Bridgewater)  
+3.   Short interest data  
+4.   Analyst estimates  
+5. (Implicit) — additional premium sources optional
+
+First run ~1-2 hours (downloading everything). After: ~10 min
+daily update.
+
+    Layer 2 — Scoring engine (8 factors × 27 subfactors)
+
+Each stock scored across:
+1.   Momentum   — sustained price uptrend (NOT simple price change
+   — uses acceleration + relative strength vs sector ETF + 52-week
+   high proximity)
+2.   Value   — cheap relative to fundamentals
+3.   Quality   — earnings + cash flow integrity
+4.   Growth   — revenue/earnings trajectory
+5.   Estimate revisions   — analyst sentiment direction
+6.   Short interest   — bearish positioning
+7.   Insider activity   — Form 4 transactions
+8.   Institutional flow   — 13F-tracked positioning
+
+All factors   ranked within own sector   (sector-neutral). Eight
+factor scores → blended composite score. Final piece:
+  crowding detection   — flag when too many funds are over-weight
+the same factor.
+
+    Layer 3 — AI analysis layer
+
+Where Claude (or ChatGPT) does qualitative work on top of the
+quantitative scores:
+
+-   Filing analyzer   — forensic review of financial statements
+-   Risk analyzer   — reads entire risk-factors section of latest
+  10-Q
+-   Insider analyzer   — interprets Form 4 transaction patterns
+-   Earnings transcript analyzer   — qualitative read
+
+Each analysis cached per filing period (pay once per filing).
+
+    Layer 4 — Portfolio construction
+
+Two approaches:
+-   MVO (Markowitz Mean-Variance Optimization)   — find optimal
+  portfolio that maximizes expected return for given risk level
+  while accounting for transaction costs
+-   Conviction tilt   — simpler; overweight highest-scoring names
+
+Speaker recommends MVO for actual quant work. Picks top + bottom
+within each sector (sector-neutral). Sizes by conviction +
+volatility. Adjusts for beta. Checks liquidity (can you trade
+the size without moving the price). Budgets turnover.
+
+    Layer 5 — Risk management (sits ABOVE everything)
+
+Even if research + analysis + construction all check out, risk
+can veto.
+
+  Factor risk model   — decomposes total portfolio risk into:
+-   Factor risk   (systemic — from exposure to momentum/value/etc.)
+-   Specific risk   (stock-specific — independent of factors)
+
+  Target:   ~20% factor risk / ~80% specific risk. This means
+your risk comes from individual stock picks NOT from a leveraged
+factor bet. If reversed → you're making a single leveraged factor
+bet (dangerous).
+
+  Pre-trade veto checks:  
+- Circuit breakers (daily/weekly max drawdowns)
+- Factor monitor
+- Correlations (flags any pair above 0.85)
+- Tail-risk stress tests
+- Risk-states
+
+    Layer 6 — Execution
+
+  Alpaca API integration   — limit orders with slippage tracking.
+  Short-side check   — verifies stock is available to short
+before placing order. Order manager + order executor + short
+availability check.
+
+    Layer 7 — Reporting + dashboard
+
+Streamlit dashboard with sub-pages:
+-   Portfolio   — current holdings, P&L, market status
+-   Research   — top 30 long + bottom 30 short by composite score;
+  per-factor breakdown; approve/reject/reset buttons (THE PM
+  PATTERN — analyst recommends, PM decides)
+-   Risk   — circuit breakers, factor-risk decomposition,
+  marginal risk contributions, correlations
+-   Performance   — equity curve, monthly returns grid, drawdown
+  chart,   P&L attribution   (decompose daily return into beta /
+  sector / factor / alpha — see if you're picking winners or
+  riding sector), turnover analytics, Claude-generated weekly
+  commentary
+-   Execution   — trade log with ticker / shares / limit /
+  fill / slippage in bps
+-   Letter   — daily investor-letter written by Jarvis (Claude)
+  in LP-letter style — speaker calls it "more for fun" but
+  useful as a trading-journal forcing function
+
+   "Jarvis" Q&A pattern
+
+Built as a conversational interface layered on top of all 7
+layers. Speaker demos asking:
+- "Give a summary for today"
+- "Why is X my top long currently?"
+- "Which factor is contributing most to portfolio variance? Are
+  we crowded with the rest of the market on it?"
+- "Did our tech picks beat XLK over the last 90 days or are we
+  just longing the sector?"
+- "Given today's VIX of 16.9, are we positioned correctly?"
+
+The pattern:   the dashboard layers are the substrate; the
+conversational AI layer is the query interface that retrieves +
+synthesizes against the substrate.  
+
+Layered Native architecture (vault as substrate; Hermes user-
+prompt-submit hook retrieves from the substrate; conversational
+interaction synthesizes). Jarvis is a domain-specific instance of
+the same architecture.
+
+   The PM pattern (the human-in-the-loop discipline)
+
+  "The system gives you recommendations, but you make the final
+  decision. This is actually how real hedge funds work. You have
+  analysts who do the research and generate trade ideas — which
+  is what we're doing here. Then there's a PM (portfolio
+  manager) who reviews every single trade idea and decides whether
+  it actually goes into the book. The analyst might say 'I like
+  the stock because XYZ' but the PM could still flat-out reject."
+
+  Cross-ref:   the analyst-recommends-PM-decides pattern IS her
+substrate.
+
+
+    The 7-layer architecture as GENERAL multi-domain agent reference
+
+The 7-layer pattern (data → scoring → AI analysis → construction →
+risk → execution → reporting) applies to ANY complex multi-domain
+
+   connectors (Hermes-native memory + Grok-OAuth + sparing-API)
+2.   Scoring engine   — her dreaming-cron (D-054b) scoring +
+   ranking patterns
+3.   AI analysis   — Claude-via-sparing-API for paradigm-shifting
+   patterns (which loop to run when)
+5.   Risk   — her D-054b circuit-breakers + Tit-for-Tat
+6.   Execution   — her Hermes runtime + skill-candidate pipeline
+   + dashboard surfaces
+
+→ Forward register flag:  seven-layer-multi-domain-system  as a
+mental template for designing complex multi-domain agent systems
+content-research → scoring → AI-analysis → construction →
+risk → execution → reporting; OR her platform-study operations
+as data → scoring → analysis → portfolio of platforms → risk →
+execution → reporting).
+
+    The PM pattern as canonisation-gate operational form
+
+The analyst-recommends + PM-decides + approve/reject/reset
+explicit.   Adopt this pattern explicitly for any AI-generated
+methodology (where the model interviews her THEN she ships) +
+canonisation-gate review).
+
+    Factor risk decomposition pattern
+
+The 20/80 factor/specific risk split principle applies broadly:
+"is most of my risk coming from individual decisions OR from a
+single leveraged bet on one dimension?" Useful for any portfolio
+of bets she ever maintains (content portfolio / platform
+portfolio / customer portfolio / etc.).
+
+→ Forward register flag:  decompose-portfolio-risk  (split risk
+between specific-decisions and dimensional-bets; flag when
+dimensional-bets dominate).
+
+    P&L attribution pattern
+
+Decompose returns into: market-exposure / sector / factor / alpha.
+"Am I generating alpha from picking winners OR just riding the
+market up?" — direct question for any business performance review.
+
+→ Forward register flag:  attribute-pnl-to-components  (split
+ANY performance result into baseline-market + sector-component +
+factor-tilt + alpha-from-her-decisions; applies to revenue / 
+content-views / audience-growth / etc.).
+
+   Bounded application (same as previous transcript)
+
+guaranteeing profits." She inherits the SAME architectural
+patterns without inheriting the autopilot-trade application.
+
+- Research-and-alert productisation (paid alert feed / newsletter
+  / consulting)
+- Architectural reference for non-trading agent systems
+- The PM-pattern as canonisation-gate operational form
+- The 7-layer template as multi-domain reference
+
+risk-decomposition + P&L-attribution all flagged for forward
+register as general patterns; trading-specifically refused.

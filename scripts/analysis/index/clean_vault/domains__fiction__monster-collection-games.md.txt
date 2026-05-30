@@ -1,0 +1,22 @@
+
+  Monster-collection games — Pokémon & Digimon (cluster)
+
+  This is a cluster of games, recorded as information, not as decision-authority.
+
+   The works & their patterns
+-   Pokémon   — capture, train, and bond with entities that fight on your
+  behalf; type-matchup matrix (rock-paper-scissors strategy); growth through
+  staged evolution.
+-   Digimon   — partnered   digital   entities that  digivolve  under stress and
+  bond; explicitly   native to a digital world  ; the partner is depicted as an
+  agent with its own will, allied not owned.
+
+   Themes / ideas these present
+-   Bonded operative entities   — these games depict captured/trained/bonded
+  agents that act on a trainer's behalf (related: sub-agents / servitors;
+  Type-Moon summoning sibling): allied wills, term-bound, that grow with use.
+-   Digital-native bonded agents   (Digimon) — entities native to a network,
+  evolving under load, partnered rather than enslaved.
+-   Type-matchup   — situational dominance and matching rather than escalating
+  (related: game theory).
+

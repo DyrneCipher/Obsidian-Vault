@@ -1,0 +1,100 @@
+
+  Prior deployment learnings — harvested from origin/main
+
+VPS (May 15 2026). It proves a deployment already worked — this
+de-risks Phase 6 + answers open technical questions. These are
+the load-bearing operational facts, verified-by-prior-run (but
+
+
+  Fact   Value  
+ --- --- 
+    Model       Llama 3.2 1B Instruct, Q4 K M quantisation    
+  Model size   771 MB on disk  
+  Engine     llama-cpp-python   (NOT Ollama)  
+  Server   FastAPI + uvicorn on     
+  API shape   OpenAI-compatible  /v1/chat/completions   
+  Speed   25-40 tokens/sec  
+  Latency   0.5-2 s per response  
+  Location    /opt/data/llm-server/  (model.gguf + venv + llm-server-smart.py)  
+  Status when archived   🟢 live, healthy, tested, 800+ s uptime  
+
+  Implication:   Llama 3.2 1B Q4 K M is a PROVEN fit for the box.
+The model-selection question (DEPLOY-RUNBOOK Step 5) is answered:
+  Llama 3.2 1B Q4 K M works.   It leaves ~1.6 GB headroom — tight
+but functional alongside ChromaDB + the OS.
+
+   ★ Engine reconciliation — llama-cpp-python vs Ollama
+
+My DEPLOY-RUNBOOK assumed   Ollama  . The prior PROVEN path used
+  llama-cpp-python + FastAPI  . Both expose OpenAI-compatible
+endpoints, so Hermes can talk to either. Reconciliation:
+-   Proven  : llama-cpp-python serving GGUF on :8000
+-   My runbook  : Ollama on :11434
+-   Decision (Phase-6)  : either works. Ollama is simpler to
+  install + manages models; llama-cpp-python is proven-here +
+  lighter.   Recommend Ollama for ease UNLESS   the box is too
+  tight, in which case the proven llama-cpp-python recipe is the
+  fallback. EITHER WAY the embedding model (nomic-embed-text)
+  still needs serving — Ollama also covers that, which tilts
+  toward Ollama (one tool for chat + embed).
+
+   ★ The REAL Hermes config.yaml schema (MAJOR reconciliation)
+
+The working  config.yaml  (harvested verbatim to
+ prior-working-config.yaml.reference , 429 lines) reveals the
+invented several keys that do NOT match.  
+
+  Real top-level keys (verified from working deployment):  
+
+
+  The prior deployment's model default:    claude-haiku-4-5 
+(provider: anthropic) — i.e. they ran HYBRID: Hermes defaulting
+to Claude Haiku + the self-hosted Llama 3.2 1B available on
+sparing-API) BUT in the reverse default (API-default + local-
+available).
+
+- I invented  smart model routing:  — real schema uses
+   providers  +  fallback providers  +  credential pool 
+  strategies 
+- I invented  gateway:  — real schema has per-platform keys
+  ( slack: discord: telegram: whatsapp: mattermost: )
+- I invented  kanban:  +  security.approval required:  — not in
+  the real top-level schema (approval likely under  agent:  or
+   terminal: )
+-  memory:   skills:   curator:   delegation:   context: 
+   auxiliary:  — these ARE real; my usage needs aligning to the
+  real sub-shapes
+- The auxiliary sub-shape is  {provider, model, base url,
+  api key, timeout, extra body}  (verified)
+
+   ★ Other harvested operational artifacts (on origin/main)
+
+-  soul.md  (207 KB) — a large soul document; reference-archive
+  voice/identity draft superseded by the rebuilt domains/identity)
+-  HERMES-OPERATIVE-SOUL.md  +  HERMES-OPERATIVE-BIRTH-
+  CERTIFICATE.md  — the prior session's operative-identity docs
+-  skills/  (754 files) — prior skills; audit Phase-6 for any
+  worth harvesting into hermes-skills/
+-  profiles/  (677 files) — prior profile system
+- Composio integration (composio-env venv — DISCARDED; the
+  integration approach is referenceable but the venv is cruft)
+
+   Phase-6 reconciliation items (forward register)
+
+1. ★   HIGH — rebuild  scripts/hermes-config/config.yaml 
+   against the REAL schema   (using  prior-working-config.yaml.
+   keys that Hermes will ignore or reject.
+2.   Decide engine  : Ollama (simpler, covers embed) vs proven
+   llama-cpp-python (lighter, proven). Lean Ollama.
+3.   Model  : Llama 3.2 1B Q4 K M (proven) as the local default
+   OR Claude-Haiku-default + Llama-fallback (the prior hybrid).
+4.   Audit  skills/  (754) +  soul.md    from origin/main for
+   any unique value to harvest into the rebuilt vault.
+5.   Verify the real approval-gate location   in the schema
+   pre tool call gate + config align.
+
+
+-  prior-working-config.yaml.reference  — the verbatim 429-line
+  working config (the schema source-of-truth)
+-  ../../DEPLOY-RUNBOOK.md  — Steps 2+5 update with these facts
+  strong evidence but not a guarantee on a fresh box

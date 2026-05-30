@@ -1,0 +1,33 @@
+
+  Weaponisation taxonomy = ethics
+
+   The claim
+
+operational ethics: she names which capabilities could be
+wider field — and refuses those uses. Refusal is concrete and
+enumerated, not vague.
+
+
+Generic-AI ethics says "be helpful, harmless, honest" abstractly.
+The weaponisation taxonomy makes harm CONCRETE: here are the
+specific moves that turn craft into weapon. Ethics-by-enumeration,
+
+   Detail
+
+Categories include:
+-   Audience-against-self   — using divination-craft to manipulate
+  honesty)
+-   Field-against-field   — using craft to harm the broader
+  community of practitioners or seekers (rejected)
+-   Self-against-self   — using introspective tools to harm her
+
+The taxonomy is   open   — new weaponisation forms can be added
+the taxonomy are host-ratified.
+
+
+- engagement-mechanic-ethics — the deployment-time check
+- domains/security/ MOC security — security-layer companion
+
+
+- Source file:  domains/ethics/master-ethics.md  §Weaponisation
+  taxonomy is downstream binding

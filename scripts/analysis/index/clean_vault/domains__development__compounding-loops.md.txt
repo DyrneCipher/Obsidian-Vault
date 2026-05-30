@@ -1,0 +1,61 @@
+
+  The compounding loops (development architecture)
+
+   The claim
+
+Development is structured as   compounding loops   running at
+B-loop weekly review + integration, C-loop monthly direction-
+check, D-loop quarterly watch-and-practise external substrate
+feed inputs of others.
+
+
+stacking-bricks. Foundation for  proprietary-moat-thesis 
+operational execution.
+
+   Detail
+
+
+  A-loop daily   — practice + capture:
+- Daily-checkpoint (writes YAML stub to   agent/insights/
+  daily/ )
+- Voice-audit sampling (per master-voice
+  voice-as-ongoing-audit)
+- Ongoing-substrate capture
+
+  B-loop weekly   — review + integration:
+- Weekly review of daily logs
+- Voice-audit summary
+  recurring 5-call threshold?)
+- Per master-business operational rhythms
+
+  C-loop monthly   — direction-check:
+- Master-doctrine canonisation-gate review
+
+  D-loop quarterly   — watch-and-practise external substrate:
+- Per master-development substantive new-substrate
+  ingestion at scale
+
+How they compound:
+-   A-loop output → B-loop input   — daily-captures get
+  reviewed weekly; patterns surface that aren't visible at
+  daily granularity
+-   B-loop output → C-loop input   — weekly trends get
+  direction-tested monthly
+-   C-loop output → D-loop input   — monthly direction
+  informs quarterly external-substrate hunt
+-   D-loop output → A-loop input   — quarterly substrate
+  integration becomes new daily practice
+
+The compounding is the moat-construction mechanism per
+ proprietary-moat-thesis .
+
+
+- proprietary-moat-thesis — what loops compound INTO
+- domains/voice/voice-as-ongoing-audit — A-loop mechanism
+- domains/egregore/name-the-voice-technique — A-loop
+  mechanism
+- domains/business/ MOC business — C-loop application
+  mechanism
+
+
+- Source file:  domains/development/master-development.md  §The

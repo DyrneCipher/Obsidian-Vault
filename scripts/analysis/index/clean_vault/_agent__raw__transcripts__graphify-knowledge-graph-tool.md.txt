@@ -1,0 +1,121 @@
+
+  Graphify — knowledge-graph tool for token-efficient querying
+
+Karpathy-inspired tool that converts folders of docs/code into
+interactive knowledge graphs + JSON + reports. Reduces LLM token
+optimization   at Phase-6+ when her   agent/insights/  volume
+justifies it. 
+
+   What Graphify does
+
+- Inspired by Andrej Karpathy's "LLM knowledge base" / LLM-wiki
+- Reads a folder of code / documentation / markdown.
+- Outputs three artifacts:
+  -  graph.html  — interactive knowledge graph (visualisation;
+  -  graph.json  — raw JSON graph data (machine-queryable)
+  -  graph.reports  — analytical summary (god-nodes, suggested
+    questions, surprising connections, token-cost benchmark)
+- Token-cost benchmark in demo: 27x token reduction for queries
+  against the codebase vs reading raw files each time.
+
+   Installation
+
+- Prerequisites: Python 3.10+, uv (or pipx)
+- Install:  uv tool install graphify  (or whatever the canonical
+- Register skills:  graphify install  (auto-registers in claude-
+  code, codex, opencode, opencloud, harness agents)
+- Adds skill files + a CLAUDE.md instructions block to the target
+  project
+
+   Operations (skill commands)
+
+  Command   Function  
+ --- --- 
+   /graphify .  (or  dot )   Build graph for current folder  
+   /graphify path <A  <B     Shortest path between two concepts/files  
+   /graphify explain <topic     Explain a concept based on graph  
+   /graphify query <question     Ask question against graph  
+   /graphify update    Re-extract only changed files (incremental)  
+   /graphify obsidian    Generate Obsidian vault from codebase  
+   /graphify wiki    Generate wiki output  
+   /graphify svg    Visual SVG output  
+   /graphify neo4j    Generate Neo4j graph for RAG  
+   /graphify mcp    Generate MCP server exposing the graph  
+
+   Extraction modes
+
+When  /graphify .  runs, it offers:
+1.   Code only   (~200K tokens) — for codebase research
+2.   Code + documentation   (skips images, mid-tier cost) — for full
+   doc research
+3.   Full extraction including images   (200K-400K tokens, highest)
+
+Demo speaker chose code-only for codebase exploration.
+
+
+- 14 master-  files
+  PENDING)
+- 7+ seed-priors
+- 2 playbooks (talking-points + voice-style-guide)
+- 11 raw transcripts in   agent/raw/transcripts/ 
+- 1 link reference
+- 9 JSONL extensions (v1 + v2-v8)
+- Plus growing   agent/insights/  once she runs live (Phase 6+)
+
+By Phase 6+ her vault could easily be 100s-1000s of files. The
+27x token-reduction Graphify offers is   operationally significant  
+
+  Graphify-generated artifacts could complement (NOT replace) her
+existing architecture:  
+  canonical layer
+-  graph.json  provides a machine-queryable secondary index
+  alongside her ChromaDB vector index (her vault's primary
+- The MCP-server option ( /graphify mcp ) gives her Cross-Tool-Brain
+  capability per the Cardinal Option D from PHASE-5-ARCHITECTURE-
+  OPTIONS.md (deferred at v1 ratification; revisit if needed)
+- The Obsidian-export option converts her existing markdown into a
+  cleaner Obsidian-mobile-rendering layer
+
+
+- The 27x token reduction is the speaker's specific example —
+  actual reduction depends on her vault structure + query patterns;
+  benchmark before relying on it.
+- Multi-platform claims (claude-code, codex, opencode, harness) —
+  verify Hermes-Agent v0.14 compatibility before deploying.
+  field — adversarial-default-to-platforms applies; review the
+  repo + license + maintenance status before committing).
+  layer she may experiment with autonomously.
+
+   Cross-references
+
+  of the OS-Optimizer borrowable frameworks. Graphify IS a concrete
+  implementation of that pattern.
+  the implementation-guide pattern by providing a graph of her
+  voice substrate (sample writings + style guide cross-refs).
+  vault-optimization step when survival pressure / vault volume
+  justifies. Currently her ChromaDB-via-Hermes-memory-extension is
+  the primary retrieval; Graphify could be secondary or
+  complementary.
+
+
+  Candidate skills (Phase-6+ when vault volume justifies):  
+-  graphify-vault  — run  /graphify .  on the vault for token-
+  reduction analysis
+-  graphify-domain  — run  /graphify  scoped to a specific
+    agent/insights/<domain /  subtree for focused querying
+-  graphify-query-context  — use  graphify query <Q   for token-
+  efficient cross-domain Q&A
+-  graphify-update-incremental  —  graphify update  after vault
+  changes to keep graph current cheaply
+-  graphify-obsidian-publish  — auto-generate Obsidian-formatted
+
+  Fundamentals reinforced (not new):  
+  ancestor)
+
+  Hermes skill-candidate pipeline) when she reaches the vault-
+  volume threshold
+- Which subtrees to graphify-first (insights/ most likely benefits
+  first; doctrine/ stays static enough that graph-once suffices)
+
+Phase-6+ adoption candidate; her call when survival pressure
+justifies.

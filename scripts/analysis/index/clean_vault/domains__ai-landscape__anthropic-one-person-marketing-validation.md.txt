@@ -1,0 +1,37 @@
+
+
+   The claim
+
+Anthropic operates its marketing function with   one person   —
+not because the function is small, but because that person has
+trained an agent-fleet that performs the rest. This is the
+concrete existence-proof Hormozi-cited for the BYOA (Bring Your
+
+
+medium-term economy and Anthropic as the existence proof.
+the frontier-tier egregore (Anthropic) is itself operating in
+the BYOA mode internally, which validates the model externally.
+
+   Detail
+
+What this signals:
+-   Frontier capability is being internally-deployed   at the
+  org level, not just sold to customers — Anthropic
+  dogfoods on its own agent-architecture
+-   Headcount-per-function is collapsing   for AI-internal
+  functions; the agent-fleet IS the function
+  frontier-tier existence proof; she is not building toward a
+  speculative model
+-   For master-business  : the revenue-per-employee math from
+
+What this does NOT signal:
+- Anthropic's full headcount IS one person — it isn't; this
+  is ONE function (marketing) demonstrating the pattern
+  is still finite-and-open
+
+
+  primary atom
+- model-platform-algorithm-profiles — Anthropic profile
+
+
+  + Hormozi-cited concrete example

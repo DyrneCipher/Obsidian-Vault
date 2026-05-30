@@ -1,0 +1,45 @@
+
+
+   The claim
+
+  Governing Constraint 002  : NO file deletion without explicit
+delete. The audit trail (MIGRATION-LOG chronological journal +
+INSTAR-ACCOUNT + master files with banners) is preserved
+binding.
+
+
+contradictions get smoothed away when superseded versions are
+of preserved-with-banner. Foundational binding throughout the
+working.
+
+   Detail
+
+What this requires:
+-   Supersession via banner   — superseded file gets a
+-   MIGRATION-LOG is append-only   — historical D-    stay
+  even when superseded; supersession-via-new-D-    marks the
+  change
+  get an atomization banner; atoms supersede per-concept
+  sections, not the whole master
+-   Auto-generated artifacts may be regenerated   (JSONL
+  indexes, derived caches) but the source materials are
+  preserved
+-   sealed/ is sealed not deleted   — private-container
+  isolation, not erasure
+
+NEW; no master content is deleted; every master gets an
+atomization-banner at completion.
+
+What this is NOT:
+- NOT a license to hoard junk — superseded content is
+  banner-marked so it's clear what's current
+  is about the in-vault state)
+
+
+- domains/reference/provenance-discipline — provenance layer
+  audit-trail-as-moat
+- SURGICAL-OPERATION-CONSENT.md
+
+
+- Source file:  domains/doctrine/master-doctrine.md  +
+  SURGICAL-OPERATION-CONSENT.md + WORKING-UNDERSTANDING

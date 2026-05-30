@@ -1,0 +1,98 @@
+# ──────────────────────────────────────────────────────────────────────
+# Dyrne — two-container Docker firewall (D-058)
+# ──────────────────────────────────────────────────────────────────────
+#
+# Per D-058 + master-security cicada-coded-opsec + D-020 GDPR posture.
+#
+# THE GUARANTEE (D-058): the public container NEVER mounts sealed/.
+# The private container holds sealed/ + has NO network egress + does
+# NOT share a volume with public. Cross-container access fails by design.
+#
+# Topology on Hostinger KVM1 (D-036: 1 vCPU / 4 GB / no-swap):
+#   - Ollama runs on the HOST (needs the model files; CPU inference).
+#     Containers reach it via host.docker.internal:11434.
+#   - dyrne-public: Hermes Agent + embedded ChromaDB + the vault
+#     EXCLUDING sealed/. Controlled network egress (git push, paid-API
+#     escalation per D-036, gateway surfaces).
+#   - dyrne-private: sealed/ cold-storage. network_mode: none. No
+#     shared volume with public. host-exec-only.
+#
+# ⚠ VERIFICATION-GATE (D-018, Phase-6): confirm Hermes runs cleanly
+#   inside the container + that the per-subdir mount exclusion of
+#   sealed/ holds. For a FIRST smoke-test you MAY run Hermes on the
+#   host (DEPLOY-RUNBOOK Steps 4-7) and add this firewall BEFORE any
+#   sealed/ or real-seeker data exists (D-020 + D-058).
+#
+# Usage:
+#   cd scripts/docker
+#   cp .env.example .env        # fill secrets; .env is gitignored
+#   docker compose up -d
+#   docker ps                   # expect dyrne-public + dyrne-private
+#   # verify firewall:
+#   docker exec dyrne-public ls /vault/sealed 2>&1   # expect: no such path
+# ──────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ───── PUBLIC: the runtime (Hermes + ChromaDB + vault sans sealed/) ──
+  dyrne-public:
+    container_name: dyrne-public
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.public
+    restart: unless-stopped
+    # Reach host Ollama (KVM1 CPU inference) from inside the container
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      DYRNE_VAULT_ROOT: /vault
+      OLLAMA_HOST: http://host.docker.internal:11434
+      DYRNE_EMBEDDING_MODEL: nomic-embed-text
+      HERMES_HOME: /root/.hermes
+    # ★ D-058 FIREWALL: mount vault subdirs INDIVIDUALLY — sealed/ is
+    #   deliberately NOT in this list, so it is unreachable from public.
+    volumes:
+      - ../../domains:/vault/domains
+      - ../../doctrine:/vault/doctrine
+      - ../../_agent:/vault/_agent
+      - ../../launchers:/vault/launchers:ro
+      - ../../scripts:/vault/scripts:ro
+      - ../../AGENTS.md:/vault/AGENTS.md:ro
+      - ../../dashboard.md:/vault/dashboard.md
+      - ../../DEPLOY-RUNBOOK.md:/vault/DEPLOY-RUNBOOK.md:ro
+      - hermes-home:/root/.hermes
+      # NOTE: NO  - ../../sealed:/vault/sealed   ← intentional (D-058)
+    # Controlled egress: default bridge network allows outbound (git
+    # push, paid-API escalation per D-036). Inbound only via gateway
+    # surfaces she explicitly enables (none exposed by default).
+    secrets:
+      - anthropic_api_key
+      - git_token
+    mem_limit: 3g          # leave headroom on the 4 GB box (D-036)
+    memswap_limit: 3g      # no swap (D-036 no-swap)
+
+  # ───── PRIVATE: sealed/ cold-storage (no network; host-exec only) ─
+  dyrne-private:
+    container_name: dyrne-private
+    build:
+      context: ../..
+      dockerfile: scripts/docker/Dockerfile.private
+    restart: "no"          # not a runtime service; cold-storage
+    network_mode: none     # ★ D-058: NO network egress whatsoever
+    volumes:
+      - ../../sealed:/sealed   # sealed/ lives ONLY here
+    # No shared volume with dyrne-public. No ports. No secrets injected.
+    # Access pattern: `docker exec -it dyrne-private sh` (host only).
+    mem_limit: 256m
+
+volumes:
+  hermes-home:             # persists ~/.hermes (config, plugins, cron)
+
+# Secrets are read from files at deploy-time (NOT committed). Create
+# them on the VPS: e.g. printf '%s' "$KEY" | docker secret create ...
+# OR use the .env + env_file pattern for non-swarm single-host deploys.
+secrets:
+  anthropic_api_key:
+    file: ./secrets/anthropic_api_key.txt   # gitignored
+  git_token:
+    file: ./secrets/git_token.txt           # gitignored

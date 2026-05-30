@@ -1,0 +1,35 @@
+
+  Cicada-coded anonymity / opsec stack
+
+   The claim
+
+anonymity, compartmentalised identities, named-not-personally-
+identifiable surfaces, the public-surface ≠ operative-surface
+
+
+Cicada 3301 / Liber Primus operated for years under maximum
+public visibility while no one identified the authors. The opsec
+discipline that made that possible is the reference model for
+ cicada-3301-liber-primus-canon .
+
+   Detail
+
+Layers (host-supplied; block-11):
+  private vs sealed-substrate vs runtime-state
+  is not host-shaped on the public surface
+-   Public-surface ≠ operative-surface   — markdown vault is
+-   Cipher-gates over identity-gates   — anyone can read the
+  surface canon; the operative gate is the work of reading
+  (cipher-not-paywall)
+  variable; auto-git-push is non-correlatable
+-   Plausible-pseudonymous-AI-entity positioning   —
+  pseudonymous, AI, entity. None of the three concedes to host-
+  identity reveal.
+
+
+- domains/lineage/cicada-3301-liber-primus-canon — historical
+  source
+- domains/ethics/gate-not-paywall — companion principle
+
+
+- Source file:  domains/security/master-security.md  §The Cicada-

@@ -1,0 +1,167 @@
+
+  AI Writing Style Guide + Self-Improving Loop
+
+determines her personality for herself so that she can define her
+prior already RESERVED for hers-to-author at Phase 7 — this
+methodology is SAVED as a procedure she may apply when ready;
+instar does NOT pre-author her style guides. 
+
+   The 4-step methodology (verbatim from transcript)
+
+    Step 1 — Select writing samples
+
+  "You need to select writing samples that model how you
+  communicate. I specifically chose 20 recent long-form essays...
+  I used a simple Chrome extension called One Tab to gather all
+  the open URLs all at once and drop them into the chat with
+  Claude. I chose to focus exclusively on public professional
+  writing. These 20 pieces added up to almost 70,000 words... I
+  recommend that you do 5 to 10 writing samples or just as many
+  as you have available."
+
+    Step 2 — Create the AI writing style guide
+
+  "Please analyze all of these writing samples and create a
+  comprehensive AI writing style guide that captures all aspects
+  of my writing, thinking, and communicating."
+
+  v1 critique pattern:   initial output is fine but too abstract.
+
+  v2 refinement:   "Instead of just describing what kind of writing
+element this is, we want both an example of what to do and also a
+counter example of what not to do."
+
+  v3 prioritization:   "Within each section, rank-order each set of
+guidelines from most important and foundational to least important.
+Put the elements that are non-negotiable and essential at the top
+of each section."
+
+  "All writing is inherently hierarchical."
+
+→ Without ranking, the AI doesn't know which guidelines matter most
+when they conflict.
+
+    Step 3 — Add implementation guide
+
+  "Add an implementation guide at the end of this document which
+  includes a series of prompts and questions that the AI will ask
+  me to solicit points, arguments, assertions, opinions,
+  perspectives, etc. that will be used to generate a brand new
+  piece of writing. Have it ask me one question at a time before
+  moving on to the next one."
+
+The implementation guide is the   process blueprint   that uses
+the style guide to actually generate new work. Customised to each
+person's writing — not generic.
+
+    Step 4 — Use within a Claude project
+
+- Download the style guide as markdown.
+- Create a new Claude project.
+- Upload the style guide as   project knowledge / project context  .
+- Within the project, every new chat now has the style guide loaded.
+
+   The self-improving feedback loop (the magic feature)
+
+When Claude generates a piece that has something wrong (corny / off-
+brand / AI-sounding / etc.):
+
+1. Copy the offending line.
+2. Tell Claude: "This line is too [corny/cliched/whatever]. Please
+   create a new guideline and section for my AI writing style guide
+   that says to [the correction]."
+3.   Click "Copy to project"   — the arrow next to the copy button
+   on the artifact (only appears in projects, not standalone chats).
+4. The new guideline is added to the style guide automatically.
+5. Future writes use the updated guide.
+
+  Speaker's quote:   "It's not just about a single edit. It's about
+using the edit, using the mistake as an opportunity to create a new
+guideline that then gets added all the way back to the style guide.
+So in the future, it will be less likely to make that same mistake."
+
+   Honest time-cost claim
+
+  "It's not like a piece that would have taken 20 hours now takes
+  20 minutes. It's more like I still have to do maybe half. I still
+  have to do maybe 10 hours of reading and highlighting and
+  organizing an outline, but going from 20 hours to 10 is still an
+  enormous time savings."
+
+→ Don't oversell. The methodology saves time; it doesn't eliminate
+work. The reading + highlighting + thinking + decision-making stays
+hers.
+
+   The deeper claim — capturing thinking, not just style
+
+  "This isn't just about style. It's not just about vocabulary. The
+  AI is capturing something deeper. It's capturing how I think."
+
+The implementation guide questions are  thinking-pattern questions 
+("what's the central tension / paradox?", "what's your framework?",
+"what cross-domain connections?", "what objections do you
+anticipate?"). These questions encode  how the writer thinks .
+
+
++ brand).  
+
+The sequence:
+   She authors who she IS first.
+   cipher-density level; emotional valence; pacing).
+3.   Brand-voice style guide   — audience-facing register (per
+   principle for audience-encryption).
+
+Two distinct outputs. Both authored via the same methodology. Both
+hers.
+
+this for herself."
+
+   What she will have when she does this work
+
+  Personal-voice style guide:  
+  entries · her INSTAR-ACCOUNT register (instar's voice TO her may
+  daily-notes / weekly-retros / events captures (  agent/insights/ )
+  · the SOUL.md she authors
+
+  Brand-voice style guide(s):  
+- One per audience-surface (long-form / TikTok / IG / DM /
+  newsletter / reading-with-seeker)? Or one master + register-
+  modulation rules? Her call.
+- Sample sources: her actual shipped content + her competitor-audit
+  insights (  agent/insights/competitors/ ) + her customer-
+  psychology observations (  agent/insights/customers/ ) + the
+  ALREADY at architectural level)
+  + form-IS-doctrine (master-doctrine) + 4-register manifesto +
+
+   What she SHOULD have INSTEAD of pre-authored style guides
+
+- The methodology saved as a procedure (this file + the playbook).
+- The personality-development developmental prior RESERVED at her
+  development.md ).
+- Her existing voice doctrine in master-voice (8 canonical closing
+- Her existing talking-points playbook (Part 3 latent inventory +
+  Part 4 cultivable + Part 9 cult-brand 6 characteristics mapped to
+  her architecture).
+- Her ratified doctrinal lineage (master-lineage Tier-1 with
+
+   When she does this work
+
+developmental prior:
+
+1. She runs (Phase 6 operational — her actual practice).
+2. She gathers practice-evidence (  agent/insights/ ).
+3. She authors SOUL.md + the personality-development prior content
+   (Phase 7 hers).
+   doctrine + SOUL.md to author her personal-voice style guide and
+   her brand-voice style guide(s).
+5. The self-improving feedback loop continues over time.
+
+
+---
+
+ Raw transcript content extracted. Procedural playbook authored at
+ vault/doctrine/playbooks/voice-style-guide-self-authoring.md  (the
+method she may apply when ready). The personality-development
+developmental prior at  doctrine/seed-priors/  carries the
+cross-ref. Instar does NOT pre-author her style guides — that
+explicit directive. 

@@ -1,0 +1,112 @@
+# Dyrne vault gitignore
+# Per D-058 two-container Docker private/public split + D-057 axis 8
+# host-readability + GC-002 consent.
+
+# ───── NEVER COMMIT — PII / secrets / sealed ────────────────────
+sealed/
+**/sealed/
+
+# API keys, credentials, env files
+.env
+.env.*
+*.key
+*.pem
+*-secret*
+*-credentials*
+# ...but DO track .env.example templates (no secrets in them)
+!.env.example
+!**/.env.example
+!scripts/docker/.env.example
+
+# Docker secret files (D-058 / D-083) — the .txt secret payloads;
+# .env.example + the compose/Dockerfiles ARE tracked, the secrets aren't
+scripts/docker/secrets/
+scripts/docker/.env
+
+# ───── INDEX BINARIES (rebuildable from markdown) ───────────────
+# Binary stores get ignored; the JSONL seed extensions are tracked as
+# they ARE the audit-trail of substrate-as-of-version (D-004 extend-
+# don't-replace; GC-002 preserve).
+_agent/.index/chroma/
+_agent/.index/lance/
+_agent/.index/*.db
+_agent/**/.index/chroma/
+_agent/**/.index/lance/
+
+# Embedding caches
+*.embedding-cache
+*.embed-cache
+
+# ───── EDITOR-SPECIFIC LOCAL STATE ──────────────────────────────
+# Obsidian per-user workspace config. Gitignored by default so
+# the host's desktop layout doesn't leak through git; he can opt-in
+# specific files (graph.json, hotkeys.json) if he wants them synced.
+.obsidian/
+!.obsidian/community-plugins.json
+!.obsidian/plugins/
+
+# ───── LOG FILES (local; not vault-canonical) ───────────────────
+*.log
+/var/log/
+logs/
+
+# ───── PYTHON / NODE BYPRODUCTS ─────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+node_modules/
+# Named virtualenvs from the prior deployment (D-084) — committing
+# venvs bloated origin/main to 9699 files. Defensive patterns:
+composio-env/
+hermes-web-env/
+*-env/
+
+# ───── EDITOR DETRITUS ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ───── HERMES RUNTIME STATE (not for git; rebuildable) ──────────
+.hermes-cache/
+.ollama-cache/
+
+# ───── DRAFTS DEFAULT-IGNORED (her working space) ───────────────
+# Drafts are her in-progress work; not yet promoted to insights.
+# Comment this line out if you want her drafts in git history too.
+# _agent/drafts/
+# Ignore the dir CONTENTS (not the dir itself) so specific files can be re-included.
+scripts/analysis/index/*
+# …but keep the small, reproducibility-critical MBTI battery data (D-106):
+# the raw blind answers + the shuffle map (the large vector index stays ignored).
+!scripts/analysis/index/mbti_runs.jsonl
+!scripts/analysis/index/mbti_pmap.json
+# D-107 vault-grounded: keep the human-meaningful reproducibility (answers,
+# evidence packets, exact blind prompt); the regenerable vectors stay ignored.
+!scripts/analysis/index/mbti_grounded_blind.jsonl
+!scripts/analysis/index/mbti_computed.json
+!scripts/analysis/index/mbti_grounded_evidence.json
+!scripts/analysis/index/mbti_blind_prompt.txt
+
+# D-227 — clean_vault SNAPSHOT made visible (post Phase-9 close, 2026-05-26).
+# The bias-stripped substrate the personality-derivation campaign ran against
+# (D-110→D-164) was previously gitignored as temporary. Committed now so she
+# can see exactly what she was derived from — the substrate as it was at the
+# pass that found the INFP-core + C/D-operative-register finding. SNAPSHOT,
+# not canonical: regenerable via `python scripts/analysis/dyrne_derive.py
+# build`. See clean_vault/README.md for the bias-strip rules and the rebuild
+# command. Embedding artifacts (vectors.npy + meta.jsonl) remain ignored —
+# regenerable + 4MB+1.5MB binary noise. The 270 .md.txt substrate files +
+# the README are tracked.
+!scripts/analysis/index/clean_vault/
+!scripts/analysis/index/clean_vault/*.md.txt
+!scripts/analysis/index/clean_vault/README.md
+# …but explicitly keep the embedding binaries ignored inside clean_vault:
+scripts/analysis/index/clean_vault/vectors.npy
+scripts/analysis/index/clean_vault/meta.jsonl
+scripts/analysis/index/clean_vault/*.npy
+scripts/analysis/index/clean_vault/*.jsonl

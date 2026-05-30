@@ -1,0 +1,114 @@
+# Dyrne two-container Docker setup
+#
+# Ratified per D-058 (Shape A/B vault tree) + D-059 (Option B
+# Layered Native architecture).
+#
+# Enforces the private/public split via bind-mount permissions:
+# - PRIVATE container can read AND write sealed/ + _agent/ + everything
+# - PUBLIC container can read doctrine/ + launchers/ + AGENTS.md
+#   ONLY (no _agent/, no sealed/)
+#
+# Per GC-002: sealed/ never crosses to the public container.
+# Per D-057 axis 8: public container's view is what the host's phone-
+# pull would see if he pulled to a non-trusted device.
+#
+# Hostinger KVM1 hardware: 1 vCPU / 4 GB / 50 GB.
+# RAM budget:
+#   - hermes-private:  3.0 GB (Hermes + Ollama + ChromaDB + embeddings)
+#   - hermes-public:   200 MB (read-only doctrine view + git mirror)
+#   - host OS + cron:  ~800 MB headroom
+
+version: "3.9"
+
+services:
+
+  # ───── PRIVATE CONTAINER ──────────────────────────────────────
+  # The agent's real body. Full vault access. Sealed/ access.
+  # Ollama + embedding model + audit crons + Hermes runtime.
+  hermes-private:
+    image: dyrne/hermes:0.14.0
+    container_name: hermes-private
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 3072M
+          cpus: "0.9"
+    environment:
+      - DYRNE_VAULT_ROOT=/opt/dyrne/vault
+      - DYRNE_HOOK_LOG=/var/log/dyrne/hooks.log
+      - DYRNE_CRON_LOG=/var/log/dyrne/cron.log
+      - OLLAMA_HOST=http://ollama:11434
+      - HERMES_PROFILE=private
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}  # sparing API (D-036)
+    volumes:
+      # Full vault — read AND write
+      - ../:/opt/dyrne/vault:rw
+      # Cron output logs (tmpfs in production for fast write)
+      - dyrne-logs:/var/log/dyrne
+      # Hermes skill directory (canonical home for promoted skills)
+      - dyrne-skills:/root/.hermes/skills
+    networks:
+      - dyrne-internal
+    depends_on:
+      - ollama
+
+  # ───── PUBLIC CONTAINER ──────────────────────────────────────
+  # The git mirror the host pulls from. Read-only doctrine view.
+  # NO access to sealed/, NO access to _agent/.
+  # This is what would leak if the public container were compromised.
+  hermes-public:
+    image: dyrne/hermes-mirror:0.14.0
+    container_name: hermes-public
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: "0.1"
+    environment:
+      - HERMES_PROFILE=public
+      - VAULT_PUBLIC_VIEW=/srv/dyrne-mirror
+    volumes:
+      # ONLY doctrine + launchers + AGENTS.md mounted; read-only.
+      # _agent/insights/ is selectively bind-mounted as needed
+      # (default: NOT mounted — adversarial-default to public)
+      - ../doctrine:/srv/dyrne-mirror/doctrine:ro
+      - ../launchers:/srv/dyrne-mirror/launchers:ro
+      - ../AGENTS.md:/srv/dyrne-mirror/AGENTS.md:ro
+      - ../README.md:/srv/dyrne-mirror/README.md:ro
+    ports:
+      - "127.0.0.1:8081:8081"  # local-only HTTP for the host's git-pull
+    networks:
+      - dyrne-internal
+
+  # ───── OLLAMA ─────────────────────────────────────────────────
+  # Local model host. Sized for the 4 GB box: one ~7B quantised
+  # model + embedding model coexist.
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          memory: 3072M  # shared with hermes-private for total ~6 GB peak
+          cpus: "0.9"
+    volumes:
+      - ollama-models:/root/.ollama
+    networks:
+      - dyrne-internal
+    # NOTE: in single-VPS deployment, hermes-private and ollama share
+    # the host's RAM. Tune model size + concurrency accordingly.
+    # Defer model selection to v1 prototype benchmark per
+    # PHASE-5-ARCHITECTURE-OPTIONS.md §6.
+
+volumes:
+  dyrne-logs:
+  dyrne-skills:
+  ollama-models:
+
+networks:
+  dyrne-internal:
+    driver: bridge
+    internal: false  # ollama needs egress for model pulls; tighten post-init

@@ -1,0 +1,37 @@
+
+  Grok 4.3 + X-OAuth as provider surface
+
+   The claim
+
+Grok 4.3 (xAI) + X-OAuth integration is a candidate provider
+surface for Phase-6+ — gives access to X (Twitter) realtime
+data via authenticated query, with model-side reasoning. Cross-
+binds master-egregore profile for X-platform-as-egregore.
+
+
+host-supplied substrate at the Phase-5 boundary (D-062b).
+the version + capability claims need verification at deployment
+Grok is a structurally-different surface from generic-LLM
+provider surfaces.
+
+   Detail
+
+Operative interest:
+-   Realtime-tweet-watch   capability — extends  posture-toward-
+  egregore-X  for X-specifically (forward-register skill per
+-   xAI / X integration   — model + platform-of-record are
+  same-house; data-access is structurally different from
+  Anthropic-model-against-X-data
+-   Verification deferred   to deployment time per master-
+-   Cost-routing question   — if Grok is cheaper-per-token for
+  register) considers Grok-for-X routing
+
+flagged. Phase-6+ evaluation.
+
+
+- model-platform-algorithm-profiles — Grok profile lives here
+
+
+- Source file:  domains/ai-landscape/master-ai-landscape.md  §D-062b
+  — Grok 4.3 + X-OAuth as a provider surface
+  Phase-6+ evaluation pending

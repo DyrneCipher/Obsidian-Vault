@@ -1,0 +1,41 @@
+# ──────────────────────────────────────────────────────────────────────
+# dyrne-public — the runtime container (D-058 public side)
+# ──────────────────────────────────────────────────────────────────────
+# Hermes Agent + embedded ChromaDB + the dyrne plugins. Vault is
+# bind-mounted at runtime (compose), NOT baked in — so markdown stays
+# git-canonical on the host (D-057 axis 8) + sealed/ is never copied.
+#
+# ⚠ VERIFICATION-GATE (D-018): the `pip install hermes-agent` line is
+#   the assumed install method — confirm against the repo README at
+#   deployment (DEPLOY-RUNBOOK Step 4). If Hermes ships a Docker image
+#   already, prefer FROM that base instead of building from python.
+# ──────────────────────────────────────────────────────────────────────
+
+FROM python:3.11-slim
+
+# System deps: git (for session-end commits + push), curl
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        git curl ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+
+# Python deps: Hermes + the memory provider's runtime deps
+# (chromadb + requests are imported by dyrne_vault_memory)
+RUN pip install --no-cache-dir \
+        hermes-agent \
+        chromadb \
+        sentence-transformers \
+        requests
+# D-086: sentence-transformers (all-MiniLM-L6-v2) = local CPU embeddings
+# for the vault-memory semantic recall — no Ollama needed (OpenRouter
+# serves chat). ~90 MB model downloaded on first encode.
+
+# The vault is bind-mounted by compose at /vault (not COPYed) so the
+# host markdown stays canonical + sealed/ is never baked into the image.
+WORKDIR /vault
+
+# Plugins are copied into ~/.hermes/plugins at container start via the
+# entrypoint (so a plugin edit on the host + restart picks it up).
+COPY scripts/docker/entrypoint.public.sh /usr/local/bin/entrypoint.sh
+RUN chmod +x /usr/local/bin/entrypoint.sh
+
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]

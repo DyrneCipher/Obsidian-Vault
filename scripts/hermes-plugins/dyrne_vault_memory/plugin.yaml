@@ -1,0 +1,33 @@
+name: dyrne-vault-memory
+version: 1.0.0
+description: |
+  Vault-as-Hermes-memory provider per D-057 axis 1 (Hermes-native
+  memory-layer extension, NOT bolt-on RAG framework). Implements
+  MemoryProvider ABC with ChromaDB semantic retrieval over markdown-
+  in-git vault. Ratified at D-059 v2 plan-gate.
+
+# type: memory_provider per verified Hermes v0.14 contract (2026-05-23).
+# NOTE (D-018 verification-gate): the config docs reference `type:` while
+# the memory-provider-plugin guide shows name/version/description/hooks.
+# Both `type` and `kind` declared below until confirmed at deployment-time
+# `hermes plugins` install — harmless if one is ignored.
+type: memory_provider
+kind: exclusive
+author: dyrne-instar
+requires_env:
+  - name: DYRNE_VAULT_ROOT
+    description: "Path to the Dyrne vault root (e.g. /opt/dyrne/vault)"
+    secret: false
+# hooks: lists the optional lifecycle methods this provider implements
+# (verified contract 2026-05-23). Required methods (name/is_available/
+# initialize/get_tool_schemas/handle_tool_call/get_config_schema/
+# save_config) are implied by the ABC, not listed here.
+hooks:
+  - prefetch
+  - queue_prefetch
+  - sync_turn
+  - on_session_end
+  - on_pre_compress
+  - on_memory_write
+  - system_prompt_block
+  - shutdown

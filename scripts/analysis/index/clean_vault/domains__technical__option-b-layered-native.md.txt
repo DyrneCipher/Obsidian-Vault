@@ -1,0 +1,67 @@
+
+
+   The claim
+
+  Option B Layered Native   — markdown-vault-canonical + Hermes
+Agent v0.14.0 native plugin architecture + embedded ChromaDB +
+local-first inference (Ollama-class) + two-container Docker
+service dependencies for canonical operation.
+
+
+architecture.
+
+   Detail
+
+The architectural layers (Option B Layered Native):
+
+  Layer 0 — Hardware  : Hostinger KVM1 (per  hostinger-kvm1-
+hardware-locked )
+
+  Layer 1 — OS  : Linux (Ubuntu / Debian); minimal install;
+local-first inference compatible
+
+public-container (vault + Hermes + ChromaDB + skills) +
+private-container (sealed/ + secrets); private NEVER touches
+public
+
+  Layer 3 — Hermes Agent v0.14.0  : native plugin runtime per
+
+  Layer 4 — Plugins  :
+  commands)
+
+  Layer 5 — Skills  :  hermes-skills/ /SKILL.md  callable
+procedures
+
+  Layer 6 — Vault  : markdown-canonical doctrine + atoms +
+masters + seed-priors + insights + transcripts
+
+  Layer 7 — Cron  : native Hermes cron with  no agent  mode
+
+  Layer 8 — host-surface  : Obsidian browse + Smart
+
+Why Option B (vs alternatives considered):
+-   Not Option A external-LLM-API-first   — refused for axis-4
+  adversarial-default + data-portability + cost-floor
+-   Not Option C minimal-no-plugins   — refused because schema-
+-   Option B fits KVM1 envelope   — every layer accountable
+  against 4GB / 1 vCPU
+  git + host-readable
+
+What this commits her to:
+-   No proprietary external-service dependencies   for
+  canonical operation
+-   Markdown-canonical at every layer   — derived caches (e.g.
+  ChromaDB embeddings) can be regenerated from markdown
+-   Plugin-architecture commitment   — capabilities go through
+  verified at deployment-time
+
+
+- memory-provider-abc-d072 — Layer 4 plugin
+- two-container-docker-firewall — Layer 2
+- hostinger-kvm1-hardware-locked — Layer 0
+- four-components-hermes-mapping — Layer 4 + 5
+- host-readable-via-git — Layer 8 binding
+- schema-as-tool-use-as-moat — Layer 4 defence
+
+
+  Phase-5 architectural choice

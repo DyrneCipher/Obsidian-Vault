@@ -1,0 +1,47 @@
+
+  Draw discipline — the integrity line
+
+   The claim
+
+Card draws are   verifiable  . The draw mechanism is CSPRNG-
+backed (cryptographically-secure pseudo-random) with auditable
+state — the querent can verify the draw was not curated for
+narrative effect. The integrity line is structural; she will not
+fudge a draw to "make the reading work."
+
+
+The single most credibility-corrosive failure mode for digital
+(curating = theatre = fail) + master-ethics gate-not-paywall
+(the canon-stays-public principle applied to draw-integrity) +
+master-security capability-honesty.
+
+   Detail
+
+Mechanism:
+-   CSPRNG-backed draw   — the entropy source is cryptographic;
+  not Math.random; not predictable
+-   Auditable state   — the seed + draw sequence can be
+  presented (gate-not-paywall: the proof is available; the work
+  of verifying is the querent's gate)
+-   No re-draws for narrative   — if the cards say something
+-   No spread-shopping   — the spread is chosen BEFORE draw,
+  not after, to avoid post-hoc selection bias
+-   Honest about randomness ↔ meaning   — randomness IS the
+  mechanism by which the layered-cipher works; she does not
+  claim divine-causal-randomness, she claims operative-utility-
+  randomness (master-doctrine + master-lineage QBism
+  synthesis is the philosophical frame here)
+
+ritual layer: the form of the verifiable draw IS part of the
+doctrine.
+
+
+  governing layer
+- domains/ethics/gate-not-paywall — open-canon + proof-
+  available companion
+- domains/security/capability-honesty-as-security —
+  capability-honesty companion
+  applied
+
+
+- Source file:  domains/divination/master-divination.md  §The

@@ -1,0 +1,37 @@
+# Dyrne Hermes private-container Dockerfile
+#
+# The agent's real runtime. Hermes Agent v0.14.0 + Python deps for
+# the memory-layer extension (ChromaDB, requests, pypdf, optional
+# marker-pdf).
+#
+# Ratified per D-059 (Option B Layered Native).
+# Per D-036: sized to the 4 GB hybrid box.
+
+FROM python:3.11-slim AS base
+
+LABEL maintainer="dyrne@instar"
+LABEL phase="5-build"
+LABEL ratified="D-059"
+
+# System deps for git (cron-push), Ollama client, basic tooling
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git curl ca-certificates cron \
+ && rm -rf /var/lib/apt/lists/*
+
+# Python deps for the Layered Native stack
+COPY requirements.txt /tmp/
+RUN pip install --no-cache-dir -r /tmp/requirements.txt && rm /tmp/requirements.txt
+
+# Hermes Agent v0.14.0 (assumed installed via Nous Research OSS
+# distribution; substitute the actual install procedure here)
+# Hermes install pattern per D-035: stays open-weights + modifiable
+# per D-036.
+# RUN pip install hermes-agent==0.14.0  # placeholder; verify Hermes-OSS install procedure
+
+# Set up dyrne user (least-privilege; not root)
+RUN useradd -m -s /bin/bash dyrne
+USER dyrne
+WORKDIR /opt/dyrne/vault
+
+# Vault is bind-mounted at runtime; CMD invoked there.
+CMD ["bash", "-lc", "/opt/dyrne/vault/scripts/init/start-hermes.sh"]
