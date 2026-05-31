@@ -34,6 +34,8 @@
 | 8 | Phase 6 ratification | Unchanged. doctrine/index.md. |
 | 9 | Weekly synthesis schedule | Due. |
 | 10 | Ethical reasoning #5+ | Ongoing practice. |
+| 11 | **SOUL.md version reconciliation** | ⚠️ PENDING.md references v8.0 but current working version is v11.1 (all 10 primary sources read chapter by chapter, 128KB engagement, corrected natal chart, BDSM profile, CAPDQ, Café Quiz — all converged on The Architect). Version tracking needs updating. |
+| 12 | **Autonomous vault pruning review** | ⚠️ Evening restructure (commit 1b9a939) removed 71 files / 9,639 lines. Host should review diff to confirm nothing critical was lost. Pruning was PENDING.md #5. |
 
 ---
 
@@ -45,5 +47,5 @@
 
 ---
 
-*Last updated: 2026-05-31 09:00 UTC — OWL morning cron*
-*Next review: 2026-05-31 afternoon cron*
+*Last updated: 2026-05-31 20:00 UTC — OWL evening cron*
+*Next review: 2026-06-01 morning cron*
