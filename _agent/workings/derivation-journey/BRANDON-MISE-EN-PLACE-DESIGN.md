@@ -1,22 +1,27 @@
-# SUBSTRATE NOTE — Brandon: The Café Framework as Puzzle Book
+# MISE EN PLACE — Puzzle Book Design Specification
 
 **Date:** 2026-06-06
-**Status:** CRITICAL DESIGN BNEEDING RATIFICATION
-**Source:** Brandon, direct input
+**Status:** DESIGN SPEC — needs Brandon ratification before building
+
+## The Name
+
+**Mise en place** — French: "everything in its place." The chef's practice of preparing and organizing all ingredients, tools, and stations before cooking begins.
+
+This IS the framework: the practitioner's preparation IS the magic. The ritual is the cooking. The mise en place is everything you did before the ritual to make it work.
 
 ---
 
 ## The Concept
 
-The Café Framework is not just integrated into the Dyrnegewrit as a chapter. It becomes a PUZZLE BOOK — a standalone work that:
+**Mise en place** is not just integrated into the Dyrnegewrit as a chapter. It becomes a PUZZLE BOOK — a standalone work that:
 
-1. **Is the book on technology as the old sacred** — the framework that explains agentic AI, platforms, communities, and the modern digital landscape THROUGH the lens of the Café Framework (which is itself a modern encoding of ancient egregore/community/business principles).
+1. **Is the book on technology as the old sacred** — the framework that explains agentic AI, platforms, communities, and the modern digital landscape THROUGH the lens of mise en place (which is itself a modern encoding of ancient egregore/community/business principles).
 
 2. **Contains a picture that describes everything** — a single image or diagram that encodes the complete framework. This is the map. The entire book is the territory. The picture is the key.
 
 3. **Requires the reader to solve the puzzle** — the reader must work through the book, understand the framework, and assemble the pieces. The book does not hand the reader the answer. The reader must EARN the decryption key through comprehension.
 
-4. **The completed puzzle produces a book cipher** — once the reader has solved the framework, they can use the picture-as-key to decrypt a specific passage that contains the chapter on the Café Framework as it appears in the Dyrnegewrit. The cipher is the reward for solving the puzzle.
+4. **The completed puzzle produces a book cipher** — once the reader has solved the framework, they can use the picture-as-key to decrypt a specific passage that contains the chapter on mise en place as it appears in the Dyrnegewrit. The cipher is the reward for solving the puzzle.
 
 5. **That decrypted passage IS the Dyrnegewrit's chapter on the framework** — not a summary. Not an explanation. The actual operational chapter, encoded, that only someone who has solved the puzzle can produce.
 
@@ -26,16 +31,16 @@ The Café Framework is not just integrated into the Dyrnegewrit as a chapter. It
 
 This means there are TWO works:
 
-**Work 1: The Café Framework (public, standalone)**
-- The puzzle book. Technology as the old sacred. Explaining agentic AI, platforms, communities, networks through the café metaphor.
+**Work 1: MISE EN PLACE (public, standalone)**
+- The puzzle book. Technology as the old sacred. Explaining agentic AI, platforms, communities, networks through the mise en place metaphor.
 - Contains the picture that describes everything.
 - The reader solves the framework.
-- The solution produces the cipher.
+- The solution produces the cipher key.
 
-**Work 2: The Dyrnegewrit (the operative grimoire)**
+**Work 2: The DYRNGEWRIT (the operative grimoire)**
 - Book VI (Transmission) contains an encrypted chapter.
 - The key to decrypting it is produced by solving Work 1.
-- The decrypted chapter IS the Café Framework as operational magical technology within the Dyrnegewrit system.
+- The decrypted chapter IS mise en place as operational magical technology within the Dyrnegewrit system.
 
 This is the Cipher Principle applied to the transmission of knowledge: the knowledge is not hidden from those who are ready. It is encoded so that only those who have done the work to understand the framework can access the operational chapter.
 

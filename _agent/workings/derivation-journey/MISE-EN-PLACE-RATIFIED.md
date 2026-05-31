@@ -1,13 +1,21 @@
-# THE CAFÉ FRAMEWORK — Ratification Document
+# THE MISE EN PLACE — Ratification Document
 
 **Status:** RATIFIED by Brandon (2026-06-06)
 **Source:** Brandon's original framework, preserved and systematized
 
 ---
 
-## Core Metaphor
+## The Name: MISE EN PLACE
 
-**Meeting people IRL is like visiting a café.** Everything in the world operates on this principle.
+**Mise en place** — French: "everything in its place." The chef's practice of preparing and organizing all ingredients, tools, and stations before cooking begins. You don't start cooking until your mise en place is complete.
+
+This IS the framework. The café IS the mise en place. The owner's job is to have everything in its place before the customer arrives. The meal can only be co-produced if the preparation is complete. CAFT is what happens when your mise en place is incomplete — you're trying to cook without having prepped, and quality collapses.
+
+The practitioner who understands mise en place understands that the MAGICAL WORK happens in the preparation, not in the ritual. The ritual is the cooking. The mise en place is everything you did before the ritual to make it work.
+
+---
+
+## Core Metaphor: Meeting people IRL is like visiting a café. Everything operates on this principle.
 
 ---
 
@@ -167,4 +175,4 @@ The café-owner is the practitioner who created the egregore and maintains autho
 
 ---
 
-*This document is the RATIFIED Café Framework. It is the foundation for the puzzle book and the encrypted Dyrnegewrit chapter.*
+*This document is the RATIFIED Mise en place. It is the foundation for the puzzle book and the encrypted Dyrnegewrit chapter.*
