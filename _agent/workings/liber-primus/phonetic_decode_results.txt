@@ -1,0 +1,528 @@
+LIBER PRIMUS PHONETIC DECODE RESULTS (v5)
+====================================================================================================
+
+Total pages: 74
+Phonetic mapping: {'ᚠ': 'f', 'ᚢ': 'u', 'ᚣ': 'y', 'ᚦ': 'th', 'ᚩ': 'o', 'ᚪ': 'a', 'ᚫ': 'ae', 'ᚱ': 'r', 'ᚳ': 'c', 'ᚷ': 'g', 'ᚹ': 'w', 'ᚻ': 'h', 'ᚾ': 'n', 'ᛁ': 'i', 'ᛄ': 'j', 'ᛇ': 'eo', 'ᛈ': 'p', 'ᛉ': 'x', 'ᛋ': 's', 'ᛏ': 't', 'ᛒ': 'b', 'ᛖ': 'e', 'ᛗ': 'm', 'ᛚ': 'l', 'ᛝ': 'ng', 'ᛞ': 'd', 'ᛟ': 'oe', 'ᛠ': 'ea', 'ᛡ': 'io'}
+
+
+================================================================================
+Page  8 | len=187 | coverage=94.5% | unrec= 11
+Raw:     thelossofdiuinitythecircumferencepracticesthreebehauiorswhichcausethelossofdiuinityconsumptionweconsumetoomuchbecausewebeleiuethefollowngtwoerrorswithinthedeceptionwedonothaueenoughorthereisnotenough
+Decoded: the loss of [d] i [u] in ity the circumference practice [s] three be ha [u] i or [s] which cause the loss of [d] i [u] in ity consumption we consume too much be cause we bel [e] i ue the follow [n] [g] two error [s] within the deception we do not ha ue enough or there is not enough
+
+================================================================================
+Page 10 | len=192 | coverage=93.8% | unrec= 13
+Raw:     mostthngsarenotworthpreserungadherencewefollowdogmasothatwecanbelongandberightorwefollowreasonsowecanbelongandberightthereisnothngtoberightabouttobelongisdeathitisthebehauiorsofconsumptionpreseruationandadheren
+Decoded: most th [n] [g] [s] a re not worth [p] re se run [g] adherence we follow dogma so that we can belong and be right or we follow reason so we can belong and be right there is noth [n] [g] to be right about to belong is de at hit is the be ha [u] i or [s] of consumption [p] re se [r] [u] a tion and adhere [n]
+
+================================================================================
+Page 11 | len=169 | coverage=91.5% | unrec= 15
+Raw:     cethathaueusloseourprimalityandthusourdiuinitysomewisdomamassgreatwealthneuerbecomeattachedtowhatyouownbepreparedtodestroyallthatyouownaninstructionprogramyourmindprogramreality
+Decoded: ce that ha ue us lose our primality and thus our [d] i [u] in ity some [w] is do [m] a mass great wealth ne ue [r] become attached to what you own be [p] rep a red to destroy all that you own an in str uct i on [p] [r] o [g] [r] a my our mind [p] [r] o [g] [r] a [m] real ity
+
+================================================================================
+Page  9 | len=207 | coverage=91.4% | unrec= 19
+Raw:     wehauewhatwehauenowbyluccandwewillnotbestrongenoughlatertoobtainwhatweneedmostthngsarenotworthconsumngpreseruationwepreseruethngsbecausewebelieueweareweacifwelosethemwewillnotbestrongenoughtogainthemagainthisisthedeception
+Decoded: we ha ue what we ha ue now by [l] [u] [c] [c] and we will not be strong enough later to obtain what we need most th [n] [g] [s] a re not worth [c] on sum [n] [g] [p] re se [r] [u] a tion we [p] re se [r] ue th [n] [g] [s] be cause we be lie ue we a re we a [c] if we lose them we will not be strong enough to gain them again this is the deception
+
+================================================================================
+Page 14 | len= 89 | coverage=90.9% | unrec=  9
+Raw:     aninstructioncwestionallthngsdiscouertruthinsideyourselffollowyourtruthimposenothngonotherscnowthis
+Decoded: an in str uct i on [c] west i on all th [n] [g] [s] [d] is co ue [r] truth inside yourself follow your truth impose noth [n] go not her [s] [c] now this
+
+================================================================================
+Page 72 | len= 95 | coverage=87.0% | unrec= 13
+Raw:     parablelicetheinstartunnelngtothesurfacewemustshedourowncircumferencesfindthediuinitywithinandemerge
+Decoded: [p] a [r] able [l] ice the in star [t] [u] [n] ne [l] [n] [g] to the surface we must she [d] our own circumference [s] find the [d] i [u] in ity within and emerge
+
+================================================================================
+Page  3 | len=157 | coverage=82.2% | unrec= 30
+Raw:     somewisdomtheprimesaresacredthetotientfunctionissacredallthngsshouldbeencryptedcnowthisshadowsaetherealbuffersuoidcarnalobscuraformmobiusanaloguoidmournfulaetherealcabal
+Decoded: some [w] is do [m] the prime [s] a re sacred the tot i ent fun [c] tion is sacred all th [n] [g] [s] should been cry [p] ted [c] now this shadow [s] a [e] the real bu [f] fe [r] [s] [u] o i [d] car [n] al o [b] [s] [c] [u] [r] a form [m] o [b] i us an al o gu o i [d] [m] our [n] ful a [e] the real [c] a [b] al
+
+================================================================================
+Page  5 | len=210 | coverage=56.8% | unrec=123
+Raw:     hwaewngoefpeowoefeauaedstheaioweoeaeopoeswoehiopejngphngweoweioeathptteaiofwsngtadwsceauheaoeeasadeaceauwiopiopejngphfpeowtspioadeawiopceauadeaangtdptseatsuhcdpiopyeaoethutphfpeowoefeauaedsteaeopeoeaiopthngoewjjcdpwoetapiophngweowdueowoexpifwsngteaoejcceauiotepyngptoeeasadeaceauwiopad
+Decoded: [h] wa [e] [w] [n] go [e] [f] pe o [w] o [e] fe a [u] a [e] [d] [s] the a i o we o [e] a [e] o [p] o [e] [s] [w] o [e] hi o pe [j] [n] [g] [p] [h] [n] [g] we o we i o [e] a th [p] [t] tea i of [w] [s] [n] [g] [t] a [d] [w] [s] ce a [u] he a o [e] [e] as a de a ce a [u] [w] i o [p] i o pe [j] [n] [g] [p] [h] [f] pe o [w] [t] [s] [p] i o a de a [w] i o [p] ce a [u] a de a ang [t] [d] [p] [t] seat [s] [u] [h] [c] [d] [p] i o [p] [y] [e] a o [e] thu [t] [p] [h] [f] pe o [w] o [e] fe a [u] a [e] [d] ste a [e] o pe o [e] a i o [p] th [n] go [e] [w] [j] [j] [c] [d] [p] [w] o [e] [t] a [p] i o [p] [h] [n] [g] we o [w] due o [w] o [e] [x] [p] if [w] [s] [n] [g] tea o [e] [j] [c] ce a [u] i o [t] [e] [p] [y] [n] [g] [p] toe [e] as a de a ce a [u] [w] i o [p] a [d]
+
+================================================================================
+Page  0 | len=184 | coverage=55.7% | unrec=104
+Raw:     rngramwjiheiioimaeyweaaaenyepjaeaedixdiseonglreothaeiodmaengeoaejieoaioieoipeoyidmaenghicoeieaemcthaeioaeoaioyixsiaeimdithaeioacfycaemaeeoiceeoaeadlrwiyepjaeaedaeayinipproeidaemeoremicngeyemieyiayingaeacpaeayieamionjiapeaaearhhepprdaic
+Decoded: [r] [n] [g] [r] a [m] [w] [j] i he i i o i [m] a [e] [y] we a a a [e] [n] [y] [e] [p] [j] a [e] a [e] [d] i [x] [d] ise on [g] [l] re oth a [e] i o [d] [m] a [e] [n] [g] [e] o a [e] [j] i [e] o a i o i [e] o i pe o [y] i [d] [m] a [e] [n] [g] hi co [e] i [e] a [e] [m] [c] th a [e] i o a [e] o a i o [y] i [x] [s] i a [e] i [m] [d] it ha [e] i o a [c] [f] [y] [c] a [e] [m] a [e] [e] o ice [e] o a [e] a [d] [l] [r] [w] i [y] [e] [p] [j] a [e] a [e] [d] a [e] a [y] in i [p] [p] [r] o [e] i [d] a [e] me o re [m] i [c] [n] [g] eye [m] i [e] [y] i a [y] in ga [e] a [c] [p] a [e] a [y] i [e] a [m] i on [j] i a pe a a ear [h] he [p] [p] [r] dai [c]
+
+================================================================================
+Page 63 | len=271 | coverage=55.1% | unrec=155
+Raw:     hcithjgngeuiotilorpfapdrbngisgfnpfboethieaaiotncthoehpelaeoefmiongbngthngeafeomoeoeapiiorwwoeobonojoenthiofojdthtipnarjxryngiotmpdyhmngaeceoioyjoengoueoirtaohalaelasptajcthutwthmgemyioidusfboeloeabthlyceaydeoiwxoengbusdhduearaeohngbawpionleoeoengiofeoiocthwlthaipdoejuxuneafonareagmumijbmrnmonfymfeofjbiopjeiotpoeaetoehenceooshaeeongioeeofudyalf
+Decoded: [h] [c] i th [j] [g] [n] [g] [e] [u] i o [t] i [l] or [p] [f] a [p] dr [b] [n] [g] is [g] [f] [n] [p] [f] [b] o [e] thi [e] a a i o [t] [n] [c] th o [e] [h] pe [l] a [e] o [e] [f] [m] i on [g] [b] [n] [g] th [n] [g] [e] a fe o [m] o [e] o [e] a [p] i i or [w] [w] o [e] o [b] o no [j] o ent hi of o [j] [d] th [t] i [p] [n] a [r] [j] [x] [r] [y] [n] [g] i o [t] [m] [p] dy [h] [m] [n] ga [e] ce o i o [y] [j] o [e] [n] go ue o i [r] [t] a o [h] al a [e] [l] as [p] [t] a [j] [c] thu [t] [w] th [m] [g] [e] my i o i [d] us [f] [b] o [e] [l] o [e] a [b] th ly ce a [y] de o i [w] [x] o [e] [n] [g] bus [d] [h] du ear a [e] o [h] [n] [g] [b] a [w] [p] i on [l] [e] o [e] o [e] [n] [g] i o fe o i o [c] th [w] [l] th a i [p] do [e] [j] [u] [x] [u] ne a [f] on a [r] eag [m] [u] [m] i [j] [b] [m] [r] [n] [m] on [f] [y] [m] fe of [j] [b] i o [p] [j] [e] i o [t] [p] o [e] a [e] toe hence o o [s] ha [e] [e] on [g] i o [e] [e] of [u] dy al [f]
+
+================================================================================
+Page 38 | len=213 | coverage=54.6% | unrec=122
+Raw:     uawnggxdgibieotbiyeagsaepwmeaeojeowhigeabuyhyngwursoiofioeadoethmcnxdthereocajsoeuwrtsestyreaaendpbiosudeythlwoesgljaeeocthwmuogfaoiongbeathcariotoewfynguyiltaeaearpfmwodeabpngoengmioeonlxngiioaemhewmngpeomiojaeoiofyxoeaethaeboathjrjnthiofatnhgudcthuruoedhrgwtpefaheath
+Decoded: [u] a [w] [n] [g] [g] [x] [d] [g] i [b] i [e] o [t] [b] i [y] eag [s] a [e] [p] [w] me a [e] o [j] [e] o [w] hi [g] [e] a buy [h] [y] [n] [g] [w] [u] [r] so i of i o [e] a do [e] th [m] [c] [n] [x] [d] there o [c] a [j] so [e] [u] [w] [r] [t] se [s] ty re a a end [p] [b] i o [s] [u] de [y] th [l] [w] o [e] [s] [g] [l] [j] a [e] [e] o [c] th [w] [m] [u] o [g] [f] a o i on [g] be a th car i o toe [w] [f] [y] [n] guy i [l] [t] a [e] a ear [p] [f] [m] [w] o de a [b] [p] [n] go [e] [n] [g] [m] i o [e] on [l] [x] [n] [g] i i o a [e] [m] he [w] [m] [n] [g] pe o [m] i o [j] a [e] o i of [y] [x] o [e] a [e] th a [e] [b] o a th [j] [r] [j] [n] thi o fat [n] [h] gu [d] [c] thu [r] [u] o [e] [d] [h] [r] [g] [w] [t] pe [f] a he a th
+
+================================================================================
+Page 45 | len=263 | coverage=54.4% | unrec=155
+Raw:     dapemxaebeoreyoeyreapueayeahoxeauhiooegaeobxaerdsorgeaxhigcdeaiocjeaxeohswngiogeioyeaogrthfoeoththitreoxeougeaoetofloengprioaotoeagaempsrethfdwnlngoeojcluwtoetfaloeeooeeareouathpoeioxiobrbfuluoebeobxthwngyecaeyoewingaetaeeopiooeflngfiodalpsiuyaleangwatpcyngaehmdgleaxbeoioseyilyeayhyxntaexsthawmaraohmeaedeaimboencorxswaehesfnuthoegeaoeeoeo
+Decoded: [d] a pe [m] [x] a [e] be o re [y] o [e] [y] re a [p] ue a [y] [e] a ho [x] [e] a [u] hi o o [e] ga [e] o [b] [x] a [e] [r] [d] [s] or [g] [e] a [x] hi [g] [c] de a i o [c] [j] [e] a [x] [e] o [h] [s] [w] [n] [g] i o [g] [e] i o [y] [e] a o [g] [r] th [f] o [e] oth th it re o [x] [e] o ug [e] a o [e] [t] of [l] o [e] [n] [g] [p] [r] i o a o toe a ga [e] [m] [p] [s] re th [f] [d] [w] [n] [l] [n] go [e] o [j] cl [u] [w] toe [t] [f] al o [e] [e] o o [e] [e] a re o [u] a th [p] o [e] i o [x] i o br [b] ful [u] o [e] be o [b] [x] th [w] [n] [g] [y] [e] [c] a [e] [y] o [e] win ga [e] [t] a [e] [e] o [p] i o o [e] [f] [l] [n] [g] [f] i o [d] al [p] [s] i [u] [y] al [e] ang wat [p] [c] [y] [n] ga [e] [h] [m] [d] [g] [l] [e] a [x] be o i o se [y] i ly [e] a [y] [h] [y] [x] [n] [t] a [e] [x] [s] th a [w] [m] a [r] a o [h] me a [e] de a i [m] [b] o [e] [n] cor [x] [s] wa [e] he [s] [f] [n] [u] th o [e] [g] [e] a o [e] [e] o [e] o
+
+================================================================================
+Page 64 | len= 66 | coverage=54.2% | unrec= 38
+Raw:     ioejfloeicinggthmsaegaeamibiotnngmthtyaejehfaiogamidxtuethneapwealburiooeayoeeowjpd
+Decoded: i o [e] [j] [f] [l] o [e] i [c] in [g] [g] th [m] [s] a [e] ga [e] a [m] i [b] i o [t] [n] [n] [g] [m] th ty a [e] [j] [e] [h] [f] a i o ga [m] i [d] [x] [t] ue th ne a [p] we al bu [r] i o o [e] a [y] o [e] [e] o [w] [j] [p] [d]
+
+================================================================================
+Page 22 | len=208 | coverage=54.0% | unrec=125
+Raw:     hnglthbscucoiolcjxaneoxeampumfleangbxilthreaioicoxediotsmeajpeaoeioaethwhpeoagpheacleapioynilioicaeeonaeciorioldboengioxmngchoeeanpcthieotheouothpaioloewiopjmgbpsneotogunaeenyiedngdnglulxanngeoajhdwpaewaeeoilngthncbiteacoeoengchoehaejoexicetswenioyjmecadooetthaecwjxeageam
+Decoded: [h] [n] [g] [l] th [b] [s] [c] [u] co i o [l] [c] [j] [x] a ne o [x] [e] a [m] [p] [u] [m] [f] lean [g] [b] [x] i [l] th re a i o i co [x] [e] [d] i o [t] [s] me a [j] pe a o [e] i o a [e] th [w] [h] pe o a [g] [p] he a cl [e] a [p] i o [y] [n] i [l] i o i [c] a [e] [e] on a [e] [c] i or i old [b] o [e] [n] [g] i o [x] [m] [n] [g] ch o [e] [e] an [p] [c] thi [e] o the o [u] oth [p] a i o [l] o [e] [w] i o [p] [j] [m] [g] [b] [p] [s] ne o to gun a [e] [e] [n] [y] i [e] [d] [n] [g] [d] [n] [g] [l] [u] [l] [x] an [n] [g] [e] o a [j] [h] [d] [w] [p] a [e] wa [e] [e] oil [n] [g] th [n] [c] [b] i tea co [e] o [e] [n] [g] ch o [e] ha [e] [j] o [e] [x] ice [t] [s] we [n] i o [y] [j] me [c] a do o [e] [t] th a [e] [c] [w] [j] [x] [e] age a [m]
+
+================================================================================
+Page 26 | len=273 | coverage=53.5% | unrec=159
+Raw:     ioscewbnlngthnieabiorfeiwnfmugnjlcrngyxsaoerxcbaefuaeawlnjxhthxmlnetngthaoumyfngahioeoioltieoicuuecbaeeofthcloxlolfceaafoeaefncubrneooxicoedxeangfrioceoxoepmdcthwpiohntheotweuaeeothngoetcgbeaacbaowaexuaeebeotuooedfusiojmtheatabwytjhthaelaraeoethonoeieiofgsfthteaioeaiuioeongdxtfbhuscreoweopsulapucefdxtheaeonghyrmoenlpwdrjangdithtguwcheoaexau
+Decoded: i o [s] ce [w] [b] [n] [l] [n] [g] th [n] i [e] a [b] i or fe i [w] [n] [f] [m] ug [n] [j] [l] [c] [r] [n] [g] [y] [x] [s] a o [e] [r] [x] [c] [b] a [e] [f] [u] a [e] a [w] [l] [n] [j] [x] [h] th [x] [m] [l] net [n] [g] th a o [u] my [f] [n] ga hi o [e] o i o [l] tie o i [c] [u] ue [c] [b] a [e] [e] of th cl o [x] [l] o [l] [f] ce a a [f] o [e] a [e] [f] [n] [c] [u] br ne o o [x] i co [e] [d] [x] [e] ang [f] [r] i o ce o [x] o [e] [p] [m] [d] [c] th [w] [p] i o [h] [n] the o [t] we [u] a [e] [e] oth [n] go [e] [t] [c] [g] be a a [c] [b] a o wa [e] [x] [u] a [e] [e] be o [t] [u] o o [e] [d] [f] us i o [j] [m] th eat a [b] [w] [y] [t] [j] [h] th a [e] [l] a [r] a [e] o [e] th o no [e] i [e] i of [g] [s] [f] th tea i o [e] a i [u] i o [e] on [g] [d] [x] [t] [f] [b] [h] us [c] re o we o [p] [s] [u] [l] a [p] uce [f] [d] [x] the a [e] on [g] [h] [y] [r] [m] o [e] [n] [l] [p] [w] dr [j] ang [d] i th [t] gu [w] che o a [e] [x] a [u]
+
+================================================================================
+Page 18 | len=217 | coverage=52.9% | unrec=128
+Raw:     ljeohngcthtaejtxhtuoesprgynageongnwfynbeaiopnyasmbioeaioiobrnlearllebwnhmfoebngraiogoeeotmxdeomyheailsnwcfpmpleasthfoeiotheycjlciombdceojitoedeaeiontpdtheodeoaelcioeoeahwmythuhtthrhnglngsnaeeagslsxohwdmemafcycaentthgijicdioxhaeaeeageangftordceofuxeaboxiygssbeaoipijioeheah
+Decoded: [l] [j] [e] o [h] [n] [g] [c] th [t] a [e] [j] [t] [x] [h] [t] [u] o [e] spr [g] [y] [n] age on [g] [n] [w] [f] [y] [n] be a i o [p] [n] [y] as [m] [b] i o [e] a i o i o br [n] [l] ear [l] [l] [e] [b] [w] [n] [h] [m] [f] o [e] [b] [n] [g] [r] a i o go [e] [e] o [t] [m] [x] de o my he a i [l] [s] [n] [w] [c] [f] [p] [m] [p] least [h] [f] o [e] i o they [c] [j] [l] [c] i o [m] [b] [d] ce o [j] i toe de a [e] i on [t] [p] [d] the o de o a [e] [l] [c] i o [e] o [e] a [h] [w] my thu [h] [t] th [r] [h] [n] [g] [l] [n] [g] [s] [n] a [e] eag [s] [l] [s] [x] o [h] [w] [d] me [m] a [f] [c] [y] [c] a ent th [g] i [j] i [c] [d] i o [x] ha [e] a [e] [e] age ang [f] [t] ord ce of [u] [x] [e] a box i [y] [g] [s] [s] be a o i [p] i [j] i o [e] he a [h]
+
+================================================================================
+Page 47 | len=121 | coverage=52.3% | unrec= 73
+Raw:     lthaewaeupiocwnghwbmsoeeiiooewthhbiortthffothhomexwdslfdngbeoiolawdnaextymgthwxiothwbsrxioxaubheawnguheongioeajspthtoengombudsbjearoeennwgulaoyutfjtagbeo
+Decoded: [l] th a [e] wa [e] up i o [c] [w] [n] [g] [h] [w] [b] [m] so [e] [e] i i o o [e] [w] th [h] [b] i or [t] th [f] [f] oth home [x] [w] [d] [s] [l] [f] [d] [n] [g] be o i o [l] a [w] [d] [n] a [e] [x] ty [m] [g] th [w] [x] i oth [w] [b] [s] [r] [x] i o [x] a [u] [b] he a [w] [n] gu he on [g] i o [e] a [j] [s] [p] th toe [n] go [m] bu [d] [s] [b] [j] ear o [e] [e] [n] [n] [w] gu [l] a o [y] [u] [t] [f] [j] [t] a [g] be o
+
+================================================================================
+Page 29 | len=137 | coverage=52.3% | unrec= 84
+Raw:     tjfoldngclgmeathuoehnoeyioeohyapnsdaeeacxjthwsrthaeniolyaeseoeyngiothygeorseatiocxeagcbswnhengsoiomxngxtheadcbgxwnguxdpxiopoeniofiousxaehryeaeoboeangiocrcpothyaeisothloelsauaph
+Decoded: [t] [j] fold [n] [g] cl [g] me a thu o [e] [h] no [e] [y] i o [e] o [h] [y] a [p] [n] [s] [d] a [e] [e] a [c] [x] [j] th [w] [s] [r] th a [e] [n] i o ly a [e] se o [e] [y] [n] [g] i oth [y] [g] [e] or seat i o [c] [x] eag [c] [b] [s] [w] [n] he [n] [g] so i o [m] [x] [n] [g] [x] [t] head [c] [b] [g] [x] [w] [n] gu [x] [d] [p] [x] i o [p] o [e] [n] i of i ous [x] a [e] [h] [r] [y] [e] a [e] o [b] o [e] ang i o [c] [r] [c] [p] oth [y] a [e] is oth [l] o [e] [l] [s] a [u] a [p] [h]
+
+================================================================================
+Page 30 | len=159 | coverage=51.8% | unrec= 95
+Raw:     fulmaeayoealungncubntfngiuiuoeaejfaeugxeopxyealaxoexiothheanacugnpenthouiiortibeocfgothaiphiobwphrdxtuybfsxumiiorngufthngpoebhghiolodacthpdsioheolutsdthudnglxngtolalyoeioxybhaejioirthlfeanngxmboeap
+Decoded: ful [m] a [e] a [y] o [e] a lung [n] [c] [u] [b] [n] [t] [f] [n] [g] i [u] i [u] o [e] a [e] [j] [f] a [e] ug [x] [e] o [p] [x] [y] [e] al a [x] o [e] [x] i oth he an a [c] ug [n] pen th o [u] i i or [t] i be o [c] [f] got ha i [p] hi o [b] [w] [p] [h] [r] [d] [x] [t] [u] [y] [b] [f] [s] [x] [u] [m] i i or [n] gu [f] th [n] [g] [p] o [e] [b] [h] [g] hi o [l] o [d] a [c] th [p] [d] [s] i o he o [l] [u] [t] [s] [d] thu [d] [n] [g] [l] [x] [n] [g] to [l] a ly o [e] i o [x] [y] [b] ha [e] [j] i o i [r] th [l] fe an [n] [g] [x] [m] [b] o [e] a [p]
+
+================================================================================
+Page  6 | len=218 | coverage=51.7% | unrec=139
+Raw:     eawiopceauadeaangtdptseatsuhcdpiopwtyphfpeowtspiowaewngoewthspioweoeaeopoeseathfeauaedsfpeioeathptteaioiopejngphngweowyeaoetyrutoepttngoedwxngsiwoewioxngsiowiocxeahcfwsngteopiopjcadwsceauwiopoeeasadeaceauwiopadeawiopceauadeaangtdptseatsuhcdpiopfpeowoeawtaepssingioiongswsphngweodptswiosph
+Decoded: [e] a [w] i o [p] ce a [u] a de a ang [t] [d] [p] [t] seat [s] [u] [h] [c] [d] [p] i o [p] [w] ty [p] [h] [f] pe o [w] [t] [s] [p] i o wa [e] [w] [n] go [e] [w] th [s] [p] i o we o [e] a [e] o [p] o [e] sea th fe a [u] a [e] [d] [s] [f] pe i o [e] a th [p] [t] tea i o i o pe [j] [n] [g] [p] [h] [n] [g] we o [w] [y] [e] a o [e] ty [r] [u] toe [p] [t] [t] [n] go [e] [d] [w] [x] [n] [g] [s] i [w] o [e] [w] i o [x] [n] [g] [s] i o [w] i o [c] [x] [e] a [h] [c] [f] [w] [s] [n] [g] [t] [e] o [p] i o [p] [j] [c] a [d] [w] [s] ce a [u] [w] i o [p] o [e] [e] as a de a ce a [u] [w] i o [p] a de a [w] i o [p] ce a [u] a de a ang [t] [d] [p] [t] seat [s] [u] [h] [c] [d] [p] i o [p] [f] pe o [w] o [e] a [w] [t] a [e] [p] [s] sing i o i on [g] [s] [w] [s] [p] [h] [n] [g] we o [d] [p] [t] [s] [w] i o [s] [p] [h]
+
+================================================================================
+Page 25 | len=263 | coverage=51.7% | unrec=159
+Raw:     cxuptsuegthioleseangxpxnoedoebnwuieoldithygoepioeafsxdegtheansdoememnxwbeapoemxaejodhiogfymigxhwnsmgeaylrjmxyeoruoeythuoeoruwibceatdlesjcoegdiouwnghaeuptpoyneothoeteocfbanmthngoeeauianhngxoeoiiofoebthfsbfdeoothtgljeaeyiaewhaetixxhdoeaaesnglngeohmooebthrlschaioneorxthyxhionumxwepeocpcdaxumngoesnoexfrcbujraengbsoeeaioaltoenaeoeai
+Decoded: [c] [x] up [t] [s] ue [g] thi o les [e] ang [x] [p] [x] no [e] do [e] [b] [n] [w] [u] i [e] old i th [y] go [e] [p] i o [e] a [f] [s] [x] de [g] the an [s] do [e] me [m] [n] [x] [w] be a poem [x] a [e] [j] o [d] hi o [g] [f] [y] [m] i [g] [x] [h] [w] [n] [s] [m] [g] [e] a [y] [l] [r] [j] [m] [x] [y] [e] or [u] o [e] [y] thu o [e] or [u] [w] i [b] ce at [d] les [j] co [e] [g] [d] i o [u] [w] [n] [g] ha [e] up [t] [p] o [y] ne oth o [e] [t] [e] o [c] [f] [b] an [m] th [n] go [e] [e] a [u] i an [h] [n] [g] [x] o [e] o i i of o [e] [b] th [f] [s] [b] [f] de o oth [t] [g] [l] [j] [e] a [e] [y] i a [e] [w] ha [e] [t] i [x] [x] [h] do [e] a a [e] [s] [n] [g] [l] [n] [g] [e] o [h] [m] o o [e] [b] th [r] [l] [s] ch a i one or [x] th [y] [x] hi on [u] [m] [x] we pe o [c] [p] [c] [d] a [x] [u] [m] [n] go [e] [s] no [e] [x] [f] [r] [c] bu [j] [r] a [e] [n] [g] [b] so [e] [e] a i o al toe [n] a [e] o [e] a i
+
+================================================================================
+Page  7 | len=141 | coverage=51.6% | unrec= 89
+Raw:     xusdpyeaujhoeeasfngoeyeathwoecfipjtpseatwcteadpsiowngjpheaththwthspiowjeaiewutpfpeowtspioiopejngphfpoeceauwiopapjyeaeopseayeaeoptsuhcwoengoetsiouysroeheatheauiouoeiooteaoewxjpfitoydhwc
+Decoded: [x] us [d] [p] [y] [e] a [u] [j] ho [e] [e] as [f] [n] go eye a th [w] o [e] [c] [f] i [p] [j] [t] [p] seat [w] [c] tea [d] [p] [s] i own [g] [j] [p] he a th th [w] th [s] [p] i o [w] [j] [e] a i [e] [w] [u] [t] [p] [f] pe o [w] [t] [s] [p] i o i o pe [j] [n] [g] [p] [h] [f] [p] o [e] ce a [u] [w] i o pap [j] [y] [e] a [e] o [p] sea [y] [e] a [e] opt [s] [u] [h] [c] [w] o [e] [n] go [e] [t] [s] i o [u] [y] [s] [r] o [e] he a the a [u] i o [u] o [e] i o o tea o [e] [w] [x] [j] [p] [f] i toy [d] [h] [w] [c]
+
+================================================================================
+Page 39 | len=270 | coverage=51.2% | unrec=163
+Raw:     drfejaenchweoiopeawmlwoeweaanacaglthbowuglfshnxngmethungiopyuxggwdisthioiopcaoumuxoyhtoaemuonteaboebfiplsngaecaeoetuoxniosfexrmooaefuthednyiossrloeuhunpihexthdmpoefpfngaengsoejweabyoewdfyjitxlothngfasioihbrauyaeuoeeaayeoeaeepfbpjisngbrthceoliuptcbxeayfmcyrhwtnioxaethoecweafteangohioeabshoeaeieatistaehrhjsiownniowluetrngcyaxeongseeoi
+Decoded: dr fe [j] a [e] [n] ch we o i o pe a [w] [m] [l] [w] o [e] we a an a [c] a [g] [l] th [b] o [w] ug [l] [f] [s] [h] [n] [x] [n] [g] met hung i o [p] [y] [u] [x] [g] [g] [w] [d] is thi o i o [p] [c] a o [u] [m] [u] [x] o [y] [h] to a [e] [m] [u] on tea [b] o [e] [b] [f] i [p] [l] [s] [n] ga [e] [c] a [e] o [e] [t] [u] o [x] [n] i o [s] fe [x] [r] [m] o o a [e] [f] [u] the [d] [n] [y] i o [s] [s] [r] [l] o [e] [u] [h] [u] [n] [p] i he [x] th [d] [m] [p] o [e] [f] [p] [f] [n] ga [e] [n] [g] so [e] [j] we a by o [e] [w] [d] [f] [y] [j] it [x] [l] oth [n] [g] [f] as i o i [h] br a [u] [y] a [e] [u] o [e] [e] a a [y] [e] o [e] a [e] [e] [p] [f] [b] [p] [j] is [n] [g] br th ce o [l] i up [t] [c] [b] [x] [e] a [y] [f] [m] [c] [y] [r] [h] [w] [t] [n] i o [x] a [e] th o [e] [c] we aft [e] an go hi o [e] a [b] shoe a [e] i eat ist a [e] [h] [r] [h] [j] [s] i own [n] i o [w] [l] ue [t] [r] [n] [g] [c] [y] a [x] [e] on [g] se [e] o i
+
+================================================================================
+Page 24 | len=268 | coverage=51.2% | unrec=166
+Raw:     ywaegjngmawpaunpiomedoeixiomfpothxdodspxiogoehfthxjoesthyththsyheaglaertusoethffyoeioeocyblngearhdjytaehdcsxfdthmceongaenioeawiiobmnggpicealgxyyrjxijueyangpioaeceeawbthoefmaerfotngxdmeioopseodeooeaengmyiaeijpjoiogpcjleiohlgreooeyeaymwnwfijumaencmeaioeobldnwfnbrsoethioaiotggwasiothsthsfmgdeangpoayngpsoeneoaehugouthtbgyngfyihwioearaewiodath
+Decoded: [y] wa [e] [g] [j] [n] [g] [m] a [w] [p] a [u] [n] [p] i o me do [e] i [x] i o [m] [f] [p] oth [x] do [d] [s] [p] [x] i o go [e] [h] [f] th [x] [j] o [e] [s] th [y] th th [s] [y] [h] eag [l] a [e] [r] [t] us o [e] th [f] [f] [y] o [e] i o [e] o [c] [y] [b] [l] [n] gear [h] [d] [j] [y] [t] a [e] [h] [d] [c] [s] [x] [f] [d] th [m] ce on ga [e] [n] i o [e] a [w] i i o [b] [m] [n] [g] [g] [p] ice al [g] [x] [y] [y] [r] [j] [x] i [j] ue [y] ang [p] i o a [e] ce [e] a [w] [b] th o [e] [f] [m] a [e] [r] [f] o [t] [n] [g] [x] [d] me i o o [p] se o de o o [e] a [e] [n] [g] my i a [e] i [j] [p] [j] o i o [g] [p] [c] [j] [l] [e] i o [h] [l] [g] re o o eye a [y] [m] [w] [n] [w] [f] i [j] [u] [m] a [e] [n] [c] me a i o [e] o [b] [l] [d] [n] [w] [f] [n] br so [e] thi o a i o [t] [g] [g] was i oth [s] th [s] [f] [m] [g] de ang [p] o a [y] [n] [g] [p] so [e] ne o a [e] [h] ug o [u] th [t] [b] [g] [y] [n] [g] [f] [y] i [h] [w] i o ear a [e] [w] i o [d] a th
+
+================================================================================
+Page  4 | len=209 | coverage=51.1% | unrec=129
+Raw:     wyeawoeweowoehpynghphseaaeeawoehtsuhcangfweowtspiodpapoesseafpheaeaioeathfpeowtspioadeawiopceauadeaangtdptseatsuhcdpiopwtyphfpeowtspiofptsuhpoesseajhfpeowtspiodngtoeweopfwsngtoeeasadeaceauwiopfwsngteaoejcadwsceauwiopywjjphadeawiopceauadeaangtdptseatsuhcdpiopdpwtyp
+Decoded: [w] [y] [e] a [w] o [e] we o [w] o [e] [h] [p] [y] [n] [g] [h] [p] [h] sea a [e] [e] a [w] o [e] [h] [t] [s] [u] [h] [c] ang [f] we o [w] [t] [s] [p] i o [d] pap o [e] [s] sea [f] [p] he a [e] a i o [e] a th [f] pe o [w] [t] [s] [p] i o a de a [w] i o [p] ce a [u] a de a ang [t] [d] [p] [t] seat [s] [u] [h] [c] [d] [p] i o [p] [w] ty [p] [h] [f] pe o [w] [t] [s] [p] i of [p] [t] [s] [u] [h] [p] o [e] [s] sea [j] [h] [f] pe o [w] [t] [s] [p] i o [d] [n] [g] toe we o [p] [f] [w] [s] [n] [g] toe [e] as a de a ce a [u] [w] i o [p] [f] [w] [s] [n] [g] tea o [e] [j] [c] a [d] [w] [s] ce a [u] [w] i o [p] [y] [w] [j] [j] [p] ha de a [w] i o [p] ce a [u] a de a ang [t] [d] [p] [t] seat [s] [u] [h] [c] [d] [p] i o [p] [d] [p] [w] ty [p]
+
+================================================================================
+Page 61 | len=270 | coverage=51.0% | unrec=166
+Raw:     htxaeijudfioaesiwngpmxjpdmngeoldyfodnggneogelxyaelexiongscithgtywongebamtagbpiooeaxngbdxjthuteoeyaceathwtxocdboeoeanfalmeithaeaiojiarthreeysnetuhpcthsceoxeeofdeatpyeoeautxthghaeneariobtixounglbeoooexthdgforpataesatheoeangaeybliothnfpoeionewemoxwtheaithberoecxpeiuthpfdpjioehbthtoculdjngthjiawyungnsnpfaebjaeiomweoaonjclbxyeathwnglmcioeofae
+Decoded: [h] [t] [x] a [e] i [j] [u] [d] [f] i o a [e] [s] i [w] [n] [g] [p] [m] [x] [j] [p] [d] [m] [n] [g] [e] o [l] dy [f] o [d] [n] [g] [g] ne o [g] [e] [l] [x] [y] a [e] [l] [e] [x] i on [g] [s] [c] i th [g] ty won [g] [e] [b] a [m] [t] a [g] [b] [p] i o o [e] a [x] [n] [g] [b] [d] [x] [j] th ute o [e] [y] a ce a th [w] [t] [x] o [c] [d] [b] o [e] o [e] an [f] al me it ha [e] a i o [j] i a [r] three [y] [s] net [u] [h] [p] [c] th [s] ce o [x] [e] [e] of de at [p] [y] [e] o [e] a [u] [t] [x] th [g] ha [e] near i o [b] [t] i [x] o [u] [n] [g] [l] be o o o [e] [x] th [d] [g] for [p] at a [e] [s] a the o [e] an ga [e] [y] [b] [l] i oth [n] [f] [p] o [e] i one we [m] o [x] [w] the a i th be [r] o [e] [c] [x] pe i [u] th [p] [f] [d] [p] [j] i o [e] [h] [b] th to [c] [u] [l] [d] [j] [n] [g] th [j] i a [w] [y] [u] [n] [g] [n] [s] [n] [p] [f] a [e] [b] [j] a [e] i o [m] we o a on [j] cl [b] [x] [y] [e] a th [w] [n] [g] [l] [m] [c] i o [e] of a [e]
+
+================================================================================
+Page 59 | len=273 | coverage=50.9% | unrec=167
+Raw:     eaugthythnoeyoehiseythaiongoeeoliotngilfxioeatfnjfhchdeayoengxeohosheotflreothaiibfiljiobymaeaedhoeawxltiaoedenphythleseoeaeetraiaewaesprjioataethfeaupyaengynhiocmfndjeobghaedoefeodoepciabgbpoeoejfaejyojyaesthiaejaeteeohoeyfwdgiorbublugpjatiocjfionglybmhrloeeasthngtcoexijrcetjgioptxoijoegoauyeasoeeouaiomrlcfbmnghxeajaexaghytengxxmnaesrmds
+Decoded: [e] a ug th [y] th no [e] [y] o [e] hi se [y] th a i on go [e] [e] o [l] i o [t] [n] [g] i [l] [f] [x] i o eat [f] [n] [j] [f] [h] ch de a [y] o [e] [n] [g] [x] [e] o ho she o [t] [f] [l] re oth a i i [b] [f] i [l] [j] i o by [m] a [e] a [e] [d] ho [e] a [w] [x] [l] [t] i a o [e] de [n] [p] [h] [y] th les [e] o [e] a [e] [e] [t] [r] a i a [e] wa [e] spr [j] i o at a [e] th fe a up [y] a [e] [n] [g] [y] [n] hi o [c] [m] [f] [n] [d] [j] [e] o [b] [g] ha [e] do [e] fe o do [e] [p] [c] i a [b] [g] [b] [p] o [e] o [e] [j] [f] a [e] [j] [y] o [j] [y] a [e] [s] thi a [e] [j] a [e] [t] [e] [e] o ho [e] [y] [f] [w] [d] [g] i or bu [b] [l] ug [p] [j] at i o [c] [j] [f] i on [g] ly [b] [m] [h] [r] [l] o [e] [e] as th [n] [g] [t] co [e] [x] i [j] [r] ce [t] [j] [g] i opt [x] o i [j] o [e] go a [u] [y] [e] a so [e] [e] o [u] a i o [m] [r] [l] [c] [f] [b] [m] [n] [g] [h] [x] [e] a [j] a [e] [x] a [g] [h] [y] ten [g] [x] [x] [m] [n] a [e] [s] [r] [m] [d] [s]
+
+================================================================================
+Page 50 | len=271 | coverage=50.9% | unrec=169
+Raw:     ngtcaeaygcthenuiaeiuiowlchpdjcmbmajoadioroefeyoeieooeipylaiocteasebngaeoeaededyioeaaethlaecsaogwlpetjxngltxoyngfoyihoeaegjngionmyoeionggexoexplsxealioradeagrceohmaoegdasiohpgecoeroeuiaeoethjriorethytngioobtthcxcsaaemfjreioeoieooexcwaesuxsoeljnpeobththiaelsngjjiooeheouliriohltwxeorteaiaelmirgteaeooehoecstnoirgwduylimbulrtiugcfeoleoyttaeuaeeaeo
+Decoded: [n] [g] [t] [c] a [e] a [y] [g] [c] then [u] i a [e] i [u] i o [w] [l] ch [p] [d] [j] [c] [m] [b] [m] a [j] o a [d] i or o [e] fe [y] o [e] i [e] o o [e] i [p] [y] [l] a i o [c] tea se [b] [n] ga [e] o [e] a [e] de dy i o [e] a a [e] th [l] a [e] [c] [s] a o [g] [w] [l] pet [j] [x] [n] [g] [l] [t] [x] o [y] [n] [g] [f] o [y] i ho [e] a [e] [g] [j] [n] [g] i on my o [e] i on [g] [g] [e] [x] o [e] [x] [p] [l] [s] [x] [e] al i or a [d] eag [r] ce o [h] [m] a o [e] [g] [d] as i o [h] [p] [g] [e] co [e] [r] o [e] [u] i a [e] o [e] th [j] [r] i o re th [y] [t] [n] [g] i o o [b] [t] th [c] [x] [c] [s] a a [e] [m] [f] [j] re i o [e] o i [e] o o [e] [x] [c] wa [e] [s] [u] [x] so [e] [l] [j] [n] pe o [b] th thi a [e] [l] [s] [n] [g] [j] [j] i o o [e] he o [u] [l] i [r] i o [h] [l] [t] [w] [x] [e] or tea i a [e] [l] [m] i [r] [g] tea [e] o o [e] ho [e] [c] [s] [t] no i [r] [g] [w] du [y] limb [u] [l] [r] [t] i ug [c] fe o [l] [e] o [y] [t] [t] a [e] [u] a [e] [e] a [e] o
+
+================================================================================
+Page 17 | len=201 | coverage=50.6% | unrec=119
+Raw:     oemuhtbeoldhbmearbnhbegeodlweoiopoheeawirihuthhynxbgjpungeafniediongrdbjiooemiftjdithrlseeoogbtdthancyiosthdngfleghceoitnxptfhrdeftaewhbcfpalueanljjclweadudeoeaxdwheathioaecltweicpoedcnharigtheaetgthhoiowaejengeadoaealbjcuxtabjpfeahdnioupsuw
+Decoded: o [e] [m] [u] [h] [t] be old [h] [b] [m] ear [b] [n] [h] be [g] [e] o [d] [l] we o i o [p] o he [e] a [w] i [r] i [h] [u] th [h] [y] [n] [x] [b] [g] [j] [p] [u] [n] [g] [e] a [f] [n] i [e] [d] i on [g] [r] [d] [b] [j] i o o [e] [m] if [t] [j] [d] i th [r] [l] se [e] o o [g] [b] [t] [d] than [c] [y] i o [s] th [d] [n] [g] [f] leg [h] ce o it [n] [x] [p] [t] [f] [h] [r] de [f] [t] a [e] [w] [h] [b] [c] [f] [p] al ue an [l] [j] [j] cl we a du de o [e] a [x] [d] wheat hi o a [e] cl [t] we i [c] [p] o [e] [d] [c] [n] ha [r] i [g] the a [e] [t] [g] th ho i o wa [e] [j] [e] [n] [g] [e] a do a [e] al [b] [j] [c] [u] [x] [t] a [b] [j] [p] fe a [h] [d] [n] i o up [s] [u] [w]
+
+================================================================================
+Page 32 | len=273 | coverage=50.6% | unrec=171
+Raw:     lthpdtheobioabanmcneiowngtrngaeloeieoyngiontrisaeeoungdjfreameaaaeptfetgnfifrhreobhpteorngiobwltmxthnjcaegpseoungotpiynatwfmnoencbjxiooeaiaengbxtjiseacerthyoypaegiojiortheaeothoxnrnaeixingyaeioaemweeoghemgudwjhxrujunpsyjaepcycbioaeoeaftgoeooeirmexoemeoaeoethrdiuthhmionithhltcathfaaeyheathfsfnggrptjxoeglhoathtcifyuiwoeayieajaoengthoefthneogealbf
+Decoded: [l] th [p] [d] the o [b] i o a [b] an [m] [c] ne i own [g] [t] [r] [n] ga [e] [l] o [e] i [e] o [y] [n] [g] i on tri [s] a [e] [e] o [u] [n] [g] [d] [j] [f] re a me a a a [e] [p] [t] fe [t] [g] [n] [f] if [r] [h] re o [b] [h] [p] [t] [e] or [n] [g] i o [b] [w] [l] [t] [m] [x] th [n] [j] [c] a [e] [g] [p] se o [u] [n] got [p] i [y] [n] at [w] [f] [m] no [e] [n] [c] [b] [j] [x] i o o [e] a i a [e] [n] [g] [b] [x] [t] [j] i sea ce [r] th [y] o [y] [p] a [e] [g] i o [j] i or the a [e] oth o [x] [n] [r] [n] a [e] i [x] in [g] [y] a [e] i o a [e] [m] we [e] o [g] he [m] gu [d] [w] [j] [h] [x] [r] [u] [j] [u] [n] [p] [s] [y] [j] a [e] [p] [c] [y] [c] [b] i o a [e] o [e] aft go [e] o o [e] i [r] me [x] o [e] me o a [e] o [e] th [r] [d] i [u] th [h] [m] i on i th [h] [l] [t] [c] a th [f] a a [e] [y] he a th [f] [s] [f] [n] [g] [g] [r] [p] [t] [j] [x] o [e] [g] [l] ho a th [t] [c] ify [u] i [w] o [e] a [y] i [e] a [j] a o [e] [n] [g] th o [e] [f] th ne o [g] [e] al [b] [f]
+
+================================================================================
+Page 48 | len=214 | coverage=50.0% | unrec=131
+Raw:     deoxcfiawhgeooefteoeeaaiosgyeanthaeroiomwxmydbtrujhaeoeiongwhsfiolthtiwtounwmlstheawjajaegymwdpioejweuhwngisaegjlngtheoifcoeeodbyioyuynthremieodrwxbhcjioanwnmfeoieoaosboetjpepjowueangwmcottfujdeaxoxthgdbotleoibioaefeauepswddsiowthdsngjlguionxfraymfthhraraeagoedb
+Decoded: de o [x] [c] [f] i a [w] [h] [g] [e] o o [e] [f] [t] [e] o [e] [e] a a i o [s] [g] [y] [e] an th a [e] [r] o i o [m] [w] [x] my [d] [b] tru [j] ha [e] o [e] i on [g] [w] [h] [s] [f] i o [l] th [t] i [w] to [u] [n] [w] [m] [l] [s] the a [w] [j] a [j] a [e] [g] [y] [m] [w] [d] [p] i o [e] [j] we [u] [h] [w] [n] [g] is a [e] [g] [j] [l] [n] [g] the o if co [e] [e] o [d] by i o [y] [u] [y] [n] th re [m] i [e] o dr [w] [x] [b] [h] [c] [j] i o an [w] [n] [m] fe o i [e] o a o [s] [b] o [e] [t] [j] pe [p] [j] o [w] ue ang [w] [m] co [t] [t] [f] [u] [j] de a [x] o [x] th [g] [d] [b] o [t] [l] [e] o i [b] i o a [e] fe a ue [p] [s] [w] [d] [d] [s] i o [w] th [d] [s] [n] [g] [j] [l] gu i on [x] [f] ray [m] [f] th [h] [r] a [r] a eag o [e] [d] [b]
+
+================================================================================
+Page 68 | len=179 | coverage=50.0% | unrec=111
+Raw:     eoaeeaaeyumpxiunooengdthioaewdoeermnehgbujuthmedngbgyreiujyiolujoeeaxyeoropscaemeonjefsefangungjeogfngrithjuaeysfeusaeyeaitoertoeognhdmocdetwxdloaejeoubmtdmetpweoswbeothnhgjriodiothaieoaexleoeaioajhrthpdjngogfeomchdotcurpn
+Decoded: [e] o a [e] [e] a a [e] [y] [u] [m] [p] [x] i [u] no o [e] [n] [g] [d] thi o a [e] [w] do [e] [e] [r] [m] ne [h] [g] bu [j] [u] th med [n] [g] [b] [g] [y] re i [u] [j] [y] i o [l] [u] [j] o [e] [e] a [x] [y] [e] or o [p] [s] [c] a [e] me on [j] [e] [f] se [f] an gun [g] [j] [e] o [g] [f] [n] [g] [r] i th [j] [u] a [e] [y] [s] fe us a eye a i toe [r] toe o [g] [n] [h] [d] [m] o [c] de [t] [w] [x] [d] [l] o a [e] [j] [e] o [u] [b] [m] [t] [d] met [p] we o [s] [w] be oth [n] [h] [g] [j] [r] i o [d] i oth a i [e] o a [e] [x] [l] [e] o [e] a i o a [j] [h] [r] th [p] [d] [j] [n] go [g] fe o [m] ch do [t] [c] [u] [r] [p] [n]
+
+================================================================================
+Page 35 | len=269 | coverage=49.9% | unrec=170
+Raw:     pjubgieopxypoethdreaaiongioblhthaexoeaeaeoxceafaeuythsfngfrwoebmgdniodahyeorleyeoheaoucrhiooemeangjthjuieojiegiaeotngiocleofmaglbsxdaeoeslwteamlthmngthypfadlaelorglceotgyoemaigjbiomdpaceagstpostmrysxijlnglixueameoushcxjofjfiyioetgrthiobsceouglrimrmnghpaengsaeepibeowaeujcbthswthaeiooegldluoeiordrbjcueaoxxngiojiaeoeemwexthmasxdthiouxmaesce
+Decoded: [p] [j] [u] [b] [g] i [e] o [p] [x] [y] poet [h] [d] re a a i on [g] i o [b] [l] [h] th a [e] [x] o [e] a [e] a [e] o [x] ce a [f] a [e] [u] [y] th [s] [f] [n] [g] [f] [r] [w] o [e] [b] [m] [g] [d] [n] i o [d] a [h] [y] [e] or [l] eye o he a o [u] [c] [r] hi o o [e] me ang [j] th [j] [u] i [e] o [j] i [e] [g] i a [e] o [t] [n] [g] i o cl [e] of [m] a [g] [l] [b] [s] [x] [d] a [e] o [e] [s] [l] [w] team [l] th [m] [n] [g] th [y] [p] fad [l] a [e] [l] or [g] [l] ce o [t] [g] [y] o [e] [m] a i [g] [j] [b] i o [m] [d] pace a [g] [s] [t] post [m] [r] [y] [s] [x] i [j] [l] [n] [g] [l] i [x] ue a me ous [h] [c] [x] [j] of [j] [f] i [y] i o [e] [t] [g] [r] thi o [b] [s] ce o ug [l] [r] i [m] [r] [m] [n] [g] [h] [p] a [e] [n] [g] [s] a [e] [e] [p] i be o wa [e] [u] [j] [c] [b] th [s] [w] th a [e] i o o [e] [g] [l] [d] [l] [u] o [e] i or dr [b] [j] [c] ue a o [x] [x] [n] [g] i o [j] i a [e] o [e] [e] [m] we [x] th mas [x] [d] thi o [u] [x] [m] a [e] [s] ce
+
+================================================================================
+Page 31 | len=267 | coverage=49.7% | unrec=168
+Raw:     edaaetoeaeeaxceatodceancthmdgicwoeaubcaethrsyatthbngwsringbiaaeltrioaefdngjoioeaxaiohrbidiojaprsuiohgloefhgaespwggmoeanrooedgoefeaiogcxeaflbaepojpjmeanxaioesgaethjgxothjcyujthjantbcpiojsaesmhdeaxumteaeyfjtsmdoeingaxepleodthasxcbuoecblnoengxoecngoecibpaeyejngdurxoeofwoyifueoltpbmeongucrioeoiyjtioefeofliygfngiopgbioogiooenwiopoethpoeg
+Decoded: [e] [d] a a [e] toe a [e] [e] a [x] ce a to [d] ce an [c] th [m] [d] [g] i [c] [w] o [e] a [u] [b] [c] a [e] th [r] [s] [y] at th [b] [n] [g] [w] [s] ring [b] i a a [e] [l] tri o a [e] [f] [d] [n] [g] [j] o i o [e] a [x] a i o [h] [r] [b] i [d] i o [j] a [p] [r] [s] [u] i o [h] [g] [l] o [e] [f] [h] ga [e] [s] [p] [w] [g] [g] [m] o [e] an [r] o o [e] [d] go [e] fe a i o [g] [c] [x] [e] a [f] [l] [b] a [e] [p] o [j] [p] [j] mean [x] a i o [e] [s] ga [e] th [j] [g] [x] oth [j] [c] [y] [u] [j] th [j] an [t] [b] [c] [p] i o [j] [s] a [e] [s] [m] [h] de a [x] [u] [m] tea [e] [y] [f] [j] [t] [s] [m] do [e] in ga [x] [e] [p] [l] [e] o [d] th as [x] [c] bu o [e] [c] [b] [l] no [e] [n] [g] [x] o [e] [c] [n] go [e] [c] i [b] [p] a eye [j] [n] [g] dur [x] o [e] of [w] o [y] if ue o [l] [t] [p] [b] me on gu [c] [r] i o [e] o i [y] [j] [t] i o [e] fe of [l] i [y] [g] [f] [n] [g] i o [p] [g] [b] i o o [g] i o o [e] [n] [w] i o poet [h] [p] o [e] [g]
+
+================================================================================
+Page 40 | len=273 | coverage=49.7% | unrec=165
+Raw:     hngwxcxyspcoerbyjngeingayglbujongxxaebthxiortgwjsifeaiiothngnenfomeyacecwaaeweouthhxunealunthpsuprdaeoerioaeauumlthealngpyosoearmthoeplstifsewngmdoeaaeiobtosetafaeblnsaxoenlweolijtbafxtooejngsglgeabgeoaoedgeomcrgpdofweoeadyngnifpleoeucmlaetxjrxieaglgcsongaethmhoefrscthyobiaeheutlleogoeybnthheaejbnilearjfcsngcpghsmeodeoyioeteau
+Decoded: [h] [n] [g] [w] [x] [c] [x] [y] [s] [p] co [e] [r] by [j] [n] [g] [e] in ga [y] [g] [l] bu [j] on [g] [x] [x] a [e] [b] th [x] i or [t] [g] [w] [j] [s] i fe a i i oth [n] [g] ne [n] [f] o me [y] a ce [c] wa a [e] we o [u] th [h] [x] [u] ne al [u] [n] th [p] sup [r] [d] a [e] o [e] [r] i o a [e] a [u] [u] [m] [l] the al [n] [g] [p] [y] o so [e] arm th o [e] [p] [l] [s] [t] if se [w] [n] [g] [m] do [e] a a [e] i o [b] to set a [f] a [e] [b] [l] [n] [s] a [x] o [e] [n] [l] we o [l] i [j] [t] [b] a [f] [x] too [e] [j] [n] [g] [s] [g] [l] [g] [e] a [b] [g] [e] o a o edge o [m] [c] [r] [g] [p] [d] of we o [e] a dy [n] [g] [n] if [p] [l] [e] o [e] [u] [c] [m] [l] a [e] [t] [x] [j] [r] [x] i eag [l] [g] [c] son ga [e] th [m] ho [e] [f] [r] [s] [c] th [y] o [b] i a [e] he [u] [t] [l] [l] [e] o go [e] [y] [b] [n] th he a [e] [j] [b] [n] i [l] ear [j] [f] [c] [s] [n] [g] [c] [p] [g] [h] [s] me o de o [y] i o [e] tea [u]
+
+================================================================================
+Page 51 | len=238 | coverage=49.5% | unrec=149
+Raw:     ynuwnghgyroilnxnopfeaaeaeoxnsoeaelnaethueayaepieourjpoejangpthpangymoexbuteompaeyxaeyraeyffmioxerutguyriouoeoijfpjdithohioghltheooeaaeeamxhcxatthaexoscdtywnoetxwioejfioirsxnmaiorpsdioehetuweaoedoejingiojrdmbocothoeruluthsudlgiyngooeieyefeongbliuyfoenoeboegjanmaeythfibngpnirgjeoaeharxxolnaedybna
+Decoded: [y] [n] [u] [w] [n] [g] [h] [g] [y] [r] oil [n] [x] no [p] fe a a [e] a [e] o [x] [n] so [e] a [e] [l] [n] a [e] th ue a [y] a [e] [p] i [e] our [j] [p] o [e] [j] ang [p] th [p] ang [y] [m] o [e] [x] [b] ute o [m] [p] a [e] [y] [x] a [e] [y] [r] a [e] [y] [f] [f] [m] i o [x] [e] [r] [u] [t] guy [r] i o [u] o [e] o i [j] [f] [p] [j] [d] it ho hi o [g] [h] [l] the o o [e] a a [e] [e] a [m] [x] [h] [c] [x] at th a [e] [x] o [s] [c] [d] ty [w] no [e] [t] [x] [w] i o [e] [j] [f] i o i [r] [s] [x] [n] [m] a i or [p] [s] [d] i o [e] he [t] [u] we a o [e] do [e] [j] in [g] i o [j] [r] [d] [m] [b] o co th o [e] rul [u] th [s] [u] [d] [l] [g] i [y] [n] go o [e] i eye fe on [g] [b] [l] i [u] [y] [f] o [e] no [e] [b] o [e] [g] [j] an [m] a [e] [y] th fib [n] [g] [p] [n] i [r] [g] [j] [e] o a [e] ha [r] [x] [x] o [l] [n] a [e] dy [b] [n] a
+
+================================================================================
+Page 70 | len= 76 | coverage=49.5% | unrec= 48
+Raw:     ngaemiwsbxmseogdthaefioabcuwrbeafximucphngleomsdiopfbheoceoeeaeigxgseseoththesthoeceaimcxdjubei
+Decoded: [n] ga [e] [m] i [w] [s] [b] [x] [m] se o [g] [d] th a [e] [f] i o a [b] [c] [u] [w] [r] be a [f] [x] i [m] [u] [c] [p] [h] [n] [g] [l] [e] o [m] [s] [d] i o [p] [f] [b] he o ce o [e] [e] a [e] i [g] [x] [g] se se oth the [s] th o [e] ce a i [m] [c] [x] [d] [j] [u] be i
+
+================================================================================
+Page 55 | len=231 | coverage=49.5% | unrec=141
+Raw:     fnmygdaehapxyheoeaoetngealitthfmacedctroegeanaebuebuthfoegsoeipoexsbwjbymueariuoejimeaersxngeapldolixeangernpewionjtysostnguneoaetajcyoeblsbdjingyecjhlygaeldlaelthxlexoxicumnuoneohioleooaeaooeoyrefuihoelntfdreagpoeoomeabjiosmftfaeooecldiolocngupwtgcsuoegthfxftcsxoegfxndbteaiopio
+Decoded: [f] [n] my [g] [d] a [e] ha [p] [x] [y] he o [e] a o [e] [t] [n] [g] [e] al it th [f] [m] a ce [d] [c] [t] [r] o [e] [g] [e] an a [e] [b] ue bu th [f] o [e] [g] so [e] i [p] o [e] [x] [s] [b] [w] [j] by [m] [u] ear i [u] o [e] [j] i me a [e] [r] [s] [x] [n] [g] [e] a [p] [l] do [l] i [x] [e] anger [n] pe [w] i on [j] ty so [s] [t] [n] gu ne o a [e] [t] a [j] [c] [y] o [e] [b] [l] [s] [b] [d] [j] in [g] [y] [e] [c] [j] [h] ly ga [e] [l] [d] [l] a [e] [l] th [x] [l] [e] [x] o [x] i [c] [u] [m] [n] [u] one o hi o [l] [e] o o a [e] a o o [e] o [y] ref [u] i ho [e] [l] [n] [t] [f] dr eag [p] o [e] o o me a [b] [j] i o [s] [m] [f] [t] [f] a [e] o o [e] cl [d] i o loc [n] [g] up [w] [t] [g] [c] [s] [u] o [e] [g] th [f] [x] [f] [t] [c] [s] [x] o [e] [g] [f] [x] [n] [d] [b] tea i o [p] i o
+
+================================================================================
+Page 44 | len=277 | coverage=49.3% | unrec=174
+Raw:     thdgutltyunggoeatjthyaehabngthurandingaelaegwibynaeflsbpoeaoedgoeyxglseaicoeithpwxeuoejngsungcioealeolguitbsdiffgfthjcaeoeimioieothoupbhsjyjebeoeorwjtiocaaeoprionminghwthiothhthxaeaescioneooexurjelndmtroethingiobcowoetmsrgrldloydcaedfceoexlaeeoisioioesabmmywjeaengljreoplohadiojdfwdjcnthxjhglfetheohngebldimfwbmoeieieaphngedoeohjwonjpmeceeoghm
+Decoded: th [d] gu [t] [l] ty [u] [n] [g] go eat [j] th [y] a [e] ha [b] [n] [g] thu [r] and in ga [e] [l] a [e] [g] [w] i by [n] a [e] [f] [l] [s] [b] [p] o [e] a o [e] [d] go [e] [y] [x] [g] [l] sea i co eith [p] [w] [x] [e] [u] o [e] [j] [n] [g] sun [g] [c] i o [e] al [e] o [l] gu it [b] [s] diff [g] [f] th [j] [c] a [e] o [e] i [m] i o i [e] oth o up [b] [h] [s] [j] [y] [j] [e] be o [e] or [w] [j] [t] i o [c] a a [e] o [p] [r] i on [m] in [g] [h] [w] thi oth [h] th [x] a [e] a [e] [s] [c] i one o o [e] [x] [u] [r] [j] [e] [l] [n] [d] [m] [t] [r] o [e] thing i o [b] co [w] o [e] [t] [m] [s] [r] [g] [r] [l] [d] [l] o [y] [d] [c] a [e] [d] [f] ce o [e] [x] [l] a [e] [e] o is i o i o [e] [s] a [b] [m] my [w] [j] [e] a [e] [n] [g] [l] [j] re o [p] [l] o had i o [j] [d] [f] [w] [d] [j] [c] [n] th [x] [j] [h] [g] [l] fe the o [h] [n] [g] [e] [b] [l] [d] i [m] [f] [w] [b] [m] o [e] i [e] i [e] a [p] [h] [n] [g] [e] do [e] o [h] [j] won [j] [p] me ce [e] o [g] [h] [m]
+
+================================================================================
+Page 41 | len=265 | coverage=49.2% | unrec=166
+Raw:     iooneaojyeoxeaaiondnghpeahiounghthpxueaypoethsypftbioeagleahngiiolngndapgntthsbsseagceamuexbgaefoixfaeareooidslthebeooegygngthfcmoeeofbhngcijanoaphrmrmoethgjbrthaeaxeiodthrngjbntytsbnaeueioiojeouthlcelibufareambdxmueatyajpupeaygmiomuamngyioaetesaoechisfinpoengeothytaexeoetdioleptatfrnaeareacnhwbeosihyswoxwonguhngoetlfjgtngjng
+Decoded: i o one a o [j] [y] [e] o [x] [e] a a i on [d] [n] [g] [h] pe a hi o [u] [n] [g] [h] th [p] [x] ue a [y] poet [h] [s] [y] [p] [f] [t] [b] i o eag [l] [e] a [h] [n] [g] i i o [l] [n] [g] [n] [d] a [p] [g] [n] [t] th [s] [b] [s] [s] eag ce a [m] ue [x] [b] ga [e] [f] o i [x] [f] a [e] a re o o i [d] [s] [l] the be o o [e] [g] [y] [g] [n] [g] th [f] [c] [m] o [e] [e] of [b] [h] [n] [g] [c] i [j] a no a [p] [h] [r] [m] [r] [m] o [e] th [g] [j] br th a [e] a [x] [e] i o [d] th [r] [n] [g] [j] [b] [n] ty [t] [s] [b] [n] a [e] ue i o i o [j] [e] o [u] th [l] ce [l] i bu [f] area [m] [b] [d] [x] [m] ue a ty a [j] [p] [u] pe a [y] [g] [m] i o [m] [u] a [m] [n] [g] [y] i o a [e] [t] [e] [s] a o [e] ch is fin [p] o [e] [n] [g] [e] oth [y] [t] a [e] [x] [e] o [e] [t] [d] i o [l] [e] [p] [t] at [f] [r] [n] a [e] area [c] [n] [h] [w] be o [s] i [h] [y] [s] [w] o [x] won gu [h] [n] go [e] [t] [l] [f] [j] [g] [t] [n] [g] [j] [n] [g]
+
+================================================================================
+Page 53 | len=228 | coverage=49.1% | unrec=148
+Raw:     uaeceocyioaetecfshsruthisngmdaeueauanngcepwxuxaenpchrywlxrbmaeoeyoceomhaexthboetoewjaeeamfaecgeohwmhngyioitieiojmylhrodbiopeamceaebugithoeaeiohngenreaioshtnghagongaewltrgineeajiodshngncsndeonsiciornglaeyeolocdnnggiongjhjleaoejtglbnguthcaedoeaeoemoeaeahrmuyuypmajaeoeealfeiouxhaoiobeaughteaad
+Decoded: [u] a [e] ce o [c] [y] i o a [e] [t] [e] [c] [f] [s] [h] [s] [r] [u] this [n] [g] [m] [d] a [e] ue a [u] an [n] [g] ce [p] [w] [x] [u] [x] a [e] [n] [p] ch [r] [y] [w] [l] [x] [r] [b] [m] a [e] o [e] [y] o ce o [m] ha [e] [x] th [b] o [e] toe [w] [j] a [e] [e] a [m] [f] a [e] [c] [g] [e] o [h] [w] [m] [h] [n] [g] [y] i o i tie i o [j] my [l] [h] rod [b] i o pe a [m] ce a [e] [b] ug it ho [e] a [e] i o [h] [n] [g] [e] [n] re a i o [s] [h] [t] [n] [g] ha [g] on ga [e] [w] [l] [t] [r] [g] i ne [e] a [j] i o [d] [s] [h] [n] [g] [n] [c] [s] [n] de on [s] i [c] i or [n] [g] [l] a eye o loc [d] [n] [n] [g] [g] i on [g] [j] [h] [j] [l] [e] a o [e] [j] [t] [g] [l] [b] [n] gu th [c] a [e] do [e] a [e] o [e] [m] o [e] a [e] a [h] [r] [m] [u] [y] [u] [y] [p] [m] a [j] a [e] o [e] [e] al fe i o [u] [x] ha o i o be a ug [h] tea a [d]
+
+================================================================================
+Page 69 | len=232 | coverage=49.1% | unrec=144
+Raw:     amngdiothximiodpnguwamtangngthiowshicaepaegomiaeotwofyutjthjeaecneaceaerouxdwhbngfacjuojioeailghbujxacwiomopydiolpeoithrygmxoegsmpjoedoetiooetngimngyaaengryjnluxbhpjoeagaewxsdcutoeheonpteaybuggaeongoelmbthyiooeeoymcoethelreoprdyxdngypsexwcgfdredewoeooehooebsheaacimxjmemlgotthxeeargy
+Decoded: a [m] [n] [g] [d] i oth [x] i [m] i o [d] [p] [n] gu wa [m] [t] ang [n] [g] thi o [w] [s] hi [c] a [e] [p] a [e] go [m] i a [e] o two [f] [y] [u] [t] [j] th [j] [e] a [e] [c] ne a ce a [e] [r] o [u] [x] [d] [w] [h] [b] [n] [g] [f] a [c] [j] [u] o [j] i o [e] a i [l] [g] [h] bu [j] [x] a [c] [w] i o [m] o [p] [y] [d] i o [l] pe o i th [r] [y] [g] [m] [x] o [e] [g] [s] [m] [p] [j] o [e] do [e] [t] i o o [e] [t] [n] [g] i [m] [n] [g] [y] a a [e] [n] [g] [r] [y] [j] [n] [l] [u] [x] [b] [h] [p] [j] o eag a [e] [w] [x] [s] [d] cut o [e] he on [p] tea [y] [b] ug ga [e] on go [e] [l] [m] [b] th [y] i o o [e] [e] o [y] [m] co [e] the [l] re o [p] [r] dy [x] [d] [n] [g] [y] [p] se [x] [w] [c] [g] [f] [d] re de [w] o [e] o o [e] ho o [e] [b] she a a [c] i [m] [x] [j] me [m] [l] got th [x] [e] ear [g] [y]
+
+================================================================================
+Page 57 | len=272 | coverage=49.1% | unrec=172
+Raw:     dxnmthijrpxuaethbfjthfangewwyleouynrapnwlntlubrngasaepjlucgltjwpaemlxlmtdfpifcthmjwralongruproeiocxreotthnreoaedoehbnyfioaioeaedjuethroeorioyixeohoeaaehiongeathnynfingthwaebeoiohxbdngrjthhagyifgitdeabfopeoiooewrnotswueioeiothxagpnsrfdnghejdjiorwgngabjpjtfxajifxuoyhthhnibiooeiospyxeauealfngmhthbomloeastheaeosxfmbaeseonionuaewdeaunngfneae
+Decoded: [d] [x] [n] [m] thi [j] [r] [p] [x] [u] a [e] th [b] [f] [j] th [f] ang [e] [w] [w] [y] [l] [e] o [u] [y] [n] [r] a [p] [n] [w] [l] [n] [t] [l] [u] br [n] gas a [e] [p] [j] [l] [u] [c] [g] [l] [t] [j] [w] [p] a [e] [m] [l] [x] [l] [m] [t] [d] [f] [p] if [c] th [m] [j] [w] [r] along [r] up [r] o [e] i o [c] [x] re o [t] th [n] re o a [e] do [e] [h] [b] [n] [y] [f] i o a i o [e] a [e] [d] [j] ue th [r] o [e] or i o [y] i [x] [e] o ho [e] a a [e] hi on [g] [e] a th [n] [y] [n] fin [g] th wa [e] be o i o [h] [x] [b] [d] [n] [g] [r] [j] th ha [g] [y] if [g] it de a [b] [f] o pe o i o o [e] [w] [r] not [s] [w] ue i o [e] i oth [x] a [g] [p] [n] [s] [r] [f] [d] [n] [g] he [j] [d] [j] i or [w] [g] [n] ga [b] [j] [p] [j] [t] [f] [x] a [j] if [x] [u] o [y] [h] th [h] [n] i [b] i o o [e] i o [s] [p] [y] [x] [e] a ue al [f] [n] [g] [m] [h] th [b] o [m] [l] o east he a [e] o [s] [x] [f] [m] [b] a [e] se on i on [u] a [e] [w] de a [u] [n] [n] [g] [f] ne a [e]
+
+================================================================================
+Page 20 | len=263 | coverage=48.5% | unrec=173
+Raw:     raexhjaemlfcngdingocsoeeyoehugdwaesgngfxdxjeahithpxyioeodeongeongeeadrleotxtyreopngeopoilefeoaeayngfyfdnlxtnaesiocuyeantgcaxioeothjyjloeelypioewoeeonahdeosthyeothjthruceaaujiopyaeeosheatydyaefhooemxoejguioriocifoeijpbengythoaeyeaxioelirydeajaecmgiaeuaaejahpfdlieapoeyoubgngoeungsuctdaepojbhrighjywmeonaedngeooejngceeaxaryautcpcoeooeaept
+Decoded: [r] a [e] [x] [h] [j] a [e] [m] [l] [f] [c] [n] [g] [d] in go [c] so [e] [e] [y] o [e] [h] ug [d] wa [e] [s] [g] [n] [g] [f] [x] [d] [x] [j] [e] a hi th [p] [x] [y] i o [e] o de on [g] [e] on [g] [e] [e] a dr [l] [e] o [t] [x] ty re o [p] [n] [g] [e] o [p] oil [e] fe o a [e] a [y] [n] [g] [f] [y] [f] [d] [n] [l] [x] [t] [n] a [e] [s] i o [c] [u] [y] [e] an [t] [g] [c] a [x] i o [e] oth [j] [y] [j] [l] o [e] [e] ly [p] i o [e] [w] o [e] [e] on a [h] de o [s] th [y] [e] oth [j] th [r] uce a a [u] [j] i o [p] [y] a [e] [e] o she a ty dy a [e] [f] ho o [e] [m] [x] o [e] [j] gu i or i o [c] if o [e] i [j] [p] be [n] [g] [y] th o a eye a [x] i o [e] [l] i [r] [y] de a [j] a [e] [c] [m] [g] i a [e] [u] a a [e] [j] a [h] [p] [f] [d] lie a [p] o [e] you [b] [g] [n] go [e] [u] [n] [g] [s] uct [d] a [e] [p] o [j] [b] [h] [r] i [g] [h] [j] [y] [w] me on a [e] [d] [n] [g] [e] o o [e] [j] [n] [g] ce [e] a [x] a [r] [y] a [u] [t] [c] [p] co [e] o o [e] a [e] [p] [t]
+
+================================================================================
+Page 62 | len=274 | coverage=48.4% | unrec=179
+Raw:     eaithbealthcdieofuxsxithaesmthwpbstaenritheoiorliowuosrwaebwioeoejioyeoeiogaefnwoetaefjweathdiaeonsgpaeoythwngeasoeotnglgdbppmiaeltiaejebnfasgbfaewyguiofeaesdlcbdtpenpyrfhaengoeambiolngsruwryhwwiopihnhrcetaeosysngaeiongaehtheoadsbicpeoboeaeeangengeaybyxhufthdwmuiiojoseoaeeongrleoeatojongprheauxthyusiolegmngwhrsuoeyeagogeoieeajeoinjomrioxfhcaoaae
+Decoded: [e] a i th be al th [c] [d] i [e] of [u] [x] [s] [x] it ha [e] [s] [m] th [w] [p] [b] [s] [t] a [e] [n] [r] i the o i or [l] i o [w] [u] o [s] [r] wa [e] [b] [w] i o [e] o [e] [j] i o [y] [e] o [e] i o ga [e] [f] [n] [w] o [e] [t] a [e] [f] [j] we a th [d] i a [e] on [s] [g] [p] a [e] o [y] th [w] [n] [g] [e] a so [e] o [t] [n] [g] [l] [g] [d] [b] [p] [p] [m] i a [e] [l] [t] i a [e] [j] [e] [b] [n] [f] as [g] [b] [f] a [e] [w] [y] gu i o fe a [e] [s] [d] [l] [c] [b] [d] [t] pen [p] [y] [r] [f] ha [e] [n] go [e] a [m] [b] i o [l] [n] [g] [s] [r] [u] [w] [r] [y] [h] [w] [w] i o [p] i [h] [n] [h] [r] ce [t] a [e] o [s] [y] [s] [n] ga [e] i on ga [e] [h] the o a [d] [s] [b] i [c] pe o [b] o [e] a [e] [e] ang [e] [n] [g] [e] a [y] by [x] [h] [u] [f] th [d] [w] [m] [u] i i o [j] o se o a [e] [e] on [g] [r] [l] [e] o eat o [j] on [g] [p] [r] he a [u] [x] th [y] us i o leg [m] [n] [g] [w] [h] [r] [s] [u] o eye ago [g] [e] o i [e] [e] a [j] [e] o in [j] o [m] [r] i o [x] [f] [h] [c] a o a a [e]
+
+================================================================================
+Page 36 | len=273 | coverage=48.0% | unrec=178
+Raw:     caeeadcgoieonoegycthcthmypabphuhntaebeooipaeoyioymgfriolteoeoplogioeeadecmiypliwsjwoeioatheojgsngymoehmfthxthaespyofpoeseaeeomlpniofcnojsioaejthaeaphsoemwryiuxwsrdpthpodjoupeaaexaetroetbeaaecnengthjjflnobxgaolaudhcwliodeooeoiolciocxngeanggngdjteapwpmpraeteungaeionieahthyeaaeoxsojftgwiaioingeangmwthegoeawdhuiowygxbanngiojiofgpthfthipangsdoeo
+Decoded: [c] a [e] [e] a [d] [c] go i [e] o no [e] [g] [y] [c] th [c] th my [p] a [b] [p] [h] [u] [h] [n] [t] a [e] be o o i [p] a [e] o [y] i o [y] [m] [g] [f] [r] i o [l] [t] [e] o [e] o [p] [l] o [g] i o [e] [e] a de [c] [m] i [y] [p] [l] i [w] [s] [j] [w] o [e] i o a the o [j] [g] [s] [n] [g] [y] [m] o [e] [h] [m] [f] th [x] th a [e] [s] [p] [y] of [p] o [e] sea [e] [e] o [m] [l] [p] [n] i of [c] no [j] [s] i o a [e] [j] th a [e] a [p] [h] so [e] [m] [w] [r] [y] i [u] [x] [w] [s] [r] [d] [p] th [p] o [d] [j] o [u] pe a a [e] [x] a [e] [t] [r] o [e] [t] be a a [e] [c] ne [n] [g] th [j] [j] [f] [l] no [b] [x] ga o [l] a [u] [d] [h] [c] [w] [l] i o de o o [e] o i o [l] [c] i o [c] [x] [n] [g] [e] ang [g] [n] [g] [d] [j] tea [p] [w] [p] [m] [p] [r] a [e] [t] [e] [u] [n] ga [e] i on i [e] a [h] th [y] [e] a a [e] o [x] so [j] [f] [t] [g] [w] i a i o in [g] [e] ang [m] [w] the go [e] a [w] [d] [h] [u] i o [w] [y] [g] [x] [b] an [n] [g] i o [j] i of [g] [p] th [f] thi [p] ang [s] do [e] o
+
+================================================================================
+Page 58 | len=274 | coverage=47.8% | unrec=180
+Raw:     hjietiogioncuaempsaioglywoefuxfaedfiojnhsthftfjrwfsnwjebuthoeoaepiooeuiojoeooejdopwdgrfoeeogjoeeoaesaeybtdoeeahioreaeaxsfnyrfanioaeaeceoingbiodeaaebeacxfaetiramolxsabopaeongheoeeoaeheeoearmdaeeomnnyiornmeajxsjoeebthnfafbnonestbwiohtooeobneciwyoeoeobseoaehoefaegojoebhceilaeylulinoetaepoepngmcuiyscuioeoofegoehaengfmfngxdimngyangfxioegleooaeiotjt
+Decoded: [h] [j] i [e] [t] i o [g] i on [c] [u] a [e] [m] [p] [s] a i o [g] ly [w] o [e] [f] [u] [x] [f] a [e] [d] [f] i o [j] [n] [h] [s] th [f] [t] [f] [j] [r] [w] [f] [s] [n] [w] [j] [e] but ho [e] o a [e] [p] i o o [e] [u] i o [j] o [e] o o [e] [j] do [p] [w] [d] [g] [r] [f] o [e] [e] o [g] [j] o [e] [e] o a [e] [s] a [e] [y] [b] [t] do [e] [e] a hi o re a [e] a [x] [s] [f] [n] [y] [r] [f] an i o a [e] a [e] ce o in [g] [b] i o de a a [e] be a [c] [x] [f] a [e] tir a [m] o [l] [x] [s] a [b] o [p] a [e] on [g] he o [e] [e] o a [e] he [e] o [e] arm [d] a [e] [e] o [m] [n] [n] [y] i or [n] me a [j] [x] [s] [j] o [e] [e] [b] th [n] [f] a [f] [b] no nest [b] [w] i o [h] too [e] o [b] ne [c] i [w] [y] o [e] o [e] o [b] se o a [e] ho [e] [f] a [e] go [j] o [e] [b] [h] ceil a [e] [y] [l] [u] [l] i no [e] [t] a [e] [p] o [e] [p] [n] [g] [m] [c] [u] i [y] [s] [c] [u] i o [e] o o fe go [e] ha [e] [n] [g] [f] [m] [f] [n] [g] [x] [d] i [m] [n] [g] [y] ang [f] [x] i o [e] [g] [l] [e] o o a [e] i o [t] [j] [t]
+
+================================================================================
+Page 28 | len=272 | coverage=47.6% | unrec=176
+Raw:     gthfjgcbimleoeawnaewgohatnjyngtionguofymubtfproxongbetoxymfxeoaegyloeofsaeeomiooewnouweinthaeeaaealwioouthmnglafnglflcbungxyioagwoeahwueeagiatjmteiyiothnfthophahseaioxaaefydeaeofaetmciogrudjsioeooloethraebltheathmlthxaroeebjrjeipaeeafjudwthyxgocioeomdcthlthngemrbgdxmbxcngthydaeeastmthweocadeaubxioiiolgsthdfuoealsytsadaewjdspsjaeieoboe
+Decoded: [g] th [f] [j] [g] [c] [b] i [m] [l] [e] o [e] a [w] [n] a [e] [w] go [h] at [n] [j] [y] [n] [g] tion gu of [y] [m] [u] [b] [t] [f] [p] [r] o [x] on [g] be to [x] [y] [m] [f] [x] [e] o a [e] [g] [y] [l] o [e] of [s] a [e] [e] o [m] i o o [e] [w] no [u] we in th a [e] [e] a a [e] al [w] i o o [u] th [m] [n] [g] [l] a [f] [n] [g] [l] [f] [l] [c] bu [n] [g] [x] [y] i o a [g] [w] o [e] a [h] [w] ue eag i at [j] [m] [t] [e] i [y] i oth [n] [f] th o [p] ha [h] sea i o [x] a a [e] [f] [y] de a [e] of a [e] [t] [m] [c] i o [g] [r] [u] [d] [j] [s] i o [e] o o [l] o [e] th [r] a [e] [b] [l] the a th [m] [l] th [x] a [r] o [e] [e] [b] [j] [r] [j] [e] i [p] a [e] [e] a [f] [j] [u] [d] [w] th [y] [x] go [c] i o [e] o [m] [d] [c] th [l] th [n] [g] [e] [m] [r] [b] [g] [d] [x] [m] [b] [x] [c] [n] [g] th [y] [d] a [e] east [m] th we o [c] a de a [u] [b] [x] i o i i o [l] [g] [s] th [d] [f] [u] o [e] al [s] [y] [t] sad a [e] [w] [j] [d] [s] [p] [s] [j] a [e] i [e] o [b] o [e]
+
+================================================================================
+Page 43 | len=269 | coverage=47.6% | unrec=175
+Raw:     pcjthbiwdwngeaiowlwjnaoetdxyerdrteoicpngthoegjthyseahfbliaeldxaiwgbowneasembscwthoefhaeduibdeongpfioeuythrencpiopdjitmsaexoyajmioeeojfmrdoeabdhnpaeorhnngeafnfomsneaaiulaaejxiofiepeahfeooweajeoieaaejbsfegsioembingtauithongmfwoeboeiofyngoeaclprdjongjaempnfeagdboxgnygeapjdnoeounwmjugeameoahthiongpdbcxceaxoeybthijliongiowjaesmaioeaeongt
+Decoded: [p] [c] [j] th [b] i [w] [d] [w] [n] [g] [e] a i o [w] [l] [w] [j] [n] a o [e] [t] [d] [x] [y] [e] [r] dr [t] [e] o i [c] [p] [n] [g] th o [e] [g] [j] th [y] sea [h] [f] [b] [l] i a [e] [l] [d] [x] a i [w] [g] [b] own ease [m] [b] [s] [c] [w] th o [e] [f] ha [e] du i [b] de on [g] [p] [f] i o [e] [u] [y] th re [n] [c] [p] i o [p] [d] [j] it [m] [s] a [e] [x] o [y] a [j] [m] i o [e] [e] o [j] [f] [m] [r] do [e] a [b] [d] [h] [n] [p] a [e] or [h] [n] [n] [g] [e] a [f] [n] [f] o [m] [s] ne a a i [u] [l] a a [e] [j] [x] i of i [e] pe a [h] fe o o we a [j] [e] o i [e] a a [e] [j] [b] [s] fe [g] [s] i o [e] [m] [b] in [g] [t] a [u] it hon [g] [m] [f] [w] o [e] [b] o [e] i of [y] [n] go [e] a cl [p] [r] [d] [j] on [g] [j] a [e] [m] [p] [n] [f] eag [d] box [g] [n] [y] [g] [e] a [p] [j] [d] no [e] o [u] [n] [w] [m] [j] ug [e] a me o a [h] thi on [g] [p] [d] [b] [c] [x] ce a [x] o [e] [y] [b] thi [j] lion [g] i o [w] [j] a [e] [s] [m] a i o [e] a [e] on [g] [t]
+
+================================================================================
+Page  1 | len=251 | coverage=47.2% | unrec=167
+Raw:     ueangseofcreougpeaeafwxtcleaymeaeotcnaengmioiommwaepdngioroeaiomiffeungeouaeypraeipaecaeaenwbxmdrioifpceoeoaecrthpfjmoeocwiobaewbealsryjaermctheoaetcpwmgeocngpueocrewiopibybxflirrmcgbyrcfuthpiojwtfeajgbaethffeapthpfaxjmepngsosmweojlwxuthaewmthdyjcsioxongrmbwrmidyjcxhuypljngymfjpeouioweojdwxualasmioeoxaemiomipyaemuf
+Decoded: ue ang se of [c] re o ug pe a [e] a [f] [w] [x] [t] cl [e] a [y] me a [e] o [t] [c] [n] a [e] [n] [g] [m] i o i o [m] [m] wa [e] [p] [d] [n] [g] i or o [e] a i o [m] if fe [u] [n] [g] [e] o [u] a [e] [y] [p] [r] a [e] i [p] a [e] [c] a [e] a [e] [n] [w] [b] [x] [m] dri o if [p] ce o [e] o a [e] [c] [r] th [p] [f] [j] [m] o [e] o [c] [w] i o [b] a [e] [w] be al [s] [r] [y] [j] a [e] [r] [m] [c] the o a [e] [t] [c] [p] [w] [m] [g] [e] o [c] [n] [g] [p] ue o [c] re [w] i o [p] i by [b] [x] [f] [l] i [r] [r] [m] [c] [g] by [r] [c] [f] [u] th [p] i o [j] [w] [t] fe a [j] [g] [b] a [e] th [f] fe a [p] th [p] [f] a [x] [j] me [p] [n] [g] so [s] [m] we o [j] [l] [w] [x] [u] th a [e] [w] [m] th dy [j] [c] [s] i o [x] on [g] [r] [m] [b] [w] [r] [m] i dy [j] [c] [x] [h] [u] [y] [p] [l] [j] [n] [g] [y] [m] [f] [j] pe o [u] i o we o [j] [d] [w] [x] [u] al as [m] i o [e] o [x] a [e] [m] i o [m] i [p] [y] a [e] [m] [u] [f]
+
+================================================================================
+Page 56 | len=273 | coverage=47.1% | unrec=175
+Raw:     eaiasymdysbdjdontlcangrghgjwfaueodtmjingaexpcpeaoeabiiseoghseoiobfwngaeafoyioanhbthoeeoyoeiboeoswdcfaixtoeuooethpsoheothngteafngeaomtfylywldaxeaajosblcenaortthrbcyeamwlhpeopeljoioaesaeoeaxngyeaebmehrpnmwtoeyufxpmognioeocfbpmseoiepurtcyjlfrlraeehoeeoyiooxasyingxljceyungtheoreaiaethfoegeaipsbmbjfncehaeojxjlpaioewrirthexandjgoeoectj
+Decoded: [e] a i as [y] [m] dy [s] [b] [d] [j] [d] on [t] [l] [c] ang [r] [g] [h] [g] [j] [w] [f] a ue o [d] [t] [m] [j] in ga [e] [x] [p] [c] pe a o [e] a [b] i ise o [g] [h] se o i o [b] [f] [w] [n] ga [e] a [f] o [y] i o an [h] [b] th o [e] [e] o [y] o [e] i [b] o [e] o [s] [w] [d] [c] [f] a i [x] toe [u] o o [e] th [p] so he oth [n] [g] tea [f] [n] [g] [e] a o [m] [t] [f] [y] ly [w] [l] [d] a [x] [e] a a [j] o [s] [b] [l] ce [n] a or [t] th [r] [b] [c] [y] [e] a [m] [w] [l] [h] pe o pe [l] [j] o i o a [e] [s] a [e] o [e] a [x] [n] [g] [y] [e] a [e] [b] me [h] [r] [p] [n] [m] [w] toe [y] [u] [f] [x] [p] [m] o [g] [n] i o [e] o [c] [f] [b] [p] [m] se o i [e] [p] [u] [r] [t] [c] [y] [j] [l] [f] [r] [l] [r] a [e] [e] ho [e] [e] o [y] i o o [x] as [y] in [g] [x] [l] [j] ce [y] [u] [n] [g] the o re a i a [e] th [f] o [e] [g] [e] a i [p] [s] [b] [m] [b] [j] [f] [n] ce ha [e] o [j] [x] [j] [l] [p] a i o [e] [w] [r] i [r] the [x] and [j] go [e] o [e] [c] [t] [j]
+
+================================================================================
+Page 37 | len=131 | coverage=46.6% | unrec= 87
+Raw:     ngmigjgcothethjyfthcjioeuxjchjrjahnthlgrthbaoeuiojwtrwoethcmthfaehiofeayathltbungesmrawbwbmrnmhminadioeonwioujthealcgleooeeaeaaeoxyagtoewbpgngbiothfsnbthfeongeafnx
+Decoded: [n] [g] [m] i [g] [j] [g] co the th [j] [y] [f] th [c] [j] i o [e] [u] [x] [j] ch [j] [r] [j] a [h] [n] th [l] [g] [r] th [b] a o [e] [u] i o [j] [w] [t] [r] [w] o [e] th [c] [m] th [f] a [e] hi o fe a [y] a th [l] [t] bu [n] [g] [e] [s] [m] [r] a [w] [b] [w] [b] [m] [r] [n] [m] [h] [m] in a [d] i o [e] on [w] i o [u] [j] the al [c] [g] [l] [e] o o [e] [e] a [e] a a [e] o [x] [y] a [g] toe [w] [b] [p] [g] [n] [g] [b] i oth [f] [s] [n] [b] th fe on [g] [e] a [f] [n] [x]
+
+================================================================================
+Page 42 | len=234 | coverage=46.6% | unrec=149
+Raw:     mpylsoaaehleeoimllscpnhguiohubfdjubeiaefpaepthrmlcbgymeabaenthmfioeacbgaefejropbfboeoreareageleornsoocaeyeetruyoejxeagngytngnatsngajflsuweapitinrrngmymfiaeiauoebwmihywdloetdoecbiobatwtpweaoroeylsuiorfjeoriotheutngaenaeaoanathgoaexbteeamgrmyngfbdoedaearcipdfmnghsodpxnoerioncctnpf
+Decoded: [m] [p] [y] [l] so a a [e] [h] [l] [e] [e] o i [m] [l] [l] [s] [c] [p] [n] [h] gu i o [h] [u] [b] [f] [d] [j] [u] be i a [e] [f] [p] a [e] [p] th [r] [m] [l] [c] [b] [g] [y] me a [b] a ent [h] [m] [f] i o [e] a [c] [b] ga [e] fe [j] [r] o [p] [b] [f] [b] o [e] o re a re age [l] [e] or [n] so o [c] a eye [e] tru [y] o [e] [j] [x] eag [n] [g] [y] [t] [n] [g] [n] at [s] [n] ga [j] [f] [l] [s] [u] we a [p] i tin [r] [r] [n] [g] my [m] [f] i a [e] i a [u] o [e] [b] [w] [m] i [h] [y] [w] [d] [l] o [e] [t] do [e] [c] [b] i o [b] at [w] [t] [p] we a or o [e] [y] [l] [s] [u] i or [f] [j] [e] or i o the [u] [t] [n] ga [e] [n] a [e] a o an a th go a [e] [x] [b] [t] [e] [e] a [m] [g] [r] my [n] [g] [f] [b] do [e] [d] a ear [c] i [p] [d] [f] [m] [n] [g] [h] so [d] [p] [x] no [e] [r] i on [c] [c] [t] [n] [p] [f]
+
+================================================================================
+Page  2 | len=264 | coverage=46.4% | unrec=173
+Raw:     myyeoaexrjseewndjusxytetmeorydsneaediopbuneangjioaejgbpthxpnwwilmaelpbuoeaiorioeafrreojmrmidyjhlfujuioltheaeojoeorrmumsceaeoliaeaeclwiltpeupeaiopthtbtmeuloleeojpuealcgeagsiotmbmrthfpwrjrxcngjeaoejeymdyjcaeioufpfaccearujrambpgpbuneangfnxeygieangumtcgeaeajaebpwdfyxaeufeojpxltheaalthcyuiocelaeeoixthsaehaethyflcerpfaxrbeaecbf
+Decoded: my [y] [e] o a [e] [x] [r] [j] se [e] [w] [n] [d] [j] us [x] [y] [t] [e] [t] me or [y] [d] [s] ne a [e] [d] i o [p] bu ne ang [j] i o a [e] [j] [g] [b] [p] th [x] [p] [n] [w] [w] i [l] [m] a [e] [l] [p] bu o [e] a i or i o [e] a [f] [r] re o [j] [m] [r] [m] i dy [j] [h] [l] [f] [u] [j] [u] i o [l] the a [e] o [j] o [e] or [r] [m] [u] [m] [s] ce a [e] o [l] i a [e] a [e] cl [w] i [l] [t] pe [u] pe a i o [p] th [t] [b] [t] me [u] [l] o [l] [e] [e] o [j] [p] ue al [c] [g] eag [s] i o [t] [m] [b] [m] [r] th [f] [p] [w] [r] [j] [r] [x] [c] [n] [g] [j] [e] a o [e] [j] [e] [y] [m] dy [j] [c] a [e] i o [u] [f] [p] [f] a [c] [c] ear [u] [j] [r] a [m] [b] [p] [g] [p] bu ne ang [f] [n] [x] [e] [y] [g] i [e] an gu [m] [t] [c] [g] [e] a [e] a [j] a [e] [b] [p] [w] [d] [f] [y] [x] a [e] [u] fe o [j] [p] [x] [l] the a al th [c] [y] [u] i o ce [l] a [e] [e] o i [x] th [s] a [e] ha [e] th [y] [f] [l] ce [r] [p] [f] a [x] [r] be a [e] [c] [b] [f]
+
+================================================================================
+Page 46 | len=269 | coverage=46.0% | unrec=176
+Raw:     thcbngtxiodsioofpedsilihnngrhpeouaedlhxcpimxcjaendstlioosmldnpaetgpaethjmbhohighclwsreomtjcieathdtlreeababfbibioeotyteycrsfithaxayaeeajpmfsabrxyhthoeodufihoaefygrajtxeoeeadtfungaejepcbthungiobwrenpeoyeoxrwbioderohyeapthmiglwxaefdnjoehliomegoeiiohoereowyfpjgthabngpbaeuwhobsxwdtheorejndngwahewoeiojiooengjxljdxoepraitgxngeoeamo
+Decoded: th [c] [b] [n] [g] [t] [x] i o [d] [s] i o of pe [d] [s] i [l] i [h] [n] [n] [g] [r] [h] pe o [u] a [e] [d] [l] [h] [x] [c] [p] i [m] [x] [c] [j] a end [s] [t] [l] i o o [s] [m] [l] [d] [n] [p] a [e] [t] [g] [p] a [e] th [j] [m] [b] ho high cl [w] [s] re o [m] [t] [j] [c] i [e] a th [d] [t] [l] re [e] a [b] a [b] [f] [b] i [b] i o [e] o ty [t] [e] [y] [c] [r] [s] fit ha [x] a [y] a [e] [e] a [j] [p] [m] [f] [s] a br [x] [y] [h] th o [e] o du [f] i ho a [e] [f] [y] [g] [r] a [j] [t] [x] [e] o [e] [e] a [d] [t] fun ga [e] [j] [e] [p] [c] [b] [t] hung i o [b] [w] re [n] pe o [y] [e] o [x] [r] [w] [b] i o der o [h] [y] [e] a [p] th [m] i [g] [l] [w] [x] a [e] [f] [d] [n] [j] o [e] [h] [l] i o me go [e] i i o ho [e] re o [w] [y] [f] [p] [j] [g] th a [b] [n] [g] [p] [b] a [e] [u] who [b] [s] [x] [w] [d] the o re [j] [n] [d] [n] [g] wa he [w] o [e] i o [j] i o o [e] [n] [g] [j] [x] [l] [j] [d] [x] o [e] [p] [r] a it [g] [x] [n] [g] [e] o [e] a [m] o
+
+================================================================================
+Page 33 | len=260 | coverage=45.9% | unrec=179
+Raw:     eaajeoealrgswobieacidjemrgahealgoxhiongdrwopioycthieouioethfchoingnidtaerngaepeadeoxceaooeempbthngsuiohiotxeogfioiooeuiothydaaengbcogtdthifbethoecfhdfysnoeeaeojexopealaoeonjxsyaegeooeurwuoeiojeoudxbeocnglmeamariombowsenhypdldptadlxoernweafioenbeooeengcftdteoaengueaioaeeoedngeafmbltuprwoeeoxcoeptufcdjsdplfngrjydmeyuengeacdpoeatbcg
+Decoded: [e] a a [j] [e] o [e] al [r] [g] [s] [w] o [b] i [e] a [c] i [d] [j] [e] [m] [r] ga he al go [x] hi on [g] dr [w] o [p] i o [y] [c] thi [e] o [u] i o [e] th [f] ch o in [g] [n] i [d] [t] a [e] [r] [n] ga [e] pe a de o [x] ce a o o [e] [e] [m] [p] [b] th [n] [g] [s] [u] i o hi o [t] [x] [e] o [g] [f] i o i o o [e] [u] i oth [y] [d] a a [e] [n] [g] [b] co [g] [t] [d] th if be th o [e] [c] [f] [h] [d] [f] [y] [s] no [e] [e] a [e] o [j] [e] [x] o pe al a o [e] on [j] [x] [s] [y] a [e] [g] [e] o o [e] [u] [r] [w] [u] o [e] i o [j] [e] o [u] [d] [x] be o [c] [n] [g] [l] me a [m] a [r] i o [m] [b] o [w] se [n] [h] [y] [p] [d] [l] [d] [p] [t] a [d] [l] [x] o [e] [r] [n] we a [f] i o [e] [n] be o o [e] [e] [n] [g] [c] [f] [t] [d] [t] [e] o a [e] [n] [g] ue a i o a [e] [e] o [e] [d] [n] [g] [e] a [f] [m] [b] [l] [t] up [r] [w] o [e] [e] o [x] co [e] [p] [t] [u] [f] [c] [d] [j] [s] [d] [p] [l] [f] [n] [g] [r] [j] [y] [d] me [y] ue [n] [g] [e] a [c] [d] [p] o eat [b] [c] [g]
+
+================================================================================
+Page 60 | len=270 | coverage=45.9% | unrec=177
+Raw:     cthloengeouhotuithjnfrthsoegeamanglaibeausoesngfiouoedeoadiobwojsoengtchneosmlhdepaejrauhrthroejoemooetaeeoxbcjiaoxwanptuyibuthoiomcfxriamtbmlithteasnglteopoldlwcjwxaioweoeewtayfxcmogdglcbysyfdyngeaeotouaeoeibtnaefjoemnpeaiootioardangpwmjoeeaolwxrmotwjwngceajcuroeeooenhaexylooiochjsywiyfsnagenjaweadfoeuieeothaedcjguhyhibxnwng
+Decoded: [c] th [l] o [e] [n] [g] [e] o [u] hot [u] i th [j] [n] [f] [r] th so [e] [g] [e] a [m] ang [l] a i be a us o [e] [s] [n] [g] [f] i o [u] o [e] de o a [d] i o [b] [w] o [j] so [e] [n] [g] [t] ch ne o [s] [m] [l] [h] de [p] a [e] [j] [r] a [u] [h] [r] th [r] o [e] [j] o [e] [m] o o [e] [t] a [e] [e] o [x] [b] [c] [j] i a o [x] [w] an [p] [t] [u] [y] i but ho i o [m] [c] [f] [x] [r] i a [m] [t] [b] [m] [l] i th tea [s] [n] [g] [l] [t] [e] o [p] old [l] [w] [c] [j] [w] [x] a i o we o [e] [e] [w] [t] a [y] [f] [x] [c] [m] o [g] [d] [g] [l] [c] by [s] [y] [f] dy [n] [g] [e] a [e] o to [u] a [e] o [e] i [b] [t] [n] a [e] [f] [j] o [e] [m] [n] pe a i o o [t] i o a [r] dang [p] [w] [m] [j] o [e] [e] a o [l] [w] [x] [r] [m] o [t] [w] [j] [w] [n] [g] ce a [j] [c] [u] [r] o [e] [e] o o [e] [n] ha [e] [x] [y] [l] o o i o ch [j] [s] [y] [w] i [y] [f] [s] [n] age [n] [j] a we a [d] [f] o [e] [u] i [e] [e] oth a [e] [d] [c] [j] gu [h] [y] hi [b] [x] [n] [w] [n] [g]
+
+================================================================================
+Page 52 | len=228 | coverage=45.6% | unrec=148
+Raw:     nyexnuxingtpwsyteapxaijsratsngtcgcheoeraiohcngbereaaloeelathscwrwohyungoplitafsngdcarbwpnothcthnmoeyeonfbdupwnearliwaexngfdafbjxdjngyeoaaejngpaueaeotreaemaeeahiaeoeeawcjthhioouothgiohsgaioedajiwiobmngiodfbstbgfgoeucaetiergmyagwngjsjmrmnbsmxdhxiyiohyeaxhdewethucxmayeawaeac
+Decoded: [n] [y] [e] [x] [n] [u] [x] in [g] [t] [p] [w] [s] [y] tea [p] [x] a i [j] [s] [r] at [s] [n] [g] [t] [c] [g] che o [e] [r] a i o [h] [c] [n] [g] be re a al o [e] [e] [l] a th [s] [c] [w] [r] [w] o [h] [y] [u] [n] go [p] [l] it a [f] [s] [n] [g] [d] car [b] [w] [p] noth [c] th [n] [m] o eye on [f] [b] [d] up [w] near [l] i wa [e] [x] [n] [g] [f] [d] a [f] [b] [j] [x] [d] [j] [n] [g] [y] [e] o a a [e] [j] [n] [g] [p] a ue a [e] o [t] re a [e] [m] a [e] [e] a hi a [e] o [e] [e] a [w] [c] [j] th hi o o [u] oth [g] i o [h] [s] ga i o [e] [d] a [j] i [w] i o [b] [m] [n] [g] i o [d] [f] [b] [s] [t] [b] [g] [f] go [e] [u] [c] a [e] tie [r] [g] my a [g] [w] [n] [g] [j] [s] [j] [m] [r] [m] [n] [b] [s] [m] [x] [d] [h] [x] i [y] i o [h] [y] [e] a [x] [h] de we thu [c] [x] may [e] a wa [e] a [c]
+
+================================================================================
+Page 21 | len=196 | coverage=45.6% | unrec=129
+Raw:     xcthdeoxbeaaenjeaabeeawiolwiiosplthasjiodyrdoethrxoewydtgliohwmrngfcraeibgpydaraxoeuoieaatxbmgiosbxeogneaaegngdxetogionghtciyjtoeohrjceioodatyunreoaeaeiefngthhxioesimaujcswnyopxrlaeoetiojpmdsfmoewdltgroushayeoioluhpwjlgbmujmeoneoaelalgas
+Decoded: [x] [c] th de o [x] be a a [e] [n] [j] [e] a a be [e] a [w] i o [l] [w] i i o [s] [p] [l] th as [j] i o dy [r] do [e] th [r] [x] o [e] [w] [y] [d] [t] [g] [l] i o [h] [w] [m] [r] [n] [g] [f] [c] [r] a [e] i [b] [g] [p] [y] [d] a [r] a [x] o [e] [u] o i [e] a at [x] [b] [m] [g] i o [s] [b] [x] [e] o [g] ne a a [e] [g] [n] [g] [d] [x] [e] to [g] i on [g] [h] [t] [c] i [y] [j] toe o [h] [r] [j] ce i o o [d] a ty [u] [n] re o a [e] a [e] i [e] [f] [n] [g] th [h] [x] i o [e] [s] i [m] a [u] [j] [c] [s] [w] [n] [y] o [p] [x] [r] [l] a [e] o [e] [t] i o [j] [p] [m] [d] [s] [f] [m] o [e] [w] [d] [l] [t] [g] [r] ous hay [e] o i o [l] [u] [h] [p] [w] [j] [l] [g] [b] [m] [u] [j] me one o a [e] [l] al gas
+
+================================================================================
+Page 19 | len=261 | coverage=45.5% | unrec=180
+Raw:     lioypxiwmcilgfniocxporiohjmoexngumeoeagngngwclnguxjfoeugeamxawluxaemdnghryhagifgcaengjeoxionthbujrwgloegtheoftheaisggyeaiopioaeltheaxaeemetoeteacfceagthpicneoyngjngmwcnbyeaooegrmrmpiowaeoethoepxjlrlrbaptxltmxiwjsoemnrebsctloesbfxthaeaueoxrgteoeaijboexgjngeathrngbnuangbpseapwoheaeeognaeseoopmexiobwueidpaeogscgdpyiolthrcufeothxelu
+Decoded: [l] i o [y] [p] [x] i [w] [m] [c] i [l] [g] [f] [n] i o [c] [x] [p] or i o [h] [j] [m] o [e] [x] [n] gu me o eag [n] [g] [n] [g] [w] cl [n] gu [x] [j] [f] o [e] ug [e] a [m] [x] a [w] [l] [u] [x] a [e] [m] [d] [n] [g] [h] [r] [y] ha [g] if [g] [c] a [e] [n] [g] [j] [e] o [x] i on th bu [j] [r] [w] [g] [l] o [e] [g] the of the a is [g] [g] [y] [e] a i o [p] i o a [e] [l] the a [x] a [e] [e] me toe tea [c] [f] [c] eag th [p] i [c] ne o [y] [n] [g] [j] [n] [g] [m] [w] [c] [n] by [e] a o o [e] [g] [r] [m] [r] [m] [p] i o wa [e] o [e] th o [e] [p] [x] [j] [l] [r] [l] [r] [b] a [p] [t] [x] [l] [t] [m] [x] i [w] [j] so [e] [m] [n] re [b] [s] [c] [t] [l] o [e] [s] [b] [f] [x] th a [e] a ue o [x] [r] [g] [t] [e] o [e] a i [j] [b] o [e] [x] [g] [j] [n] [g] [e] a th [r] [n] [g] [b] [n] [u] ang [b] [p] sea [p] [w] o he a [e] [e] o [g] [n] a [e] se o o [p] me [x] i o [b] [w] ue i [d] [p] a [e] o [g] [s] [c] [g] [d] [p] [y] i o [l] th [r] [c] [u] fe oth [x] [e] [l] [u]
+
+================================================================================
+Page 23 | len=255 | coverage=45.4% | unrec=171
+Raw:     xixmuxmcthpobionteaxpryoceamnggxlungitojfngslndomeoaerdwtjthythsaeyesxoebeareopngupothxahoernguerylxliolrpweoneaarxngyshulsygnueoaennoaeedaojiouaxrxiooejmieoleahthmeaygbcpxcnoeoesgmpetlnjjcngoiwleabfaetngnpeaotthhngxphpcprulfeoegabfiaefuoemfyngjchtflaeethslouaeoamoeuweobnslngjoenmlboetndbonthiohoerpnfpdsoieayneo
+Decoded: [x] i [x] [m] [u] [x] [m] [c] th [p] o [b] i on tea [x] [p] [r] [y] o ce a [m] [n] [g] [g] [x] lung i to [j] [f] [n] [g] [s] [l] [n] do me o a [e] [r] [d] [w] [t] [j] th [y] th [s] a eye [s] [x] o [e] be a re o [p] [n] [g] up oth [x] a ho [e] [r] [n] [g] ue [r] [y] [l] [x] [l] i o [l] [r] [p] we one a a [r] [x] [n] [g] [y] [s] [h] [u] [l] [s] [y] [g] [n] ue o a [e] [n] no a [e] [e] [d] a o [j] i o [u] a [x] [r] [x] i o o [e] [j] [m] i [e] o [l] [e] a [h] th me a [y] [g] [b] [c] [p] [x] [c] no [e] o [e] [s] [g] [m] pet [l] [n] [j] [j] [c] [n] go i [w] [l] [e] a [b] [f] a [e] [t] [n] [g] [n] pe a o [t] th [h] [n] [g] [x] [p] [h] [p] [c] [p] rul fe o [e] ga [b] [f] i a [e] [f] [u] o [e] [m] [f] [y] [n] [g] [j] ch [t] [f] [l] a [e] [e] th [s] [l] o [u] a [e] o a [m] o [e] [u] we o [b] [n] [s] [l] [n] [g] [j] o [e] [n] [m] [l] [b] o [e] [t] [n] [d] [b] on thi o ho [e] [r] [p] [n] [f] [p] [d] so i [e] a [y] ne o
+
+================================================================================
+Page 16 | len=266 | coverage=45.3% | unrec=182
+Raw:     aimsnsoeruwsliooeaaengsdptcrthiorbodthfyxitoeiflofearooemhmgphaehnohyoeslngaeyoecbljngloeaejeaweathoboeycfcjlaenthpuxoexgpfseoaeoengpeooeagaeiongthopaoethrngaecsbeoyhtxelrgwyjfiniocyeaiioothecaecxioeaolcfrdngeudcleasxcgiowsthfdngiiomaaegwsndcpthxpeaeawueawfwjyxdwcgcoedxoeriognpaypcyhfejeanoeaeuahreeathfjalxstmflftgithulgxeatsljplxi
+Decoded: a i [m] [s] [n] so [e] [r] [u] [w] [s] [l] i o o [e] a a [e] [n] [g] [s] [d] [p] [t] [c] [r] thi or [b] o [d] th [f] [y] [x] i toe if [l] o fear o o [e] [m] [h] [m] [g] [p] ha [e] [h] no [h] [y] o [e] [s] [l] [n] ga [e] [y] o [e] [c] [b] [l] [j] [n] [g] [l] o [e] a [e] [j] [e] a we at ho [b] o [e] [y] [c] [f] [c] [j] [l] a ent [h] [p] [u] [x] o [e] [x] [g] [p] [f] se o a [e] o [e] [n] [g] pe o o eag a [e] i on [g] th o [p] a o [e] th [r] [n] ga [e] [c] [s] be o [y] [h] [t] [x] [e] [l] [r] [g] [w] [y] [j] fin i o [c] [y] [e] a i i o o the [c] a [e] [c] [x] i o [e] a o [l] [c] [f] [r] [d] [n] [g] [e] [u] [d] cl [e] as [x] [c] [g] i o [w] [s] th [f] [d] [n] [g] i i o [m] a a [e] [g] [w] [s] [n] [d] [c] [p] th [x] pe a [e] a [w] ue a [w] [f] [w] [j] [y] [x] [d] [w] [c] [g] co [e] [d] [x] o [e] [r] i o [g] [n] pay [p] [c] [y] [h] fe [j] [e] a no [e] a [e] [u] a [h] re [e] a th [f] [j] al [x] [s] [t] [m] [f] [l] [f] [t] [g] i thu [l] [g] [x] eat [s] [l] [j] [p] [l] [x] i
+
+================================================================================
+Page 54 | len=240 | coverage=45.3% | unrec=162
+Raw:     swthnsihbxeangbuloeunuthomandaeeoaeyasyngiomgeonpeachnglfgioiioafbpcstheathaergdloegrieoyooeungrgmtgbpgmtmywbtbgypgntheobcgeeooelpwnhgreotpgbwmswoehiocspdsioawtcwoemwibdgeoulxsaeoehlthbyaldthfhdngousaaeethitjtngthncxtngcpintbniorbupsthicpsiwwlynubiaeawoeceaualthwfntcioilonmjeathoejathwioneeapbsj
+Decoded: [s] [w] th [n] [s] i [h] [b] [x] [e] ang bu [l] o [e] [u] [n] [u] th o [m] and a [e] [e] o a [e] [y] as [y] [n] [g] i o [m] [g] [e] on pe a ch [n] [g] [l] [f] [g] i o i i o a [f] [b] [p] [c] [s] th eat ha [e] [r] [g] [d] [l] o [e] [g] [r] i [e] o [y] o o [e] [u] [n] [g] [r] [g] [m] [t] [g] [b] [p] [g] [m] [t] my [w] [b] [t] [b] [g] [y] [p] [g] [n] the o [b] [c] [g] [e] [e] o o [e] [l] [p] [w] [n] [h] [g] re o [t] [p] [g] [b] [w] [m] [s] [w] o [e] hi o [c] [s] [p] [d] [s] i o a [w] [t] [c] [w] o [e] [m] [w] i [b] [d] [g] [e] o [u] [l] [x] [s] a [e] o [e] [h] [l] th by al [d] th [f] [h] [d] [n] go us a a [e] [e] th it [j] [t] [n] [g] th [n] [c] [x] [t] [n] [g] [c] pin [t] [b] [n] i or [b] up [s] thi [c] [p] [s] i [w] [w] ly [n] [u] [b] i a [e] a [w] o [e] ce a [u] al th [w] [f] [n] [t] [c] i oil on [m] [j] eat ho [e] [j] a th [w] i one [e] a [p] [b] [s] [j]
+
+================================================================================
+Page 12 | len=226 | coverage=45.2% | unrec=149
+Raw:     aswaipuoeaepfersppthmnarlwpeopueaiihdloeeajeeaiaegethoeidoengfjedixnulfhrwpdiohwscxdhioeioearxeeobweasbldwpcaeowxdaajeawyeacjacmnptohmpmciorralioibfspcngmcwimmiahyngcoebeaeoirwnbioamoepioeaceaxnlthbioleouahygetgueooeioaeaiodeoeraefswioymsyamiotrgenaliompsyoerohmpmciorrtpb
+Decoded: as wa i [p] [u] o [e] a [e] [p] fe [r] [s] [p] [p] th [m] [n] a [r] [l] [w] pe o [p] ue a i i [h] [d] [l] o [e] [e] a [j] [e] [e] a i a [e] get ho [e] i do [e] [n] [g] [f] [j] [e] [d] i [x] [n] [u] [l] [f] [h] [r] [w] [p] [d] i o [h] [w] [s] [c] [x] [d] hi o [e] i o ear [x] [e] [e] o [b] we as [b] [l] [d] [w] [p] [c] a [e] o [w] [x] [d] a a [j] [e] a [w] [y] [e] a [c] [j] a [c] [m] [n] [p] to [h] [m] [p] [m] [c] i or [r] al i o i [b] [f] [s] [p] [c] [n] [g] [m] [c] [w] i [m] [m] i a [h] [y] [n] [g] co [e] be a [e] o i [r] [w] [n] [b] i o a [m] o [e] [p] i o [e] a ce a [x] [n] [l] th [b] i o [l] [e] o [u] a [h] [y] get [g] ue o o [e] i o a [e] a i o de o [e] [r] a [e] [f] [s] [w] i o [y] [m] [s] [y] a [m] i o [t] [r] [g] [e] [n] al i o [m] [p] [s] [y] o [e] [r] o [h] [m] [p] [m] [c] i or [r] [t] [p] [b]
+
+================================================================================
+Page 27 | len=261 | coverage=45.2% | unrec=177
+Raw:     circweaeotthchuiowoegeopupthgyuamwcengreadthjiphfxngpnbcagsoexeapaogfciojeaufslylubxryniealwsfthaeapgtgiooeeaiobxjbendfeamthamfahiomitoehywtfbiaeengblteaxoesnxwteateuioexneooecnfonfcagroeathwybingeooeygmoigjoeouixngarxtjdpnnggtulgctubeopoyutioaetwteoioaeaethtngeacixhthyhlnsrioaelaeeghdnheafawefjbeorwtxneaeifniocsoewpgngoe
+Decoded: [c] i [r] [c] we a [e] o [t] th ch [u] i o [w] o [e] [g] [e] o [p] up th [g] [y] [u] a [m] [w] ce [n] [g] read th [j] i [p] [h] [f] [x] [n] [g] [p] [n] [b] [c] a [g] so [e] [x] [e] a [p] a o [g] [f] [c] i o [j] [e] a [u] [f] [s] ly [l] [u] [b] [x] [r] [y] [n] i [e] al [w] [s] [f] th a [e] a [p] [g] [t] [g] i o o [e] [e] a i o [b] [x] [j] [b] end fe a [m] th a [m] [f] a hi o [m] i toe [h] [y] [w] [t] [f] [b] i a [e] [e] [n] [g] [b] [l] tea [x] o [e] [s] [n] [x] [w] [t] eat [e] [u] i o [e] [x] ne o o [e] [c] [n] [f] on [f] [c] a [g] [r] o [e] a th [w] [y] [b] in [g] [e] o o [e] [y] [g] [m] o i [g] [j] o [e] o [u] i [x] [n] ga [r] [x] [t] [j] [d] [p] [n] [n] [g] [g] [t] [u] [l] [g] [c] tube o [p] o [y] [u] [t] i o a [e] [t] [w] [t] [e] o i o a [e] a [e] th [t] [n] [g] [e] a [c] i [x] [h] th [y] [h] [l] [n] [s] [r] i o a [e] [l] a [e] [e] [g] [h] [d] [n] he a [f] a we [f] [j] be or [w] [t] [x] ne a [e] if [n] i o [c] so [e] [w] [p] [g] [n] go [e]
+
+================================================================================
+Page 15 | len=262 | coverage=45.0% | unrec=182
+Raw:     sheogmiofsyengcthjgaefjoeonthnewbasoeeoingunaegithhbniopbneojthangyxbdpeiofxgfsptfpungyngxioyhbugopngaethiaehxthpgyfngcjthamingiioyheothaeioxyeungcfneothjiththpyngeayneydxngwbcxdbfmtneeajnlgbxgthyidanggmjroleoytpithdjoehleafxaepgxflweotaefgnmeolnngmfrioaseamngxxeodboedmoeaeohdnggoenglurntaesyuhrthcsoetoengursfoeweaoelfaemrngdamrw
+Decoded: she o [g] [m] i of [s] [y] [e] [n] [g] [c] th [j] ga [e] [f] [j] o [e] on th new bas o [e] [e] o in gun a [e] [g] i th [h] [b] [n] i o [p] [b] ne o [j] th ang [y] [x] [b] [d] pe i of [x] [g] [f] [s] [p] [t] [f] [p] [u] [n] [g] [y] [n] [g] [x] i o [y] [h] bu go [p] [n] ga [e] thi a [e] [h] [x] th [p] [g] [y] [f] [n] [g] [c] [j] th a [m] in [g] i i o [y] he oth a [e] i o [x] [y] [e] [u] [n] [g] [c] [f] ne oth [j] i th th [p] [y] [n] [g] [e] a [y] ne [y] [d] [x] [n] [g] [w] [b] [c] [x] [d] [b] [f] [m] [t] ne [e] a [j] [n] [l] [g] [b] [x] [g] th [y] i dang [g] [m] [j] role o [y] [t] [p] i th [d] [j] o [e] [h] [l] [e] a [f] [x] a [e] [p] [g] [x] [f] [l] we o [t] a [e] [f] [g] [n] me o [l] [n] [n] [g] [m] [f] [r] i o a sea [m] [n] [g] [x] [x] [e] o [d] [b] o [e] [d] [m] o [e] a [e] o [h] [d] [n] [g] go [e] [n] [g] [l] [u] [r] [n] [t] a [e] [s] [y] [u] [h] [r] th [c] so [e] toe [n] gu [r] [s] [f] o [e] we a o [e] [l] [f] a [e] [m] [r] [n] [g] [d] a [m] [r] [w]
+
+================================================================================
+Page 13 | len= 93 | coverage=44.7% | unrec= 63
+Raw:     pmpthwmcidwnyeanacaeaiolioungisoethaegjmmcaaeadwwunxuwpngioeaceaxniooeuoeeoboirtheaxaipthwmcidwnymwmdewpnmgyteapea
+Decoded: [p] [m] [p] th [w] [m] [c] i [d] [w] [n] [y] [e] an a [c] a [e] a i o [l] i o [u] [n] [g] i so [e] th a [e] [g] [j] [m] [m] [c] a a [e] a [d] [w] [w] [u] [n] [x] [u] [w] [p] [n] [g] i o [e] a ce a [x] [n] i o o [e] [u] o [e] [e] o [b] o i [r] the a [x] a i [p] th [w] [m] [c] i [d] [w] [n] [y] [m] [w] [m] de [w] [p] [n] [m] [g] [y] tea pe a
+
+================================================================================
+Page 67 | len=263 | coverage=44.0% | unrec=190
+Raw:     pfmngaeonoeweoxyaexdoerbioroewtgrjeeapldhthrthylxeapaefaaeabpsmtaecpngwthheadojgsoeacesyeaepthieopcngpceoutcioeongnuhthyfmnngfjxoermngeajtcugthfthsapoaaedsngbmogwfmeeaeohfhcraengmxcsawseaoylxngeaoexoeeaiongbngcaeirbftyyeabyloeoxogmofloengtheathyeyngniotjoenisoeeathysbaelajioegxionxtiobhlgutheauniomeaigoethrybeeaopmtraeuhingeocfjnrgoeghyh
+Decoded: [p] [f] [m] [n] ga [e] o no [e] we o [x] [y] a [e] [x] do [e] [r] [b] i or o [e] [w] [t] [g] [r] [j] [e] [e] a [p] [l] [d] [h] th [r] th [y] [l] [x] [e] a [p] a [e] [f] a a [e] a [b] [p] [s] [m] [t] a [e] [c] [p] [n] [g] [w] th he a do [j] [g] so [e] a ce [s] [y] [e] a [e] [p] thi [e] o [p] [c] [n] [g] [p] ce out [c] i o [e] on [g] [n] [u] [h] th [y] [f] [m] [n] [n] [g] [f] [j] [x] o [e] [r] [m] [n] [g] [e] a [j] [t] [c] ug th [f] th [s] a [p] o a a [e] [d] [s] [n] [g] [b] [m] o [g] [w] [f] me [e] a [e] o [h] [f] [h] [c] [r] a [e] [n] [g] [m] [x] [c] saw sea o [y] [l] [x] [n] [g] [e] a o [e] [x] o [e] [e] a i on [g] [b] [n] [g] [c] a [e] i [r] [b] [f] ty [y] [e] a by [l] o [e] o [x] o [g] [m] of [l] o [e] [n] [g] the a th [y] [e] [y] [n] [g] [n] i o [t] [j] o [e] [n] i so [e] [e] a th [y] [s] [b] a [e] [l] a [j] i o [e] [g] [x] i on [x] [t] i o [b] [h] [l] gu the a [u] [n] i o me a i go [e] th [r] [y] be [e] a o [p] [m] [t] [r] a [e] [u] [h] in [g] [e] o [c] [f] [j] [n] [r] go [e] [g] [h] [y] [h]
+
+================================================================================
+Page 34 | len=271 | coverage=43.6% | unrec=189
+Raw:     nooenfoifusndweaeoproojaoeeoeajioejducngorngsjipxedinmmcxoijdcuaeothioeoheayeahfoioeasoeawaehojuroytaeaiogjljngteblxhroaeeopjeacplypaeahhsaeongwsdfceaoeoaeaowmayaegaejrwdrthgcwngiolbcjgwwriftflsjlajrtdgaeeafxdaeghtmyptboengjsnngiwtheangdnoegaeimngxrdsmfaewoesthddpngdiogbaoethiobawnxaelpibfnfiootdnsechehuoeaemngeaaepoadfaehftthjljbmeo
+Decoded: no o [e] [n] [f] o if us [n] [d] we a [e] o [p] [r] o o [j] a o [e] [e] o [e] a [j] i o [e] [j] du [c] [n] [g] or [n] [g] [s] [j] i [p] [x] [e] [d] in [m] [m] [c] [x] o i [j] [d] [c] [u] a [e] o thi o [e] o he a [y] [e] a [h] [f] o i o [e] a so [e] a wa [e] ho [j] [u] roy [t] a [e] a i o [g] [j] [l] [j] [n] [g] [t] [e] [b] [l] [x] [h] [r] o a [e] [e] o [p] [j] [e] a [c] [p] ly [p] a [e] a [h] [h] [s] a [e] on [g] [w] [s] [d] [f] ce a o [e] o a [e] a o [w] may a [e] ga [e] [j] [r] [w] dr th [g] [c] [w] [n] [g] i o [l] [b] [c] [j] [g] [w] [w] [r] if [t] [f] [l] [s] [j] [l] a [j] [r] [t] [d] ga [e] [e] a [f] [x] [d] a [e] [g] [h] [t] my [p] [t] [b] o [e] [n] [g] [j] [s] [n] [n] [g] i [w] the ang [d] no [e] ga [e] i [m] [n] [g] [x] [r] [d] [s] [m] [f] a [e] [w] o [e] [s] th [d] [d] [p] [n] [g] [d] i o [g] [b] a o [e] thi o [b] a [w] [n] [x] a [e] [l] [p] i [b] [f] [n] [f] i o o [t] [d] [n] se che [h] [u] o [e] a [e] [m] [n] [g] [e] a a [e] [p] o a [d] [f] a [e] [h] [f] [t] th [j] [l] [j] [b] me o
+
+================================================================================
+Page 49 | len=261 | coverage=42.9% | unrec=180
+Raw:     mbnheodhmlieaniaeeuttheosphheoceaaedlsngiwacoteonggcthseafunglhwoeoapgeomljstlcpnsngcacnxnuxaemtdtaeoemsxtyxeoeaghbngeouoejthxonadopealstbgiuoeeijthehwjaejnhxwbasfrrixuthhumadngeaaaexenwoengdnpaeciopfxobgmaelhdyexbjweopoithfgnpdngteajseapngubgcxaupljrgyaafmngycoewygpmeowuoedsrydscioxhthwldeaodeauoeeeawxhiowdamfthp
+Decoded: [m] [b] [n] he o [d] [h] [m] lie an i a [e] [e] [u] [t] the o [s] [p] [h] he o ce a a [e] [d] [l] [s] [n] [g] i wa co [t] [e] on [g] [g] [c] th sea fun [g] [l] [h] [w] o [e] o a [p] [g] [e] o [m] [l] [j] [s] [t] [l] [c] [p] [n] [s] [n] [g] [c] a [c] [n] [x] [n] [u] [x] a [e] [m] [t] [d] [t] a [e] o [e] [m] [s] [x] ty [x] [e] o eag [h] [b] [n] [g] [e] o [u] o [e] [j] th [x] on a do pe al [s] [t] [b] [g] i [u] o [e] [e] i [j] the [h] [w] [j] a [e] [j] [n] [h] [x] [w] bas [f] [r] [r] i [x] [u] th [h] [u] mad [n] [g] [e] a a a [e] [x] [e] [n] [w] o [e] [n] [g] [d] [n] [p] a [e] [c] i o [p] [f] [x] o [b] [g] [m] a [e] [l] [h] dy [e] [x] [b] [j] we o [p] o i th [f] [g] [n] [p] [d] [n] [g] tea [j] sea [p] [n] gu [b] [g] [c] [x] a up [l] [j] [r] [g] [y] a a [f] [m] [n] [g] [y] co [e] [w] [y] [g] [p] me o [w] [u] o [e] [d] [s] [r] [y] [d] [s] [c] i o [x] [h] th [w] [l] de a o de a [u] o [e] [e] [e] a [w] [x] hi o [w] [d] a [m] [f] th [p]
+
+================================================================================
+Page 71 | len= 85 | coverage=40.4% | unrec= 62
+Raw:     aejoesrmylohoaecthgwwlaexoapmddugwldnyjcfioaetpeoathcaecdfnioefncngrfaeirdesyjeaungwxomeawfrgiongrbaenus
+Decoded: a [e] [j] o [e] [s] [r] my [l] o ho a [e] [c] th [g] [w] [w] [l] a [e] [x] o a [p] [m] [d] [d] ug [w] [l] [d] [n] [y] [j] [c] [f] i o a [e] [t] pe o a th [c] a [e] [c] [d] [f] [n] i o [e] [f] [n] [c] [n] [g] [r] [f] a [e] i [r] de [s] [y] [j] [e] a [u] [n] [g] [w] [x] o me a [w] [f] [r] [g] i on [g] [r] [b] a [e] [n] us
+
+================================================================================
+Page 66 | len= 92 | coverage=38.4% | unrec= 69
+Raw:     wwpfiolxbncmnrmhthaedjbioaeeowmuapiopijauneaedmatoemsdngglsdngoesjdloefjaefangoeypyobgcetwasbmeayeomaelrweojbplf
+Decoded: [w] [w] [p] [f] i o [l] [x] [b] [n] [c] [m] [n] [r] [m] [h] th a [e] [d] [j] [b] i o a [e] [e] o [w] [m] [u] a [p] i o [p] i [j] a [u] ne a [e] [d] [m] a toe [m] [s] [d] [n] [g] [g] [l] [s] [d] [n] go [e] [s] [j] [d] [l] o [e] [f] [j] a [e] [f] an go [e] [y] [p] [y] o [b] [g] ce [t] was [b] me a [y] [e] o [m] a [e] [l] [r] we o [j] [b] [p] [l] [f]
+
+================================================================================
+Page 65 | len=  0 | coverage=0.0% | unrec=  0
+Raw:     
+Decoded: 
+
+================================================================================
+Page 73 | len=  0 | coverage=0.0% | unrec=  0
+Raw:     
+Decoded: 
+
+
+================================================================================
+SUMMARY:
+
+Page  8 (94.5%): the loss of [d] i [u] in ity the circumference practice [s] three be ha [u] i or [s] which cause the
+
+Page 10 (93.8%): most th [n] [g] [s] a re not worth [p] re se run [g] adherence we follow dogma so that we can belong
+
+Page 11 (91.5%): ce that ha ue us lose our primality and thus our [d] i [u] in ity some [w] is do [m] a mass great we
+
+Page  9 (91.4%): we ha ue what we ha ue now by [l] [u] [c] [c] and we will not be strong enough later to obtain what 
+
+Page 14 (90.9%): an in str uct i on [c] west i on all th [n] [g] [s] [d] is co ue [r] truth inside yourself follow yo
+
+Page 72 (87.0%): [p] a [r] able [l] ice the in star [t] [u] [n] ne [l] [n] [g] to the surface we must she [d] our own
+
+Page  3 (82.2%): some [w] is do [m] the prime [s] a re sacred the tot i ent fun [c] tion is sacred all th [n] [g] [s]
+
+Page  5 (56.8%): [h] wa [e] [w] [n] go [e] [f] pe o [w] o [e] fe a [u] a [e] [d] [s] the a i o we o [e] a [e] o [p] o
+
+Page  0 (55.7%): [r] [n] [g] [r] a [m] [w] [j] i he i i o i [m] a [e] [y] we a a a [e] [n] [y] [e] [p] [j] a [e] a [e
+
+Page 63 (55.1%): [h] [c] i th [j] [g] [n] [g] [e] [u] i o [t] i [l] or [p] [f] a [p] dr [b] [n] [g] is [g] [f] [n] [p
+
+Page 38 (54.6%): [u] a [w] [n] [g] [g] [x] [d] [g] i [b] i [e] o [t] [b] i [y] eag [s] a [e] [p] [w] me a [e] o [j] [
+
+Page 45 (54.4%): [d] a pe [m] [x] a [e] be o re [y] o [e] [y] re a [p] ue a [y] [e] a ho [x] [e] a [u] hi o o [e] ga 
+
+Page 64 (54.2%): i o [e] [j] [f] [l] o [e] i [c] in [g] [g] th [m] [s] a [e] ga [e] a [m] i [b] i o [t] [n] [n] [g] [
+
+Page 22 (54.0%): [h] [n] [g] [l] th [b] [s] [c] [u] co i o [l] [c] [j] [x] a ne o [x] [e] a [m] [p] [u] [m] [f] lean 
+
+Page 26 (53.5%): i o [s] ce [w] [b] [n] [l] [n] [g] th [n] i [e] a [b] i or fe i [w] [n] [f] [m] ug [n] [j] [l] [c] [
+
+Page 18 (52.9%): [l] [j] [e] o [h] [n] [g] [c] th [t] a [e] [j] [t] [x] [h] [t] [u] o [e] spr [g] [y] [n] age on [g] 
+
+Page 47 (52.3%): [l] th a [e] wa [e] up i o [c] [w] [n] [g] [h] [w] [b] [m] so [e] [e] i i o o [e] [w] th [h] [b] i o
+
+Page 29 (52.3%): [t] [j] fold [n] [g] cl [g] me a thu o [e] [h] no [e] [y] i o [e] o [h] [y] a [p] [n] [s] [d] a [e] 
+
+Page 30 (51.8%): ful [m] a [e] a [y] o [e] a lung [n] [c] [u] [b] [n] [t] [f] [n] [g] i [u] i [u] o [e] a [e] [j] [f]
+
+Page  6 (51.7%): [e] a [w] i o [p] ce a [u] a de a ang [t] [d] [p] [t] seat [s] [u] [h] [c] [d] [p] i o [p] [w] ty [p
+
+Page 25 (51.7%): [c] [x] up [t] [s] ue [g] thi o les [e] ang [x] [p] [x] no [e] do [e] [b] [n] [w] [u] i [e] old i th
+
+Page  7 (51.6%): [x] us [d] [p] [y] [e] a [u] [j] ho [e] [e] as [f] [n] go eye a th [w] o [e] [c] [f] i [p] [j] [t] [
+
+Page 39 (51.2%): dr fe [j] a [e] [n] ch we o i o pe a [w] [m] [l] [w] o [e] we a an a [c] a [g] [l] th [b] o [w] ug [
+
+Page 24 (51.2%): [y] wa [e] [g] [j] [n] [g] [m] a [w] [p] a [u] [n] [p] i o me do [e] i [x] i o [m] [f] [p] oth [x] d
+
+Page  4 (51.1%): [w] [y] [e] a [w] o [e] we o [w] o [e] [h] [p] [y] [n] [g] [h] [p] [h] sea a [e] [e] a [w] o [e] [h]
+
+Page 61 (51.0%): [h] [t] [x] a [e] i [j] [u] [d] [f] i o a [e] [s] i [w] [n] [g] [p] [m] [x] [j] [p] [d] [m] [n] [g] 
+
+Page 59 (50.9%): [e] a ug th [y] th no [e] [y] o [e] hi se [y] th a i on go [e] [e] o [l] i o [t] [n] [g] i [l] [f] [
+
+Page 50 (50.9%): [n] [g] [t] [c] a [e] a [y] [g] [c] then [u] i a [e] i [u] i o [w] [l] ch [p] [d] [j] [c] [m] [b] [m
+
+Page 17 (50.6%): o [e] [m] [u] [h] [t] be old [h] [b] [m] ear [b] [n] [h] be [g] [e] o [d] [l] we o i o [p] o he [e] 
+
+Page 32 (50.6%): [l] th [p] [d] the o [b] i o a [b] an [m] [c] ne i own [g] [t] [r] [n] ga [e] [l] o [e] i [e] o [y] 
+
+Page 48 (50.0%): de o [x] [c] [f] i a [w] [h] [g] [e] o o [e] [f] [t] [e] o [e] [e] a a i o [s] [g] [y] [e] an th a [
+
+Page 68 (50.0%): [e] o a [e] [e] a a [e] [y] [u] [m] [p] [x] i [u] no o [e] [n] [g] [d] thi o a [e] [w] do [e] [e] [r
+
+Page 35 (49.9%): [p] [j] [u] [b] [g] i [e] o [p] [x] [y] poet [h] [d] re a a i on [g] i o [b] [l] [h] th a [e] [x] o 
+
+Page 31 (49.7%): [e] [d] a a [e] toe a [e] [e] a [x] ce a to [d] ce an [c] th [m] [d] [g] i [c] [w] o [e] a [u] [b] [
+
+Page 40 (49.7%): [h] [n] [g] [w] [x] [c] [x] [y] [s] [p] co [e] [r] by [j] [n] [g] [e] in ga [y] [g] [l] bu [j] on [g
+
+Page 51 (49.5%): [y] [n] [u] [w] [n] [g] [h] [g] [y] [r] oil [n] [x] no [p] fe a a [e] a [e] o [x] [n] so [e] a [e] [
+
+Page 70 (49.5%): [n] ga [e] [m] i [w] [s] [b] [x] [m] se o [g] [d] th a [e] [f] i o a [b] [c] [u] [w] [r] be a [f] [x
+
+Page 55 (49.5%): [f] [n] my [g] [d] a [e] ha [p] [x] [y] he o [e] a o [e] [t] [n] [g] [e] al it th [f] [m] a ce [d] [
+
+Page 44 (49.3%): th [d] gu [t] [l] ty [u] [n] [g] go eat [j] th [y] a [e] ha [b] [n] [g] thu [r] and in ga [e] [l] a 
+
+Page 41 (49.2%): i o one a o [j] [y] [e] o [x] [e] a a i on [d] [n] [g] [h] pe a hi o [u] [n] [g] [h] th [p] [x] ue a
+
+Page 53 (49.1%): [u] a [e] ce o [c] [y] i o a [e] [t] [e] [c] [f] [s] [h] [s] [r] [u] this [n] [g] [m] [d] a [e] ue a
+
+Page 69 (49.1%): a [m] [n] [g] [d] i oth [x] i [m] i o [d] [p] [n] gu wa [m] [t] ang [n] [g] thi o [w] [s] hi [c] a [
+
+Page 57 (49.1%): [d] [x] [n] [m] thi [j] [r] [p] [x] [u] a [e] th [b] [f] [j] th [f] ang [e] [w] [w] [y] [l] [e] o [u
+
+Page 20 (48.5%): [r] a [e] [x] [h] [j] a [e] [m] [l] [f] [c] [n] [g] [d] in go [c] so [e] [e] [y] o [e] [h] ug [d] wa
+
+Page 62 (48.4%): [e] a i th be al th [c] [d] i [e] of [u] [x] [s] [x] it ha [e] [s] [m] th [w] [p] [b] [s] [t] a [e] 
+
+Page 36 (48.0%): [c] a [e] [e] a [d] [c] go i [e] o no [e] [g] [y] [c] th [c] th my [p] a [b] [p] [h] [u] [h] [n] [t]
+
+Page 58 (47.8%): [h] [j] i [e] [t] i o [g] i on [c] [u] a [e] [m] [p] [s] a i o [g] ly [w] o [e] [f] [u] [x] [f] a [e
+
+Page 28 (47.6%): [g] th [f] [j] [g] [c] [b] i [m] [l] [e] o [e] a [w] [n] a [e] [w] go [h] at [n] [j] [y] [n] [g] tio
+
+Page 43 (47.6%): [p] [c] [j] th [b] i [w] [d] [w] [n] [g] [e] a i o [w] [l] [w] [j] [n] a o [e] [t] [d] [x] [y] [e] [
+
+Page  1 (47.2%): ue ang se of [c] re o ug pe a [e] a [f] [w] [x] [t] cl [e] a [y] me a [e] o [t] [c] [n] a [e] [n] [g
+
+Page 56 (47.1%): [e] a i as [y] [m] dy [s] [b] [d] [j] [d] on [t] [l] [c] ang [r] [g] [h] [g] [j] [w] [f] a ue o [d] 
+
+Page 37 (46.6%): [n] [g] [m] i [g] [j] [g] co the th [j] [y] [f] th [c] [j] i o [e] [u] [x] [j] ch [j] [r] [j] a [h] 
+
+Page 42 (46.6%): [m] [p] [y] [l] so a a [e] [h] [l] [e] [e] o i [m] [l] [l] [s] [c] [p] [n] [h] gu i o [h] [u] [b] [f
+
+Page  2 (46.4%): my [y] [e] o a [e] [x] [r] [j] se [e] [w] [n] [d] [j] us [x] [y] [t] [e] [t] me or [y] [d] [s] ne a 
+
+Page 46 (46.0%): th [c] [b] [n] [g] [t] [x] i o [d] [s] i o of pe [d] [s] i [l] i [h] [n] [n] [g] [r] [h] pe o [u] a 
+
+Page 33 (45.9%): [e] a a [j] [e] o [e] al [r] [g] [s] [w] o [b] i [e] a [c] i [d] [j] [e] [m] [r] ga he al go [x] hi 
+
+Page 60 (45.9%): [c] th [l] o [e] [n] [g] [e] o [u] hot [u] i th [j] [n] [f] [r] th so [e] [g] [e] a [m] ang [l] a i 
+
+Page 52 (45.6%): [n] [y] [e] [x] [n] [u] [x] in [g] [t] [p] [w] [s] [y] tea [p] [x] a i [j] [s] [r] at [s] [n] [g] [t
+
+Page 21 (45.6%): [x] [c] th de o [x] be a a [e] [n] [j] [e] a a be [e] a [w] i o [l] [w] i i o [s] [p] [l] th as [j] 
+
+Page 19 (45.5%): [l] i o [y] [p] [x] i [w] [m] [c] i [l] [g] [f] [n] i o [c] [x] [p] or i o [h] [j] [m] o [e] [x] [n]
+
+Page 23 (45.4%): [x] i [x] [m] [u] [x] [m] [c] th [p] o [b] i on tea [x] [p] [r] [y] o ce a [m] [n] [g] [g] [x] lung 
+
+Page 16 (45.3%): a i [m] [s] [n] so [e] [r] [u] [w] [s] [l] i o o [e] a a [e] [n] [g] [s] [d] [p] [t] [c] [r] thi or 
+
+Page 54 (45.3%): [s] [w] th [n] [s] i [h] [b] [x] [e] ang bu [l] o [e] [u] [n] [u] th o [m] and a [e] [e] o a [e] [y]
+
+Page 12 (45.2%): as wa i [p] [u] o [e] a [e] [p] fe [r] [s] [p] [p] th [m] [n] a [r] [l] [w] pe o [p] ue a i i [h] [d
+
+Page 27 (45.2%): [c] i [r] [c] we a [e] o [t] th ch [u] i o [w] o [e] [g] [e] o [p] up th [g] [y] [u] a [m] [w] ce [n
+
+Page 15 (45.0%): she o [g] [m] i of [s] [y] [e] [n] [g] [c] th [j] ga [e] [f] [j] o [e] on th new bas o [e] [e] o in 
+
+Page 13 (44.7%): [p] [m] [p] th [w] [m] [c] i [d] [w] [n] [y] [e] an a [c] a [e] a i o [l] i o [u] [n] [g] i so [e] t
+
+Page 67 (44.0%): [p] [f] [m] [n] ga [e] o no [e] we o [x] [y] a [e] [x] do [e] [r] [b] i or o [e] [w] [t] [g] [r] [j]
+
+Page 34 (43.6%): no o [e] [n] [f] o if us [n] [d] we a [e] o [p] [r] o o [j] a o [e] [e] o [e] a [j] i o [e] [j] du [
+
+Page 49 (42.9%): [m] [b] [n] he o [d] [h] [m] lie an i a [e] [e] [u] [t] the o [s] [p] [h] he o ce a a [e] [d] [l] [s
+
+Page 71 (40.4%): a [e] [j] o [e] [s] [r] my [l] o ho a [e] [c] th [g] [w] [w] [l] a [e] [x] o a [p] [m] [d] [d] ug [w
+
+Page 66 (38.4%): [w] [w] [p] [f] i o [l] [x] [b] [n] [c] [m] [n] [r] [m] [h] th a [e] [d] [j] [b] i o a [e] [e] o [w]
+
+Page 65 ( 0.0%): 
+
+Page 73 ( 0.0%): 

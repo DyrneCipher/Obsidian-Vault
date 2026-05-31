@@ -1,0 +1,295 @@
+LIBER PRIMUS SOLVER V2 RESULTS
+====================================================================================================
+
+PAGES SORTED BY BEST SCORE:
+
+Page 8 method=hillclimb score=-68 len=187
+  Decoded: leutsstgmaoaiahvlenarnofgereineyrwnhaneslreepedwobrscdandnwoseleutsstgmaoaiahvntisofyhbicentisofehttfondpenwosecepeueaoelegtuutcjhcterrtrscalailemeneyhbicemtithdwoeeitokdtrlereasitheitokd
+  Info: hc
+
+Page 9 method=hillclimb score=-72 len=207
+  Decoded: tewaretwaitewarenotuklrmmangtetdllnoiuehisofenorpwlaiesioouiadntwaiteneegyohicfhasenoitoscmonhryfbsehesraivntebsehesrecfhuemarheteueldereteasetjmdxteloheceytetdllnoiuehisofenorpwiopadnceyapadncdhdhceg
+  Info: hc
+
+Page 6 method=hillclimb score=-73 len=218
+  Decoded: atseradlhalioheonaondurhesetofeuwemtonestgtictynestmamecnaywadghnwebsayeooassebvieuitmtfacofjdoceooichtpinktctspinstsrpaurwtniomesevrlhtnradtsecanlharadtselhatseradlhalioheonaondurhesewemtcltogennkiss
+  Info: hc
+
+Page 0 method=hillclimb score=-161 len=184
+  Decoded: dudaifmewreceitofpatyorsmtthebhejnukdngtchituntmenacenesnoehituwelveprilgtcanacoebjeareihegtcalxoltitnelrntahkdfeorsmtthtaoeyessdvehtindrielurorieroeaoeutalstaoeraicymeasptadwwrssdhael
+  Info: hc
+
+Page 72 method=hillclimb score=-209 len=95
+  Decoded: ynongwewaheleatsrnorittewprulesiofnhemecisrsbeduioumthaohicfeoethesfatdledaiatarkmalatntdeceove
+  Info: hc
+
+Page 4 method=hillclimb score=-241 len=209
+  Decoded: aftalamalnefwnenitytalnoicnuhwdamaoierseheliitdenttrtpdemaoierhstareutchsthwoseoitoicnusereaofendemaoierdeoicneliitgndemaoierswolamedaiwoltihstutcaredaiwotlguhsaiutcarefaggenhstareutchsthwoseoitoicnus
+  Info: hc
+
+Page 5 method=hillclimb score=-276 len=210
+  Decoded: uapalomedaomthpsngtradtdeonaoureyfleuladayrtgeiitrmanlicsanwthutotncstwtharereyfleumedainercstarewthcstcliseintinhuwserebtoghieumedaomthpsnitdedtregloaffwseaoicereuladashdaovekmanlitofwwthriyebleiotnc
+  Info: hc
+
+Page 10 method=hillclimb score=-428 len=192
+  Decoded: ptnsdwnioeatsrtodboeneofwicmeoeagerevtlltrctypintdisregiaheltwiacheouymstorevtlltrojntantregiaheltwiacheouymsdeoeunatdwstheouymsihtfsstheltwuncjdusundehemifkontvgtanfpbskaboeneofiskaiacicmeoea
+  Info: hc
+
+Page 14 method=hillclimb score=-472 len=89
+  Decoded: wanathorlhfalcithfawddsmtuntleriohorsnatnuiperotidyyeddecperohorsngbetiaesmeaesiotlaecsnt
+  Info: hc
+
+Page 7 method=hillclimb score=-543 len=141
+  Decoded: piofedtislntomwndtuancmgesheothachtfeorawseltuuauoerastgbaihemeyahoerrebswelmenctiarekesdtyeotdtyehoilcanwnhoridojnltutirinrvhtnapsemghvdflac
+  Info: hc
+
+Page 11 method=hillclimb score=-571 len=169
+  Decoded: gimaoyaninsuesientwthlauhodarcmnsentchnhrhodselifhscelalassptbofbumrinitvigeliaooagyicoefyaodenefrviwtiwaticoecisotedauumaodenefrarhrsotngokrwteptaldentlhrcwteptaltbuhod
+  Info: hc
+
+Page 3 method=hillclimb score=-737 len=157
+  Decoded: eactgrehacutyorcteioteilothutfafrtdfwndlfkdreeilothissujeepanshmttdloxyfthldagureepihagebutovsmnwwtoenarhliodisamelnoiwaoccamrneidisaqnarhcanodwnsbutovslimis
+  Info: hc
+
+Page 13 method=affine score=-803 len=93
+  Decoded: scsficwnhiumturwrtmvmtoneafkpgccwrrthiitultisonytwtlumatazqyndftlrnsficwnhiumcichjisucpmxtsjr
+  Info: a=19,b=0
+
+Page 30 method=affine score=-1269 len=159
+  Decoded: feijaedfaiehtxeltmfhsesefzrfzewoqpodeiaofodcuetaxewtpktcbesdymslqxfwbcaspudlvpuygomedlfnoejsdyhefchpfluwudibgaxcpgnduqiemngceghiohmbiaidfdodluzrdsycifethojlbep
+  Info: a=25,b=5
+
+Page 1 method=shift score=-1280 len=251
+  Decoded: ffcwtemltfnuffeovxmbfgaftxmqkcaggaaokudcglifgareezfctfkgulkrukmkkqoyvadlgreumttkmlhuesaitmogykoyfbwlgsklamhtkxmuoantmcuftmlzogurygyvebrllamnyglmefhugsoxefsnykheefuhuejvsazucwiwaotsbovfhkoahdgsmwgvicla
+  Info: shift=4
+
+Page 70 method=shift score=-1367 len=76
+  Decoded: jrhyvdfchdaukorlnqftmvsfmlcyhmtbwjiahdknblfwatagmgyucudgdaoogdoltmyhtckzmfgy
+  Info: shift=11
+
+Page 29 method=affine score=-1405 len=137
+  Decoded: uvdxoylwrowjisidgldnnagncflpyhirkvsbpmshlnonhpedntnsnwampiunrkiwrzpblgetpxnjktksiyrzwkbtikyfknfdlndnipkcegmniazdctnrmrfxugnhqpxsodopcicfg
+  Info: a=5,b=3
+
+Page 37 method=affine score=-1441 len=131
+  Decoded: rtcgbghlmumbnpmhbnuoybhebibkedmsgimvkluonbfwifpmhtmpjenponkmswvoruxtikfvfvtidtetcdkqnuldfnobmoshgsapookaynkgwlufvzgrvnmpxdvmparopdy
+  Info: a=25,b=15
+
+Page 20 method=affine score=-1469 len=263
+  Decoded: mncifnxwtlvugvplbtyrtiskujoybkvtcucfsigqdcrreuevevysumweacarmedvedpgwytenorvtrtuhwcahnbgplsrshaklocreqfrfwtywrdryjtehoiuebqreqfqmslsosfrdrnebisarurntiptxctfksrmrlgttgfdzyvrqpnrscrywgmrusfnlxkgnsonfoid
+  Info: a=25,b=19
+
+Page 47 method=affine score=-1472 len=121
+  Decoded: rhcectuaqeylewkimdzamehlwajphmmohlokdbefirmfywnarvefscbpakxhebahewijbabvtwlteytlnyatgiuhpmyokwtfiwgtjmdssextrvoatpmgpvxwn
+  Info: a=7,b=12
+
+Page 2 method=affine score=-1476 len=264
+  Decoded: uwwjgbpakllqivankbwtltujpwvkilgvwscninmawgahcsfbsiqqrdugdscnonwpwneppjaupurvwazdenanwdfnjaojppunukynjdrggydqrdtslnsnwsftctulndodljasnndyhnhkwtucupfesqpapbymanealwuvwaygwnesexyynpnapxucshscninmeiblwhrn
+  Info: a=9,b=4
+
+Page 66 method=affine score=-1498 len=92
+  Decoded: uuywghdsekcefczlarosgatucbvygyjovbebxrcvnwcirmphirmwiorhwwoawvmwgygqspkxnuviscbgtcahfutosyhw
+  Info: a=5,b=22
+
+Page 71 method=affine score=-1536 len=85
+  Decoded: iumadgcbsjsiyxtoobifsnkgrrhtobrecuymcivkpnxyiyrmeclmeywdmizdrlacuhhwofsghomdtcwdqieha
+  Info: a=21,b=12
+
+Page 58 method=affine score=-1542 len=274
+  Decoded: dyrvhsprgkilucmanspjsweelteuxesykdazeheybweakwyvolzgfumselrgygfeyxgmwxpbeefpyefuausohxeldsblltaeksbenksnvuifrqosxluoliteuhrbncgjtanogmugqdfvfudvflbcxufckkssbkclytayevohdkeneokgkvahowsdhgegokvirwseegoa
+  Info: a=7,b=4
+
+Page 16 method=affine score=-1580 len=266
+  Decoded: rnceueadtievmarkoehsxwdfmdqyhfamlnxanavyatdyacbcpsbkbuybmaevupkmawqvgovakgtitfyqamwawgvkufstlalpsaezkaoszyjrpkmofysrafdokweqzmbxljvdpimganumwmtnmyfjwkwlmtyvwadhojthwvtelwpmiefahonmcrkpieuhwsflsttittia
+  Info: a=19,b=0
+
+Page 64 method=affine score=-1602 len=66
+  Decoded: tsrpwpcfcluihzbumehcdtonlhiotbrsypmtumhcakoesinsmvjewdeqtpmtpgjrva
+  Info: a=15,b=15
+
+Page 55 method=affine score=-1626 len=231
+  Decoded: eiuwhvgzxsbwzjnoltmndrtfeuxylvytpehnigcnlcnfeehkersebkcqacwunnprnearulgpkbmnsdvodrbnmlpislqwiatwkoktmnijxltxaywecdkcvarmwlyazdwhgdvdgdfbdlbobrynuinoijzwdjogxoeowplenrzeditevpnhsojouncawkuetegoeydvwdoy
+  Info: a=9,b=4
+
+Page 12 method=affine score=-1629 len=226
+  Decoded: nagnhiduwiubfaiivkynftgibeiddhhpltudqbdhwxbvuhlucuqblhrydtupfgilmpgaorlpmbmdfrbzsgdastlgiowegrlnnqdgmdoqnokyijepkikomffntmhsuaiockoghkkhnpmcousdzhfgysmnkuihedodrytjpsmtzdnpmxbjxdzumwnmlbufwuagmmkamnkm
+  Info: a=9,b=20
+
+Page 51 method=affine score=-1644 len=238
+  Decoded: pvezxkopslgmvyvlntehhlyvjthmvhaeephngcesrntrwxnanwxpbtyfeucbnhpyhpshpttbpyqseuoepspelcgrtnrigalkpokmactwhebykdywuahyljdiupzvtuyzgtrtglgsjyvbwpsnjigtkquezetitrgxprsibfldlatsemeajeimogpxltgqpqtcxfmgeptt
+  Info: a=11,b=19
+
+Page 63 method=affine score=-1670 len=271
+  Decoded: fwlhozsjbedlpktuynuvtgslazyiuygyhlbnediwhyfujpqyymesgshsbyrmykbuletccykgkikoyiheykovhdluintoxtesedmuvefmsqwreeoyskbrltdnkfnpqpnaudnowhbdchmzjmeelvbaygypynghpewbevrlcxysgbavfvbbtqkfsgncueiprjyseyrewhcp
+  Info: a=3,b=24
+
+Page 42 method=affine score=-1676 len=234
+  Decoded: amolikvgjlpbfallicmujndojdeshqdepfgsmgmzralcenoadeguzasodcengspqrkmesekbrdrdnplbruikkcvpopptrdosqxdnwotwuvtiwvqslidydmftfurrwaoasfgfvdseyafjoyhlsthsceoevtytmydkrkpolidorsqbrozpdtwguvdkvuvznkgxetpdanra
+  Info: a=11,b=18
+
+Page 68 method=affine score=-1684 len=179
+  Decoded: torogruixprakcahnvgowncfduaflhqrervufnyqhgdfpreggjrecrxgtdkimsoutaefcmfczyryethcydpverogmcfrmogrpbcdbckhalnuksnfbwxnjkoetrqubnufbiwtmwqtvalhedgngvzptoxjtrgzeldvineykhctuslnkbsrdia
+  Info: a=15,b=2
+
+Page 17 method=affine score=-1697 len=201
+  Decoded: bziaelcgualziylhalsmcugtcpjdasitoyoaiwaphqlmvjinibhosupnyulvpbzobevuowygxscdmleuwkhfppxwunbgsmafsdoehqjebayusbertalfbjkgiihgvvfgtiuiuciqutaiwprfgetsofjbufhakyomwisemwadptrvsniudrkglvfiqeklvjbiauhpijxi
+  Info: a=7,b=1
+
+Page 53 method=affine score=-1702 len=228
+  Decoded: unfqfddnasflrgrwumyrtbcnuuueptfszxiuinpzfgwdxkiwjbnldvfqbgnimjlalxhnublnfoqgxbgtdyvyaysdhbdkgwvcjdzubfusjuoymlndgtspwudrgatgeovtnxkawoypsuhdcrgtpfrpcqpryfdwtkndqkvfcptodthghkulhaokjtuagfnclnlblnegwbud
+  Info: a=9,b=11
+
+Page 45 method=affine score=-1717 len=263
+  Decoded: kuvmfontcgmpdpgwvwwpmuebowwepdsnbtongkhbgswoeqszkwpzjwocehlrpsmppwbsgiddbiiqagcocwswdabdydrvgpubabwsnfvhgmidklxyrbcjzywlabmaduydcdwgcwuivdpoptgtdwywdtctoilrpmznpdlqrnancvpddyrdpkuyvhqwpuywrluavzprnefk
+  Info: a=19,b=3
+
+Page 26 method=affine score=-1740 len=273
+  Decoded: gqanyowlkfwvhogbinvywimhzwulabkgrqdibraocihdndylwurxfrmlwnpkfdehmgikdxgtglpvtvahhnaoctifalerleliahdiiciwahobwtervaijrhkibgatrismjafysgxwftpynhctfkipazohdaodeycrhcnotpheijihqgumfhpdoygpuxfcldbcifewivng
+  Info: a=25,b=8
+
+Page 22 method=affine score=-1792 len=208
+  Decoded: ylwidzfefxtwfrkmngkehvehpweldkcwiqetcfxksatozherveptbijyvgmuvyefwevttncwtcfbgnbftqtwadpltkhlfypenvficgigexivmtwpjtvrhudvzngoxuenbsntcsalalwewkmnlgmryajvbjbgcwlinfdcoefxgslfypybrpkcfsozjsnttrhsfmaxpoib
+  Info: a=15,b=15
+
+Page 54 method=affine score=-1793 len=240
+  Decoded: yihmybxcjdkcdvodmdhwglmzafaslysksgtfmudexkvotsbslocueyhdhaptzvotpbfswodkptgntcutgngsicnctsutmhfcetrfovuimxtpfnutcigyioxseyuzyslineiogibcztfdvjyaoxvhcslvzhoxzkwdylarhbnqnkhmejnkeubmncmspcduyhbeuybiivsm
+  Info: a=15,b=14
+
+Page 39 method=affine score=-1795 len=270
+  Decoded: lfubqwyopgzmidgktgugdnynonxtvsegdxtuapyrckbvdcmimdrxxglhavmmionedkdrempjewkdeyjdsusuhitacwowujderymaubrfkeewudvblymmaaftudpdyihpbrvlkiuuiucwcauqgdsmuglumqhjrtevcunamhpsfndmwdudnmbuwbiusiqhacsfvozthdij
+  Info: a=9,b=20
+
+Page 41 method=affine score=-1803 len=265
+  Decoded: dbtebrdqoeadtghupeudehucpoeedpfcndpfmlsfawieuhsdihtgapwtmcnlnnewxejekolwzfbsofaeyqbsgnicklqfwdwtwcfxjbkkbfluhxsratbapuyjyjfcwrlycaeokdgcyhrltmdmnltzeksbdrqecixkislefayejlgojeemdarpepedwjdjeajhddakmkna
+  Info: a=25,b=5
+
+Page 33 method=affine score=-1804 len=260
+  Decoded: hjubhfxlwscknhenturyxljzhflcpzomtxsciooevnbhnavaezcnmgntdqxmqihtbpehcaryikvmwhozodpblaooahovotjqmkecldtvnakrvaeaztaowgahburpcihfjacgupwoqlrcahxshaoubhtpkbemfyhyjxoykcswrgzoitftidjtfpaxgshanagkbarmeadt
+  Info: a=7,b=0
+
+Page 27 method=affine score=-1811 len=261
+  Decoded: ofvoalrpxotleashrklkxheljuaobgvlzptyfktsdgkmiojhwsdlkjqhsoeyllswnenlidvemflnawsxjlkhphesleidyibmzsluxjusjteufpsteapsifcbginpldswmdaplpblebdmrsomsqmsojhvqlxaeifgrsehuqfhyqrlfdgjvdpyzkmghplnhoplirkqelpe
+  Info: a=19,b=18
+
+Page 19 method=affine score=-1813 len=261
+  Decoded: neekdfauofnhsmeodkqvetyusdglurlhggaongldysslhludjanldcuzgtvetjhfshocgyrdemxilyvahnshxrsxlfwhhelekecnxldcbubpsplosolhxkfomregyguaomielqshvuvukeacsxskdynvnvijkpdnpudfaywsumvbiwopnswisdxjllrdvhprlfyisdhy
+  Info: a=19,b=18
+
+Page 59 method=affine score=-1822 len=273
+  Decoded: ccmynytrnjoiehonyunvraknsvekrwncsrtpribigcnrvwaijhiasrkqayueedrekpndnzffgiruxwkseurgotlinykohorfosquefxfhlqpnusfyrcclnfvntinbzrtgpojdmiuogrragrlbeudmdlrrpruopnjpnfhyefpfsoairnrxgmnqdcdkcmlpusnbprnvknd
+  Info: a=11,b=17
+
+Page 50 method=affine score=-1840 len=271
+  Decoded: valosrklqyhsgngsrjwliduflxzxofpougpmttyrtgetgdrworlasbyzvntnuyurrsoyqwnlbopkjwdyafcvwacprvtprgitnkfvrhxrtrvkyctcdwbcswrmouskmleixotkuobridkyltmtsgntqfmrmyqravrpzaqlclbonxtfmyregetcljoybscbtwfhdezqqgnw
+  Info: a=25,b=19
+
+Page 24 method=affine score=-1859 len=268
+  Decoded: mikpgocrisrtusmcjhanlmcasyflhyheslmpabaflgaefmfxbembtpvkdxteafaamamzwmqvotdbhgmxkbhwelahfcwzokumtinmqcopsnwtvplmmdglngtjmrosmkwjtiqfaackdayxolhcjmysezhzakupcmnkngsgympswgvjmbvpdzamtmciuiangtckuwctnyzq
+  Info: a=19,b=0
+
+Page 31 method=affine score=-1862 len=267
+  Decoded: lvxgtonlnbyntovyniyfuvhryqexncygfpkwxtfcmqkprmcrxgdtpwgevmaownbxwzpcrvwaxspknwzhdeezhgksqhhuexipoevheenwhybnedcgsoasaunibxwlkhgfahbofaywnafaxitcyswakgkuzvnbnutnlweatkuvermxblsdjvfxkbycneycdiembolymeyr
+  Info: a=9,b=4
+
+Page 36 method=affine score=-1878 len=273
+  Decoded: wkthwpynzuapmwfwfcmsrqsbtbuxkqzynskymmmcpadmvxjaysvypnathjwcnmsvniegiamrfjygpeomcabcaflfkesmyasaejkzcvsumawuygemkgfrtsbeacidmntliedhsfsyhgytsjrklkxdaxqtkwujofggavuyqlpryvrthbwivmhzaymvwmwlotopohgxtsis
+  Info: a=19,b=0
+
+Page 23 method=affine score=-1889 len=255
+  Decoded: fpfmtfmibosekyntforksitmuzfdtupnsgcuwdylsmxarlqngbkbwakvwfcetrxoutosbfjhcrutvrkdfdkdroqxytjrfukwhtdwkzytxayysavljsgktjfrfkcgmpxdthbmtkzeiofiyccwzmovndyggiuspqdtecjvnuyotsnbhufohoiortdcvczjecpactcmckug
+  Info: a=17,b=2
+
+Page 67 method=affine score=-1903 len=263
+  Decoded: imagbfwmqflseljmhushmqrnhcxpidjtvhvsdlpiembebuioarekigqvtpjycnoypkxosxeivzfikgikfprksfgwptvsmawgmclmhagpcrkpnvmvobiybejoguaynqmaxpftmtkhegalkobqopysdlgpmlmpsgugkezhumrsspusdyflynaymdmgvpvsxswnwsrcmwzo
+  Info: a=3,b=12
+
+Page 38 method=affine score=-1904 len=213
+  Decoded: ndkotzftjyjrhyjentquikgnrarkbjtnynebeoknlqmewenfwvgcszfvplrcdaqwnklhqpqhelnusfiyeqnfpevxkwqtxaupmcvkgnmtwdmeoynvcdlehwkweonejxhuudliwgkmfnyiowstgepmsxzojeugbpkgoirgeaumewezwuvuymdvalasvewdhsbtnfcvnlnw
+  Info: a=17,b=22
+
+Page 15 method=affine score=-1917 len=262
+  Decoded: mhdcnaiomiduqfynwoyocefedkgzmovbulewnbfhgeisgevyfzuipgrsdiopnomsjosluiupiihglncsuwfbwhpfsniouqyfzabubiihvjhwipidluqoevfybffsiuliedirpukgqprgoajedlyexngpnfibrzunaytcxvijsbfryohxlopwsnpoxkvjwoneavxeuaot
+  Info: a=23,b=14
+
+Page 18 method=affine score=-1922 len=217
+  Decoded: hqptgwblyqlntldemoxvcszvpgsuecskdcosczmikcdcrakxshdxhhjkustieekgxzcveplinfpictdrhmsuweoiohdmbeecbjcwqhwcikfwpqrlefdjcslofbpfpyhwcpdtuicbdtlbxtghgmsydvmhmnatufijizewcwyslbvrqrwfcntyydvdgelaxfwpedndkanr
+  Info: a=25,b=4
+
+Page 28 method=affine score=-1945 len=272
+  Decoded: lbwclsmjyrvpeqgeluxntqciktikpuwiypmtwozuhukmftuhiywhfugliruvwagvyiwequpefjqbgpnpreiupbykrnwkrwrsmpkhiinlewnxepfpljntcytfjiibqwbuoxnxapihngwidpvwgtysilzpdcaivurwbzgmrbfnbyrbhnzwfmczcfjonfpwcpdebihlusiv
+  Info: a=19,b=22
+
+Page 48 method=shift score=-1952 len=214
+  Decoded: sikbtgydecittmotuyvlcvufwzaxvpdkpvsnmauheztvrdeltvqwmgdmxufdpqlwudhyhzcvpdsjvohdouedrglzchqrwigtbtisnvvvuvfwaopgisadknebhvyfdfptigiyxlntmhjojhxduurdpbxmmtuhsukxkwcsnxmqignvyotuuojldsslvdwslrhqcuvfktay
+  Info: shift=19
+
+Page 21 method=affine score=-1963 len=196
+  Decoded: mjekgumnyrtlyinwybhobchvdoqivlhghagpqampbhgesohkbfaxpjarcnsdhgiaimpyzcyiemnfshvnmustyrsxgmwezshxkejchlepzkaljwhzgiehytaurrcwpxqkmcpvcfiyljvbthzdmaorpehldfgvpfpbgoesazyvkihuhoykdblosnfylfuturoiosiv
+  Info: a=9,b=15
+
+Page 35 method=affine score=-1975 len=269
+  Decoded: jretyiajsnjvwmgeondntuqwxsvxoaspevxenwbvdvghvtlymznmoqnagucnaqefepgqnvledrwreiaricyioakdnpuavloyutbsmxvbuhkeluwldwnjvomuocufgyupakynvloiyrtnlmjopeybkjfbklgnbsiruduiseelaebqpsrfvrvinivkygwntbpaeyugilgl
+  Info: a=9,b=21
+
+Page 25 method=affine score=-2005 len=263
+  Decoded: vomjytmiawrsitmxojophchdpfmuescuwrahjrightociawmptchninpofdmjhnolzbckrahrnuaokfptnamrsqznoreqmhrwmhbqmfudvmycsitzvhacrmfxklmjyjbrpewhyevhdgpnwxhmmugpkxobeurhhdwhtdhcebwyaszilrulfklyuookcbmltxsxibknbhd
+  Info: a=5,b=7
+
+Page 43 method=affine score=-2013 len=269
+  Decoded: kugxsrypyatiylygcbedpzihfpfdvrukaxejgxiotneslrqlpzbryjsmyctohwsouyxeenqptrspvakeretidnfhcukikpgrdwoqzmibgwihvgewfpebspnckbvfncatecemwoctbrtlbqgzierhktnevmytgvrtqgsoehjorewsradbtrxmaweyeseieiamtulkfpgm
+  Info: a=15,b=4
+
+Page 32 method=affine score=-2024 len=273
+  Decoded: awjqwopbmpmdfxdkbnvucvhalyobvbducyzmkogvqtlcgfgmhjulkusdlylcicopijuocvbpnaufewdtxhsjzkrgvrujybdmunlfdldxpteblmyhvpeutyzgxkcwbrbjhsbtyrcwgowredcdhyeyvbhbhfnkosikfsgqntiecgtgdjzbthjxbxpbhlmlusrolycfkelf
+  Info: a=21,b=11
+
+Page 69 method=affine score=-2027 len=232
+  Decoded: crfmhoigrhmbfalcrwcffohlpsgxjbjevrgckvwlvthawnonakxzaxakqvaimlsdftcxnavnhagyesdanicxlhrvbhmhybugoqheriteprbntmtwhtwfgrfhcjfqhnzyaidsbnvaejlipmxawtsuzbwahdaeecuzevkyrdohhtuhrxtokyqubqmhimfhbpkilxetmqkm
+  Info: a=7,b=19
+
+Page 52 method=affine score=-2031 len=228
+  Decoded: qwvnqhnforymcwrhynpfuctprcorixibvstpwbiogvthpzsvzplcimtmabwhoayzfrpscodiptgmyqalilqkavwjqsgdhymqvptzfmenosdpsgunduowjpeuoyphhjrtvekehbfeshmiulbwahalxwbcxpfsdpufmwgkowdsgcrgxsxshierfvtxkwpxmoucuktkqgck
+  Info: a=15,b=18
+
+Page 60 method=affine score=-2033 len=270
+  Decoded: mjvcglntudnpjaecbjscxnkfgvfponnsuzsgcyncrlfryoiuascgdmtelskvtrzwqabfntbjbcackucdqlhomapfuhifewdnyponjuykmchbpfkdokvpjdnsexvdlwuvrvimaihfyilzzidfychmkuxrxvmoysycrygnldunqcpodeqcackewnyudyfbrfgwikacnuvi
+  Info: a=11,b=2
+
+Page 57 method=affine score=-2047 len=272
+  Decoded: eurxwcnojuadwbpnwpstmvvliyalrosjrvirqiabotsfdjniazkiqnvjdxiuixqepjcpzwxnvosihtoajoplzuoyqwroydepgbrlplslmdenamwohyollcuyghadgltawrlrpctqgvdbylgubetonwgsklcpkcqeabphjylpvorhqfvamlmlwuskjrfopetgmnenlovk
+  Info: a=11,b=15
+
+Page 62 method=affine score=-2048 len=274
+  Decoded: acwbaiwzecypaufucwdfxwvjbfqdrocwyloilvahfovdbvlmpnllmhmlkdprvpqdpnvawecdhrfkjsmhlwvrkafhyqtikebjjxcsmiqcdnmbrpsfkbpdvlkalpamfeizbeqjmrjlopgdtpsxblitfoavolgvvljcgrgozmqdhflftdltdgwysefbczjybpdatmtalblu
+  Info: a=11,b=15
+
+Page 61 method=affine score=-2116 len=270
+  Decoded: xprcvuhjigcqvyksmrusjmktljgiejkzwtznlrgclnrgkqavfzpgyeknodmpdzosgidrkojrufhptngdahfypreajoiehwidlmnvfcdguvdbfbnngqwnphxsafqatrntijhpsgthhprfzxcwhbgopvrehkloteirfjziebsdpcqdfnidkcgolgfwisigwnynmeryfhvf
+  Info: a=25,b=8
+
+Page 34 method=affine score=-2145 len=271
+  Decoded: uyauaynateuhitzsdyygraztgnaghtwoydoegnsljhnuccwlynghwtrzfmzbtmtbaymtearikbygtdymxkrmpgvgoxjqvlbdykzsgtwsvmsrtbbekyoiehawtyzkryicrmkpkgdihdfpwiupmvqwgpiidnaxavegvrgdxhpktalhkpbxcmsxqaogeuoniftohuapknco
+  Info: a=19,b=0
+
+Page 40 method=affine score=-2162 len=273
+  Decoded: zihqbybwksyepcwamlrihxwhdcnaombbxlcfbwpthqakrenrwfmilieoulwxylyqxgqjnfzbnindnifsknspvgepwgxnnudfndmswokexpufesdktreklqmuvongwctokltxegcdikxbeidqlodratcxebtoeaihkhdhnchloxolvhjuyphsvoeqjnvwmiresdlenyud
+  Info: a=9,b=4
+
+Page 49 method=affine score=-2202 len=261
+  Decoded: smolxblsvrhorwphjnxgallxchwbvgyritcqjxyfcnghehyvliqxtafxsvugjvcaogyctcodohdwsjbjwesgdjkdxhflmofxheundqotbqahvgjmfrheprunpliuwuoldimtgezzrdhnlhstbyhtwdpoieyboawckaedqmfswvlbkpdmuixaqrnefoabyjptughayhmf
+  Info: a=3,b=4
+
+Page 56 method=shift score=-2221 len=273
+  Decoded: oasfpjmpfhmbmrzgkvsluwywbxnsocmgjbaltedvdonshaafcwyfcphnxltsnrppszyhqncpnahnrfxmvnsaegnornqdfrycqlgonlorjgnpkpxkmseosbrfhkvizsrugquhvpojxkydcdikbrpsiftroelpithjiyudzjxgnponedjrwzpcvnhdjfcaidougvpbknuk
+  Info: shift=13
+
+Page 44 method=affine score=-2242 len=277
+  Decoded: kmuycacrytufwclkrpgwvtkyiwzmstpapunsvrzpfajvxfwfmufrquajysbfskxnqoyfltjytbryaeauyscvjmsffufklbpfshrsekdyxvgjlrloveeinlcrbwpdxirzhstgnkrkgkqppjbrzefqyiloazmhcifkstrvbdnfchjiuiamadrmbwomfbeoqapodsjrsfjw
+  Info: a=19,b=5
+
+Page 46 method=affine score=-2390 len=269
+  Decoded: cfhzwarklrnvpsklioimxzumpegjkomafpidaftjxklwornldokxpjwqpjctdhmnmiqmfobluedwtfigckwousghyhvhihrewrwsrfulvicyayrjgtpdvlyhuarmcnekgvimnjvrquytwaesgkwvgzjtspfhcgzrhbusxpereaubhrksunmrgpcdiqobajvkxtvmords
+  Info: a=11,b=21
+
+Page 65 method=none score=-9999 len=0
+  Decoded: 
