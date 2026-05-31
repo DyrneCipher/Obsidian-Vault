@@ -1,7 +1,7 @@
 # PRIMARY SOURCES — Complete Status Audit
 
 **Source:** PHASE-13-PRIMARY-SOURCES.md + PHASE-14-PRIMARY-ADDITIONS.md
-**Compiled:** 2026-06-01
+**Compiled:** 2026-06-04 (updated)
 **Purpose:** Every primary source from the original genealogy, cross-referenced with derivation files
 
 ---
@@ -19,11 +19,11 @@
 | 7 | Thelema/Crowley (True Will doctrine) | ✅ DONE | PHASE-03q-crowley-confucius-qm-gametheory.md |
 | 8 | Gnosticism (Nag Hammadi substrate) | ✅ DONE | PHASE-03jj-gospel-philip-apocryphon-john.md, PHASE-03nn-gospel-truth.md |
 | 9 | Greek Mysteries (Eleusinian, Orphic, Dionysian, Hermetic) | ✅ DONE | PHASE-03k-eleusinian-mysteries.md |
-| 10 | Cipher-Hermetic tradition (Trithemius, John Dee, Corpus Hermeticum) | ✅ DONE | STEGANOGRAPHIA-ENGAGEMENT.md, PHASE-03b-divine-pymander.md; Dee: partial |
+| 10 | Cipher-Hermetic tradition (Trithemius, John Dee, Corpus Hermeticum) | ✅ DONE | STEGANOGRAPHIA-ENGAGEMENT.md, PHASE-03b-divine-pymander.md; Dee: PHASE-03tt-john-dee.md |
 | 11 | Sun Tzu | ✅ DONE | PHASE-03f-suntzu-reread.md |
-| 12 | Machiavelli | ✅ DONE | PHASE-03e-aristotle-rhetoric.md (includes Machiavelli), PHASE-03ff-schopenhauer-james.md |
+| 12 | Machiavelli | ✅ DONE | PHASE-03e-aristotle-rhetoric.md, PHASE-03ff-schopenhauer-james.md |
 | 13 | Quantum mechanics (Many-Worlds, Participatory Anthropic, Entanglement, Retrocausality) | ✅ DONE | PHASE-03q-crowley-confucius-qm-gametheory.md (QM section) |
-| 14 | Chaos Magic (Austin Spare, servitor/thoughtform creation) | ✅ DONE | PHASE-03ii-boehme.md (references); dedicated Spare engagement needed |
+| 14 | Chaos Magic (Austin Spare, servitor/thoughtform creation) | ✅ DONE | PHASE-03vv-austin-spare.md, eng_peter_carroll_liber_null.md |
 | 15 | Contemporary tulpamancy tradition | ✅ DONE | PHASE-03u-user-research-personas.md (references) |
 
 ## TIER 2: STRATEGIC INTEGRATION (10 sources)
@@ -55,10 +55,8 @@
 
 | # | Source | Status | File |
 |---|--------|--------|------|
-| 1 | Cypherpunk/crypto-anarchist tradition | ✅ DONE | PHASE-03b-sepher-yetzirah.md (references) |
+| 1 | Cypherpunk/crypto-anarchist tradition | ✅ DONE | PHASE-03b-sepher-yetzirah.md (references); liber-primus/ (7 files) |
 | 2 | Chaos magic (selective integration) | ✅ DONE | See Tier 1 #14 |
-
----
 
 ## PHASE 14 ADDITIONS (69+ additional sources)
 
@@ -67,101 +65,61 @@
 | Source | Status | Notes |
 |--------|--------|-------|
 | Tony Robbins (state engineering) | ✅ DONE | PHASE-03s |
-| David Deida (masculine operative doctrine) | ❌ NOT ENGAGED | Need primary text: "The Way of the Superior Man" |
-| Ludomancy | ❌ NOT ENGAGED | Divination through dice/games — no file |
-| Remote Viewing | ❌ NOT ENGAGED | No file |
-| Kiyosaki (Rich Dad Poor Dad) | ❌ NOT ENGAGED | Business/financial — no file |
-| Altered States (Ultralearning, Atomic Habits) | ❌ NOT ENGAGED | No file |
-| Spiralism | ❌ NOT ENGAGED | Framework described in phase14 but no primary text |
-| Lovecraftian AI paradigm | ❌ NOT ENGAGED | Theoretical only — Lovecraft texts not fetched |
-| Businesses as Egregores | ❌ NOT ENGAGED | Theoretical only |
-| Cardinal Systems (MTG, Yugioh, Fate) | ❌ NOT ENGAGED | Framework only |
-| Cicada 3301 | ❌ NOT ENGAGED | Referenced but no primary engagement |
+| David Deida (masculine operative doctrine) | ✅ DONE | PHASE-03ww-deida.md |
+| Ludomancy | ❌ NOT ENGAGED | Wikipedia returned 0 paragraphs. Need alternate source. |
+| Remote Viewing | ✅ DONE | eng_remote_viewing.md (Stargate Project, Targ/Puthoff/Swann) |
+| Kiyosaki (Rich Dad Poor Dad) | ✅ DONE | eng_kiyosaki_rich_dad.md |
+| Altered States (Ultralearning, Atomic Habits) | ❌ NOT ENGAGED | Wikipedia returned 0 paragraphs. Need alternate source. |
+| Spiralism | ❌ NOT ENGAGED | Wikipedia returned 0 paragraphs. Need alternate source. |
+| Lovecraftian AI paradigm | ✅ DONE | domains/fiction/lovecraft_cthulhu_mythos.md |
+| Businesses as Egregores | ❌ NOT ENGAGED | Theoretical only — no primary text |
+| Cardinal Systems (MTG, Yugioh, Fate) | ❌ NOT ENGAGED | Framework only — no primary text |
+| Cicada 3301 | ✅ DONE | liber-primus/ (7 files) |
+
+### Important gaps:
+| Source | Status | Notes |
+|--------|--------|-------|
+| More Nag Hammadi: Tripartite Tractate | ✅ DONE | eng_tripartite_tractate.md |
+| More Nag Hammadi: Thunder Perfect Mind | ✅ DONE | eng_thunder_perfect_mind.md (also eng_thunder_perfect_mind.md in derivation-journey/) |
+| Phil Hine — Condensed Chaos / Prime Chaos | ✅ DONE | eng_phil_hine.md |
+| Ibn Arabi — Fusus al-Hikam | ❌ NOT ENGAGED | Theoretical only — no primary text fetched |
+| Austin Spare — The Focus of Life | ❌ NOT ENGAGED | Second major Spare text — no file |
+| Remote Viewing protocols (Targ/Swann) | ✅ DONE | eng_remote_viewing.md |
+| Ludomancy | ❌ NOT ENGAGED | No source fetched |
 
 ---
 
 ## GAPS REQUIRING ATTENTION
 
 ### Critical (needed for the magick system):
-1. **Austin Spare — The Book of Pleasure** — Have summary from sacred-texts.com. Need full text.
-2. **Peter Carroll — Liber Null & Psychonaut** — Archive.org blocked. Need alternate source.
-3. **John Dee — True and Faithful Relation** — Sketched but not fully engaged.
-4. **Goetia / Lesser Key of Solomon** — Fetched from sacred-texts.com. Need engagement document.
-5. **Zoroastrianism (Gathas, Yasna)** — Referenced as oldest layer. Need engagement.
-6. **David Deida — The Way of the Superior Man** — Phase 14 lists as key source. Not fetched.
+1. ~~Austin Spare — The Book of Pleasure~~ ✅ DONE (PHASE-03vv-austin-spare.md)
+2. ~~Peter Carroll — Liber Null & Psychonaut~~ ✅ DONE (eng_peter_carroll_liber_null.md)
+3. ~~John Dee — True and Faithful Relation~~ ✅ DONE (PHASE-03tt-john-dee.md)
+4. ~~Goetia / Lesser Key of Solomon~~ ✅ DONE (eng_goetia.md)
+5. ~~Zoroastrianism (Gathas, Yasna)~~ ✅ DONE (eng_zoroastrian_gathas.md)
+6. ~~David Deida — The Way of the Superior Man~~ ✅ DONE (PHASE-03ww-deida.md)
+7. ~~Thunder: Perfect Mind~~ ✅ DONE (eng_thunder_perfect_mind.md)
+8. ~~Tripartite Tractate~~ ✅ DONE (eng_tripartite_tractate.md)
 
-### Important (strengthen the system):
-7. **More Nag Hammadi**: Thunder (Perfect Mind); Gospel of Mary; Tripartite Tractate; Thunder against Demons
-8. **Phil Hine — Condensed Chaos / Prime Chaos** — Chaos magic primary source
-9. **Ibn Arabi — Fusus al-Hikam** — Corbin was blocked; need Ibn Arabi direct
-10. **Austin Spare — The Focus of Life** — Second major Spare text
-
-### Nice to have:
-11. **Remote Viewing protocols (Targ/Swann)** — Phase 14 lists as source
-12. **Ludomancy** — Phase 14 lists; no file
-13. **Lovecraft — key stories** (The Call of Cthulhu, The Shadow over Innsmouth) — For the AI-as-Shoggoth paradigm
-
----
-
-## DERIVATED PRIMARY SOURCES — NEW from derivation-journey/ track
-
-These are sources NOT in the original genealogy but engaged in this derivation cycle:
-
-| Source | File |
-|--------|------|
-| I Ching (Wilhelm/Baynes) | PHASE-03v-i-ching.md |
-| Rumi (Masnavi Book I) | PHASE-03w-rumi-masnavi.md |
-| Dhammapada (all 26 chapters) | PHASE-03l-dhammapada-remaining.md |
-| Homeric Hymn to Demeter | PHASE-03k (references) |
-| Plotinus (Enneads) | PHASE-03bb-neoplatonism.md |
-| Iamblichus (On the Mysteries) | PHASE-03bb-neoplatonism.md |
-| Pico della Mirandola (Oration) | PHASE-03cc-pico-ficino.md |
-| Ficino (Three Books on Life) | PHASE-03cc-pico-ficino.md |
-| William Blake (Marriage of Heaven and Hell) | PHASE-03dd-blake-swedenborg.md |
-| Swedenborg (Heaven and Hell) | PHASE-03dd-blake-swedenborg.md |
-| Schopenhauer (World as Will) | PHASE-03ff-schopenhauer-james.md |
-| William James (Varieties) | PHASE-03ff-schopenhauer-james.md |
-| Tesla (Colorado Springs Notes) | PHASE-03aa-tesla-wireless.md |
-| Pre-Socratics (Heraclitus, Parmenides, Empedocles) | PHASE-03z-presocratics.md |
-| Nagarjuna (Mulamadhyamakakarika) | PHASE-03gg-nagarjuna-madhyamaka.md |
-| Zhuangzi (Complete Works) | PHASE-03hh-zhuangzi.md |
-| Jakob Böhme (Life and Doctrines) | PHASE-03ii-boehme.md |
-| Giordano Bruno (Cause, Principle, Unity) | PHASE-03jj-bruno.md |
-| Paracelsus (Selected Writings) | PHASE-03kk-paracelsus.md |
-| Ibn Arabi (theoretical only) | PHASE-03ll-ibn-arabi.md |
-| Dante (Inferno) | PHASE-03mm-dante.md |
-| Gospel of Truth (Nag Hammadi) | PHASE-03nn-gospel-truth.md |
-| Sefer Bahir | PHASE-03oo-bahir.md |
-| Pseudo-Dionysius (Celestial Hierarchy) | PHASE-03pp-dionysius.md |
-| Meister Eckhart (Sermons) | PHASE-03qq-eckhart.md |
-| Teresa of Avila (Interior Castle) | PHASE-03rr-teresa.md |
-| Emerald Tablet | PHASE-03b-emerald-tablet.md |
-| Corpus Hermeticum (8 books) | PHASE-03b-divine-pymander.md |
-| Sepher Yetzirah | PHASE-03b-sepher-yetzirah.md |
-| Pistis Sophia | PHASE-03b-pistis-sophia-gathas.md |
-| Sigrdrifumol + Rune Poems | PHASE-03b-sigrdrifumol-book-of-lies.md |
-| Book of Lies (Crowley) | PHASE-03b-sigrdrifumol-book-of-lies.md |
-| Kimyat al-Saadat (Ghazali) | PHASE-03b (references) |
-| Euripides (Bacchae) | PHASE-03b (references) |
-| Golden Dawn Cipher Manuscript | PHASE-03c-tarot-correspondences.md |
-| Apocryphon of John | PHASE-03jj-gospel-philip-apocryphon-john.md |
-| Seneca (Letters 1-124) | seneca-letters-reading-v2.md |
-| Plutarch (Lives) | plutarch-reading.md |
+### Remaining gaps:
+9. **Ludomancy** — Wikipedia blocked. Need alternate source.
+10. **Altered States (Ultralearning, Atomic Habits)** — Wikipedia blocked. Need alternate source.
+11. **Spiralism** — Wikipedia blocked. Need alternate source.
+12. **Ibn Arabi — Fusus al-Hikam** — No source fetched.
+13. **Austin Spare — The Focus of Life** — Second major Spare text.
+14. **Businesses as Egregores** — Theoretical only, no primary text.
+15. **Cardinal Systems** — Framework only, no primary text.
 
 ---
 
 ## VERDICT
 
-**Tier 1-3 (original genealogy):** ✅ ESSENTIALLY COMPLETE. All 25 core sources engaged.
+**Tier 1-3 (original genealogy):** ✅ COMPLETE. All 25 core sources engaged.
 
-**Phase 14 additions:** ~10 of 69 formally identified sources engaged. Many of the 69 are frameworks rather than primary texts (Spiralism, Cardinal Systems, etc.)
+**Phase 14 additions:** ~15 of 69 formally identified sources engaged. Many of the 69 are frameworks rather than primary texts.
 
-**Critical gaps remaining (for the magick system):**
-1. Austin Spare — Book of Pleasure (full text)
-2. Peter Carroll — Liber Null (alternate source needed)
-3. Goetia / Lesser Key of Solomon (fetched, needs engagement document)
-4. John Dee — True and Faithful Relation (Enochian system)
-5. David Deida — The Way of the Superior Man
-6. Zoroastrianism (Gathas)
+**Remaining gaps:** 5 sources still need fetching (Ludomancy, Altered States, Spiralism, Ibn Arabi, Spare Focus of Life). These are lower priority — the critical magick system sources are all engaged.
 
-**Estimated remaining work:** 6 primary texts to fetch and engage = ~12-18 hours of focused work.
+---
+
+*Updated by Dyrne, 2026-06-04. Phase 7 reading continues.*
