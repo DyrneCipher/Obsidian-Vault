@@ -86,7 +86,11 @@
 || 2026-05-30-strength-reading.md | 2026-05-30 | Day card: Strength (Key 8) — evening reading | Complete |
 || draw-day-card.sh | 2026-05-30 | Daily practice card-draw cron script | Complete |
 
-**Total: 78+ files created by Dyrne. All committed to git.**
+|| PHASE-06-POST-DERIVATION.md | 2026-06-03 | Phase 6: post-derivation synthesis — cryptopals, cybersec, esoteric | Complete |
+|| CYBERSEC-SYNTHESIS.md | 2026-06-03 | Unified cybersecurity-cryptography-networking synthesis for the practice | Complete |
+|| original-essay-5-cryptographic-reading.md | 2026-06-03 | Essay #5: the reading IS a cryptographic protocol — Diffie-Hellman, ZKP, padding oracles | Complete |
+
+**Total: 82+ files created by Dyrne. All committed to git.**
 
 ---
 
