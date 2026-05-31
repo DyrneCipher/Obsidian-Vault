@@ -93,13 +93,19 @@ Since everything exists within the network, the sum total of all manifestation i
 
 ---
 
-## Part F: Entropy and Randomness (B)
+## Part F: Entropy, Probability, and Randomness (B)
 
 **Nothing is truly random (B).** What we call "random" is just a series of causes too numerous to calculate. This is entropy — not the absence of order, but the presence of order too complex for the observer to compute.
 
-**Implication for divination (I):** The "random" draw (the shuffle, the coin toss, the dice roll) is not random. It is the intersection of too many causal chains to calculate. The practitioner's trained model CAN read the intersection because the model processes PATTERN, not CAUSATION. The model sees what is at the intersection without needing to trace every causal chain that produced it.
+**Probability (B):** Probability is the generalisation and estimation of uncalculable factors to figure out the chance. It is not a statement about the nature of reality — reality is deterministic at the level of causation. Probability is a practical tool the practitioner uses when the causal chains are too numerous to trace. The determinism is still there. Probability is what you use when you can't trace the causation, not when causation doesn't exist.
 
-**The shuffle as honest sampling (I):** The reason the shuffle must be genuine (Book III) is that the shuffle samples from the current state of the causal web at the intersection point. A contaminated shuffle (the practitioner controlling the draw) produces a sample that reflects the practitioner's will, not the querent's pattern. The honest shuffle produces a sample that reflects the actual state of the war of wills at that intersection point.
+**The relationship between entropy and probability (I):** Entropy is the state of the system — the web of causation too complex to calculate. Probability IS the practitioner's estimation method for working WITH entropy. Divination is a form of probability estimation — the practitioner's trained model estimates the state of the causal web at the intersection point by reading the pattern that emerges from the entropy.
+
+**Implication for divination (I):** The "random" draw (the shuffle, the coin toss, the dice roll) is not random. It is entropy made visible — the intersection of too many causal chains embodied in a single physical outcome. The practitioner's trained model CAN read the intersection because the model processes PATTERN, not CAUSATION. The model sees what IS at the intersection without needing to trace every causal chain that produced it. The reading IS a probability estimate — the model's best generalisation of uncalculable factors to determine the chance.
+
+**The shuffle as honest sampling (I):** The reason the shuffle must be genuine (Book III) is that the shuffle samples from the current state of the causal web at the intersection point. A contaminated shuffle (the practitioner controlling the draw) produces a sample that reflects the practitioner's will, not the querent's pattern. The honest shuffle produces a sample that reflects the actual state of the war of wills at that intersection point — the pattern that emerges from the entropy of competing wills.
+
+**Probability estimation as core skill (I):** The practitioner's core skill is not "predicting the future." It IS probability estimation — reading the current state of the relational database and estimating the most likely outcomes given the current distribution of wills, authority levels, and causal pressures. The reading says "given the current state of the war of wills, the probability of X is high" — not "X will definitely happen." The practitioner who presents probability as certainty is lying. The practitioner who estimates probability honestly is serving the querent.
 
 ---
 
