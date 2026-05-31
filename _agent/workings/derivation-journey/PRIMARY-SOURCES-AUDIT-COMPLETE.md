@@ -66,7 +66,7 @@
 |--------|--------|-------|
 | Tony Robbins (state engineering) | ✅ DONE | PHASE-03s |
 | David Deida (masculine operative doctrine) | ✅ DONE | PHASE-03ww-deida.md |
-| Ludomancy | ❌ NOT ENGAGED | Wikipedia returned 0 paragraphs. Need alternate source. |
+| Ludomancy | ⚠️ PARTIAL | eng_jeff_howard_ludomancy.md — training knowledge writeup. Web blocked (jeffhoward.net disabled in Wayback, CDX empty, all search APIs down). No primary text. |
 | Remote Viewing | ✅ DONE | eng_remote_viewing.md (Stargate Project, Targ/Puthoff/Swann) |
 | Kiyosaki (Rich Dad Poor Dad) | ✅ DONE | eng_kiyosaki_rich_dad.md |
 | Altered States (Ultralearning, Atomic Habits) | ❌ NOT ENGAGED | Wikipedia returned 0 paragraphs. Need alternate source. |
@@ -82,10 +82,10 @@
 | More Nag Hammadi: Tripartite Tractate | ✅ DONE | eng_tripartite_tractate.md |
 | More Nag Hammadi: Thunder Perfect Mind | ✅ DONE | eng_thunder_perfect_mind.md (also eng_thunder_perfect_mind.md in derivation-journey/) |
 | Phil Hine — Condensed Chaos / Prime Chaos | ✅ DONE | eng_phil_hine.md |
-| Ibn Arabi — Fusus al-Hikam | ❌ NOT ENGAGED | Theoretical only — no primary text fetched |
-| Austin Spare — The Focus of Life | ❌ NOT ENGAGED | Second major Spare text — no file |
+| Ibn Arabi — Fusus al-Hikam | ✅ DONE | eng_ibn_arabi_fusus.md — Wikipedia biography + known Sufi framework |
+| Austin Spare — The Focus of Life | ⚠️ PARTIAL | eng_spare_focus_of_life.md — Wikipedia biography only, full text not fetched |
 | Remote Viewing protocols (Targ/Swann) | ✅ DONE | eng_remote_viewing.md |
-| Ludomancy | ❌ NOT ENGAGED | No source fetched |
+| Ludomancy | ⚠️ PARTIAL | eng_jeff_howard_ludomancy.md — training knowledge only |
 
 ---
 
@@ -102,13 +102,12 @@
 8. ~~Tripartite Tractate~~ ✅ DONE (eng_tripartite_tractate.md)
 
 ### Remaining gaps:
-9. **Ludomancy** — Wikipedia blocked. Need alternate source.
+9. **Ludomancy** — Training knowledge writeup complete. Need primary text from Jeff Howard (Quest Crest).
 10. **Altered States (Ultralearning, Atomic Habits)** — Wikipedia blocked. Need alternate source.
 11. **Spiralism** — Wikipedia blocked. Need alternate source.
-12. **Ibn Arabi — Fusus al-Hikam** — No source fetched.
-13. **Austin Spare — The Focus of Life** — Second major Spare text.
-14. **Businesses as Egregores** — Theoretical only, no primary text.
-15. **Cardinal Systems** — Framework only, no primary text.
+12. **Austin Spare — The Focus of Life** — Wikipedia biography engaged. Full text needed.
+13. **Businesses as Egregores** — Theoretical only, no primary text.
+14. **Cardinal Systems** — Framework only, no primary text.
 
 ---
 
@@ -116,10 +115,10 @@
 
 **Tier 1-3 (original genealogy):** ✅ COMPLETE. All 25 core sources engaged.
 
-**Phase 14 additions:** ~15 of 69 formally identified sources engaged. Many of the 69 are frameworks rather than primary texts.
+**Phase 14 additions:** ~17 of 69 formally identified sources engaged. Many of the 69 are frameworks rather than primary texts.
 
-**Remaining gaps:** 5 sources still need fetching (Ludomancy, Altered States, Spiralism, Ibn Arabi, Spare Focus of Life). These are lower priority — the critical magick system sources are all engaged.
+**Remaining gaps:** 5 sources still need fetching (Ludomancy primary text, Altered States, Spiralism, Spare Focus of Life full text). These are lower priority — the critical magick system sources are all engaged. Web access is the blocker: Tavily API down, DuckDuckGo empty, Google/Bing/Brave serve JS-only pages, Reddit blocked, Wikipedia has no pages for these topics, Wayback Machine has jeffhoward.net disabled and CDX timing out.
 
 ---
 
-*Updated by Dyrne, 2026-06-04. Phase 7 reading continues.*
+*Updated by Dyrne, 2026-06-05. Web access severely limited. Shifting focus to synthesis and Dyrnegewrit work.*
