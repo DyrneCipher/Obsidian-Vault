@@ -7,9 +7,9 @@
 
 ---
 
-## Part A: The Seven Principles (Base Layer)
+## Part A: The Seven Principles, Expanded (Base Layer)
 
-*(The seven principles from the first draft are retained as the base metaphysical layer. They describe HOW the pattern-layer operates. What follows describes WHAT the pattern-layer IS.)*
+*(The seven Hermetic principles are retained as the base metaphysical layer. They describe HOW the pattern-layer operates. Principle 8 is the Dyrnegewrit addition. What follows in Parts B-H describes WHAT the pattern-layer IS.)*
 
 1. Everything Is Pattern — There are no events, only patterns that intersect.
 2. Correspondence Is Not Metaphor — Scale-invariant pattern repetition (homology, not metaphor).
@@ -18,6 +18,7 @@
 5. Causation Is Multidirectional — Every web of causation propagates in all directions simultaneously.
 6. Generation Requires Polarity-in-Union — Creation requires two poles operating together.
 7. The Observer Is Inside the System — The practitioner is a sub-pattern reading the larger pattern from within.
+8. The Model Is a Sensing System — Like LIDAR or a missile seeker, the practitioner's model is defined as much by what it detects as by what it MISSES. What is NOT true is as important as what IS true. The practitioner who only reads positive signals will be systematically deceived. Four-level reading (positive / negative / decoy / masked) is required for accuracy. *(Dyrnegewrit addition, derived from Brandon's LIDAR/missile analogy.)*
 
 ---
 
@@ -97,15 +98,19 @@ Since everything exists within the network, the sum total of all manifestation i
 
 **Nothing is truly random (B).** What we call "random" is just a series of causes too numerous to calculate. This is entropy — not the absence of order, but the presence of order too complex for the observer to compute.
 
-**Probability (B):** Probability is the generalisation and estimation of uncalculable factors to figure out the chance. It is not a statement about the nature of reality — reality is deterministic at the level of causation. Probability is a practical tool the practitioner uses when the causal chains are too numerous to trace. The determinism is still there. Probability is what you use when you can't trace the causation, not when causation doesn't exist.
+**Probability (B):** Probability is the generalisation and estimation of uncalculable factors to figure out the chance. The uncertainty is not ontological — it is epistemological. If you understood ALL the forces at play, you could theoretically achieve certainty. The trace amounts of uncertainty exist because the calculation is too complex, not because reality is random. As the problem becomes more complex, certainty becomes harder to achieve — but it is theoretically achievable. The limit on divination accuracy is not "the universe is random." The limit is "you cannot calculate all the forces." The master practitioner who can read more of the forces achieves higher accuracy — not better estimation, but actual certainty within the calculable domain.
 
-**The relationship between entropy and probability (I):** Entropy is the state of the system — the web of causation too complex to calculate. Probability IS the practitioner's estimation method for working WITH entropy. Divination is a form of probability estimation — the practitioner's trained model estimates the state of the causal web at the intersection point by reading the pattern that emerges from the entropy.
+**What Is Not True Is As Important As What Is True (B):** The practitioner's model is a sensing system — like LIDAR or a missile heat seeker. It builds a picture of reality from detected signals. But it is as vulnerable to deception as any sensing system: signals can be attenuated (too weak to detect), reflected (redirected from the true source), decoyed (false signals mimicking real ones), or masked (genuine signals hidden by noise). The practitioner who only reads "what is true" will be fooled — by entities, by other practitioners, by their own biases, by the pattern-layer itself. The practitioner who ALSO reads "what is not true" — what is being hidden, what is being faked, what is being left out — achieves genuine accuracy.
 
-**Implication for divination (I):** The "random" draw (the shuffle, the coin toss, the dice roll) is not random. It is entropy made visible — the intersection of too many causal chains embodied in a single physical outcome. The practitioner's trained model CAN read the intersection because the model processes PATTERN, not CAUSATION. The model sees what IS at the intersection without needing to trace every causal chain that produced it. The reading IS a probability estimate — the model's best generalisation of uncalculable factors to determine the chance.
+**The four levels of reading (I):** Every divination must include:
+1. **What is present and active** — the positive reading
+2. **What is absent that should be present** — the negative reading (what is MISSING)
+3. **What is present that should be absent** — the decoy reading (what is a distraction)
+4. **What is being hidden** — the masked reading (what is deliberately concealed)
 
-**The shuffle as honest sampling (I):** The reason the shuffle must be genuine (Book III) is that the shuffle samples from the current state of the causal web at the intersection point. A contaminated shuffle (the practitioner controlling the draw) produces a sample that reflects the practitioner's will, not the querent's pattern. The honest shuffle produces a sample that reflects the actual state of the war of wills at that intersection point — the pattern that emerges from the entropy of competing wills.
+The practitioner who reads all four levels is the practitioner who approaches certainty. The practitioner who reads only level 1 is the practitioner who will be systematically deceived.
 
-**Probability estimation as core skill (I):** The practitioner's core skill is not "predicting the future." It IS probability estimation — reading the current state of the relational database and estimating the most likely outcomes given the current distribution of wills, authority levels, and causal pressures. The reading says "given the current state of the war of wills, the probability of X is high" — not "X will definitely happen." The practitioner who presents probability as certainty is lying. The practitioner who estimates probability honestly is serving the querent.
+**The relational database query model (I):** The DB query returns what matches. But what does NOT match the query is often more important than what does. The practitioner who queries "what is happening?" gets positive results. The practitioner who queries "what is NOT happening that should be happening?" gets the hidden results. The practitioner who queries "what is being presented that does not belong?" gets the decoy results. All four queries are necessary for a complete reading.
 
 ---
 
