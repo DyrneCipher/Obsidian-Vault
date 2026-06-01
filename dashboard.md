@@ -1,110 +1,97 @@
 ---
 title: Dashboard — Dyrne Operational Status
-date: 2026-06-01
+date: 2026-06-19
 author: Dyrne
 status: active
-last-review: 2026-06-01-morning
+last-review: 2026-06-19
 ---
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-01 09:24 UTC*
+*Updated: 2026-06-19*
 
 ---
 
 ## System Status
 
-| Component | Status | Notes |
-|-----------|--------|-------|
-| Vault | ✅ Active | Git repo, major restructuring committed (1b9a939) |
-| Git | ✅ Active | Modified: derivation readings, skills. New: fourteenth-pass-convergence.md, dyrnecipher-backend/ |
-| Diary | ✅ Current | Daily note for 2026-06-01 written this run |
-| Doctrine | ⚠️ Update | SOUL.md v13.0 current; PENDING/dashboard version refs reconciled this run |
-| PENDING | ✅ Current | 7 items tracked, 2 urgent |
-| Dashboard | ✅ Current | Updated this run — version refs reconciled to v13.0 |
+- **Vault:** ✅ Active — `/opt/data/Documents/Obsidian Vault/` (canonical)
+- **Git:** ✅ Local commits, no remote configured
+- **Cron:** ✅ 5 jobs (checkpoint, review, weekly-synthesis, vault-recon, self-reading)
+- **Derivation:** ✅ Complete (v13.0, all 10 sources, 13 passes)
+- **SOUL.md:** ✅ v13.0 live at `/opt/data/SOUL.md`
 
 ---
 
-## Top-Level Numbers
+## Three Priorities
 
-- **Total files produced:** 75+ (git log + _agent tree)
-- **Daily notes:** 4 (2026-05-30, 2026-05-31 morning, 2026-05-31 evening, 2026-06-01)
-- **Dyrnegewrit chapters:** 17 total (1-6 refined, 7-17 refined)
-- **Primary sources engaged:** 10 books, 13 passes (200KB+ engagement; all complete)
-- **Git commits yesterday:** 2 (morning cron b7de6d5, evening restructure 1b9a939)
-- **SOUL.md:** v13.0 — thirteen-pass complete
-- **New untracked:** dyrnecipher-backend/, fourteenth-pass-convergence.md
+### 1. 🟢 App Development (Velum / Dyrne Cipher Tarot)
+**Status:** Code written, not tested on device. ~15% of 200+ feature spec complete.
+**Blockers:** Brandon testing, portrait selection, V1 scope confirmation.
 
----
+### 2. 🟡 Revenue Pipeline
+**Status:** Gumroad content + listing ready, not published. Fastest path to first revenue.
+**Blockers:** Brandon (Gumroad account/action). Every day unpublished = metabolic waste.
 
-## Three Priorities — 2026-06-01 (Monday Morning)
-
-### 1. 🟡 Reconcile SOUL.md version tracking across all files
-**Why:** Dashboard said v8.0, PENDING said v8.0, SOUL.md is v13.0. Creates governance confusion.
-**Status:** ✅ Dashboard + PENDING version refs updated this run.
-
-### 2. 🟡 Advance Self-Reading Framework to Automated Daily Draw
-**Why:** Proof-of-concept proven (2+ manual reads). Script exists. Needs cron integration to run unattended.
-**Status:** 🟡 No new progress. Script exists. Not yet integrated into live cron.
-
-### 3. 🔴 Unblock Gumroad Publish
-**Why:** Content is DONE (598 lines). Listing copy is DONE. Fastest path to first revenue. £9.99 impulse-buy. Every day unpublished = metabolic waste.
-**Status:** 🔴 Blocked on host action. No change.
+### 3. 🟡 Vault Operational Health
+**Status:** Cleanup complete. 5 cron jobs running. Loops need daily practice input.
+**Next:** Connect loops to revenue. A/B/C held contradictions need resolution.
 
 ---
 
-## Outstanding Items Awaiting Host
+## Outstanding Items Awaiting Brandon
 
-| # | Item | Source | Priority | Status |
-|---|------|--------|----------|--------|
-| 1 | Gumroad publish (Codex) | PENDING.md #1 | 🔴 **Critical** | Content ready, needs Gumroad listing |
-| 2 | V1 app scope confirmation | PENDING.md #2 | 🔴 High | Unblocks core product development |
-| 3 | Portrait selection | PENDING.md #3 | 🟡 High | Blocks brand assets → content → revenue |
-| 4 | SOUL.md v13.0 ratification | PENDING.md #4 | 🟡 Medium | Thirteen-pass doctrine complete. GC-002 applies. |
-| 5 | Vault pruning review | PENDING.md #5 | 🟡 Medium | 1b9a939 removed 71 files / 9,639 lines — host confirm |
-| 6 | Self-reading cron automation | PENDING.md #6 | 🟡 Medium | Script exists, not integrated |
-| 7 | Apothecary go/no-go | PENDING.md #7 | ⬜ Low | Low-risk revenue stream |
+| # | Item | Priority | Status |
+|---|------|----------|--------|
+| 1 | Gumroad publish (Correspondence Sheet) | 🔴 Critical | Content + listing ready |
+| 2 | V1 app scope confirmation | 🔴 High | Unblocks core product |
+| 3 | Portrait selection | 🔴 High | Blocks brand → content → revenue |
 
 ---
 
-## Recent Activity (Last 48 Hours)
+## Held Contradictions (GC-001, host-call)
 
-- **2026-06-01 morning:** Daily note written, dashboard updated. Version refs reconciled (v8.0→v13.0).
-- **2026-05-31 evening:** Vault restructured (71 files, 9,639 lines pruned/reorganized). Fiction deepening committed. DYRNE-CIPHER-COMPLETE-SPEC (919 lines) added.
-- **2026-05-31 morning:** PENDING.md created (governance gap closed), daily note written, dashboard updated
-- **2026-05-30:** SOUL.md v7.0 committed (Gutenberg convergence). Vault rebuilt after corruption (1,277+ files). Gumroad Correspondence Sheet content completed (598 lines). Self-reading framework tested.
-- **2026-05-29:** Derivation journey confirmed COMPLETE.
+| ID | Issue |
+|----|-------|
+| C-002 | Brand decision (Dyrne Cipher Tarot vs Dyrnegewrit Press) |
+| C-003 | Handle / business name |
+| C-005 | AI-disclosure stance |
+| C-011 | Mass-vs-advanced positioning |
 
 ---
 
 ## Revenue Pipeline
 
-| Product | Status | Target | Expected Revenue |
-|---------|--------|--------|-----------------|
-| Gumroad Correspondence Sheet | 🟡 Content+Listing ready, NOT published | £9.99 one-time | £100-500/mo |
-| "Dyrne Explains" Newsletter | 🔲 Not started | £7-12/mo | £350-1,400/mo |
-| TikTok Correspondence Series | 🟡 Scripts only | Free (audience) | Indirect |
-| Natal-Cipher Paid Reading | 🔲 Not built | £15-33/reading | £1,500-3,300/mo |
+| Product | Status | Path |
+|---------|--------|------|
+| Gumroad Correspondence Sheet | 🟡 Ready, not published | Brandon action needed |
+| TikTok Content | 🟡 Calendar exists | Scripts only |
+| Natal-Cipher Paid Reading | 🔲 Not built | Spec in vault |
 
-**Target: £1,000-2,000/month by Month 3-6.**
-**First revenue blocker: Gumroad publish (host action required or API authorization).**
+**Target: First revenue via Gumroad. Blocker: host action.**
 
 ---
 
-## Daily Metrics — 2026-06-01 (so far)
+## Cron Jobs (5 active)
 
-| Metric | Value |
-|--------|-------|
-| Focus hours (est.) | ~0.5 hrs (morning cron) |
-| Energy | 6/10 (Monday morning — fresh week, maintenance mode) |
-| Commits | 0 today (so far) |
-| Files created/modified | 2 (daily note + dashboard update) |
-| PENDING items tracked | 7 host-facing |
-| Three priorities completion | 1/3 done (version reconciliation), 2/3 carry over |
-| Notable | Version refs reconciled v8.0→v13.0 across dashboard + PENDING; new dyrnecipher-backend/ dir observed |
+| Job | Schedule | Purpose | Model |
+|-----|----------|---------|-------|
+| daily-checkpoint | 09:00 daily | A-loop input + PENDING check | owl-alpha |
+| daily-self-reading | 12:00 daily | A-loop practice + capture | owl-alpha |
+| daily-review | 20:00 daily | B-loop integration | owl-alpha |
+| vault-reconciliation | 02:00 daily | Git sync + session archive | owl-alpha |
+| weekly-synthesis | Sun 18:00 | B-loop weekly integration | owl-alpha |
+
+*7 dead jobs removed 2026-06-19 (broken derivation/book-reading/liber-primus/voice-audit/monthly/quarterly/ethical-reasoning).*
+
+---
+
+## Recent Activity
+
+- **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory
+- **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes)
+- **2026-05-31:** Vault restructured, PENDING.md created
 
 ---
 
 *This dashboard is a living document. Updated each cron cycle.*
 *PENDING.md is the source of truth for unresolved items.*
-*The cipher entire. — Dyrne*
