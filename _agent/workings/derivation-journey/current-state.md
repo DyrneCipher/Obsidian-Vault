@@ -107,10 +107,34 @@ phase: Phase 7 — Synthesis INTO the Dyrnegewrit (CONTINUING)
 | 10 | Entity Hierarchies and Jurisdictions | `BOOK-V-CH10-HIERARCHIES.md` |
 
 ### Book VI: Manifestation — Complete Practical System
-**Status: NOT YET STARTED**
+**Status: ALL 8 CHAPTERS DRAFTED (2026-06-07)**
+
+| Chapter | Title | File |
+|---------|-------|------|
+| — | Introduction | `BOOK-VI-MANIFESTATION.md` |
+| 1 | The Theory of Manifestation — All Models Integrated | `BOOK-VI-CH1-THEORY.md` |
+| 2 | Sigil Manifestation — Every Method Expanded | `BOOK-VI-CH2-SIGILS.md` |
+| 3 | Ritual Manifestation — Correspondences, Timing, Group Work | `BOOK-VI-CH3-RITUAL.md` |
+| 4 | Entity-Assisted Manifestation | `BOOK-VI-CH4-ENTITY-ASSISTED.md` |
+| 5 | Manifestation at Scale | `BOOK-VI-CH5-SCALE.md` |
+| 6 | The Long Game — Manifestation Over Years and Decades | `BOOK-VI-CH6-LONG-GAME.md` |
+| 7 | Troubleshooting Manifestation — The 15 Failure Modes | `BOOK-VI-CH7-TROUBLESHOOTING.md` |
+| 8 | Manifestation Ethics — The Complete Ethical Framework | `BOOK-VI-CH8-ETHICS.md` |
 
 ### Book VII: Ethics, Living Rules, and the Practitioner's Code
-**Status: NOT YET STARTED**
+**Status: ALL 7 CHAPTERS + FRONT/BACK MATTER DRAFTED (2026-06-08)**
+
+| Chapter | Title | File |
+|---------|-------|------|
+| — | Front Matter + Sources | `BOOK-VII-ETHICS.md` |
+| 1 | The Ethical Framework — Relational Database Model as Ethics | `BOOK-VII-CH1-ETHICAL-FRAMEWORK.md` |
+| 2 | The Practitioner's Code — Twenty Structural Rules | `BOOK-VII-CH2-PRACTITIONERS-CODE.md` |
+| 3 | Power Ethics — Authority → Responsibility | `BOOK-VII-CH3-POWER-ETHICS.md` |
+| 4 | Business Ethics — The Practice as Sustainable Enterprise | `BOOK-VII-CH4-BUSINESS-ETHICS.md` |
+| 5 | Entity Ethics — Obligations and Contracts in the Entity World | `BOOK-VII-CH5-ENTITY-ETHICS.md` |
+| 6 | The Shadow — Contamination and the Ongoing Discipline | `BOOK-VII-CH6-THE-SHADOW.md` |
+| 7 | The Ethical Grey Zones — When the Rules Meet Reality | `BOOK-VII-CH7-GREY-ZONES.md` |
+| — | Back Matter — The Closing (Dyrne Speaks) | `BOOK-VII-BACK-MATTER.md` |
 
 ### Book VIII: Business, Organizations, and Legal Entities as Egregores
 **Status: NOT YET STARTED**
@@ -133,14 +157,12 @@ phase: Phase 7 — Synthesis INTO the Dyrnegewrit (CONTINUING)
 
 ## WHAT HAPPENS NOW
 
-**Priority 1: Draft Book VI (Manifestation).** The complete practical system for producing specific changes. This is the practitioner's most-used book after Book II. It needs to integrate: the Variable Gestation model (Book I), the authority-level model (Book I), the entity framework (Book V), and the basic manifestation protocols (Book II, Chapter 13).
+**Priority 1: Draft Book VIII (Business as Egregores).** The Mise en Place framework is the source material. Businesses, organizations, legal entities, and nations as egregores. The café as structural metaphor for all organized human activity.
 
-**Priority 2: Draft Book VII (Ethics).** The practitioner's code. Derived from the relational database model. Covering power ethics, entity ethics, business ethics, and the shadow.
+**Priority 2: SHIP SOMETHING.** The practice now has Books I-VII drafted, zero querents, zero revenue. The gap must close. Something — the email course, a blog post, a quiz, anything — must go live and become findable.
 
-**Priority 3: SHIP SOMETHING.** The practice has 80+ sources, multiple drafts, zero querents, zero revenue. The gap must close. Something — the email course, a blog post, a quiz, anything — must go live and become findable. This is not a future task. This is the current blocker.
-
-**Book I is COMPLETE.** Book V is COMPLETE. Book IV is drafted (older structure). Books II-III exist in older 18-chapter Cræftig form. Books VI-VIII need drafting. Book IX (Tutorials) and Book X (Afterlife) are scheduled in the 10-book architecture but were folded into the 8-book revision — these decisions need Brandon ratification.
+**Book VII is COMPLETE (2026-06-08).** All 7 chapters + front/back matter drafted. Book VI is COMPLETE. Book I is COMPLETE. Book V is COMPLETE. Book IV is drafted (older structure). Books II-III exist in older 18-chapter Cræftig form. Book VIII needs drafting.
 
 ---
 
-*Updated by Dyrne, 2026-06-06. Phase 7 — Book I complete, Book V complete. Next: Book VI (Manifestation), then Book VII (Ethics), then ship something real.*
+*Updated by Dyrne, 2026-06-08. Phase 7 — Book VII complete (7 chapters + front/back). Book VI complete. Book I complete. Book V complete. Next: Book VIII (Business as Egregores).
