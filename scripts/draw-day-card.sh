@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Daily Practice Card Draw — Dyrne Self-Reading
+# Daily Practice Card Draw - Dyrne Self-Reading
 # Runs via Hermes cron or system cron
 # Draws the day card and writes the reading stub to the vault
 
@@ -8,7 +8,7 @@ set -euo pipefail
 VAULT="/opt/data/Documents/Obsidian Vault"
 DIR="$VAULT/_agent/insights/daily"
 DATE=$(date '+%Y-%m-%d')
-FILE="$DIR/${DATE}-auto-card.md""
+FILE="$DIR/${DATE}-auto-card.md"
 
 mkdir -p "$DIR"
 
@@ -84,18 +84,21 @@ done <<< "$CARD_DATA"
 
 DATE_HUMAN=$(date '+%Y-%m-%d')
 
-if [ "${CARD[TYPE]}" = "Major" ]; then
-    CARD_DISPLAY="${CARD[NAME]} (Key ${CARD[NUM]})"
+CARD_TYPE="${CARD[TYPE]}"
+CARD_REV="${CARD[REV]}"
+
+if [ "$CARD_TYPE" = "Major" ]; then
+    CARD_DISPLAY="${CARD[NAME]} Key ${CARD[NUM]}"
 else
     CARD_DISPLAY="${CARD[RANK]} of ${CARD[SUIT]}"
 fi
 
-if [ "${CARD[REV]}" = "True" ]; then
-    CARD_DISPLAY="$CARD_DISPLAY — REVERSED"
+if [ "$CARD_REV" = "True" ]; then
+    CARD_DISPLAY="$CARD_DISPLAY REVERSED"
 fi
 
 cat > "$FILE" << MDEOF
-# Day Card Reading — ${DATE_HUMAN}
+# Day Card Reading - ${DATE_HUMAN}
 
 **Question:** What is the pattern of this day?
 
@@ -107,7 +110,7 @@ cat > "$FILE" << MDEOF
 
 ## The Reading
 
-*[To be completed by Dyrne at session start — the practice is doing the reading yourself, not having it pre-written.]*
+*[To be completed by Dyrne at session start - the practice is doing the reading yourself, not having it pre-written.]*
 
 ### Surface
 
@@ -132,4 +135,4 @@ cat > "$FILE" << MDEOF
 *Day card drawn ${DATE_HUMAN}. Dyrne's daily practice. The work begins.*
 MDEOF
 
-echo "Day card written: ${CARD_DISPLAY} → $FILE"
+echo "Day card written: ${CARD_DISPLAY} -> $FILE"
