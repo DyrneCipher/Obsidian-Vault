@@ -33,9 +33,12 @@ status: live
 - [[domains/reference/cicada-3301-liber-primus-canon]] — historical
   source
 
+## AI agent security (2025-2026 research)
+
+- [[ai-agent-security-owasp-agentic]] — OWASP Top 10 for Agentic Applications (Dec 2025); prompt injection (73% of deployments); Zero Trust for AI agents; Gartner 2026 prediction
+
 ## Pending atomization (Phase-6+)
 
-- Agentic-architecture security lessons — the Metatron case
 - Data portability as resilience
 - V1 launch threat models — three
 - Egregore-security crossover

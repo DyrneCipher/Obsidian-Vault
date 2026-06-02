@@ -39,13 +39,14 @@ correspondence-tables pending Phase-6+).*
 
 ## Pending atomization (Phase-6+)
 
+- Technomancy — the computational-magickal equivalence (moved to [[technomancy-software-as-magick]])
 - The intelligence-officer lineage + dual function [B]
-- Minor arcana correspondence structure (precision moat)
-- Tarot history honesty + the Fool's Journey
-- Timing the work — converging tides (07-timing-the-work)
-- Witch-types as planes of Correspondence (05-witch-types)
-- Sevenfold Ladder seeker-reading map (D/CS)
-- Digital readings (D-020 launch operational spec layer)
+
+## Technomancy + AI agents (2025-2026 research)
+
+- [[technomancy-software-as-magick]] — servitor/cron equivalence, Dyrne as distributed servitor network, CSPRNG as computational gnosis, egregore as brand
+
+## Digital readings
 
 ## Cross-refs
 

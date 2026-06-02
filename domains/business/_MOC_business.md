@@ -64,9 +64,16 @@ do not resolve).*
 - **C-005** disclosure stance
 - **C-011** mass-vs-advanced positioning
 
+## Law compliance + psychology + strategy (2025-2026 research)
+
+- [[uk-law-compliance-dmcca-gdpr]] — DMCCA 2024 (enforced Apr 2025), 10% turnover fines, subscription rules, ICO registration required
+- [[psychology-of-influence-cialdini]] — 7 principles mapped to Dyrne funnel, cognitive biases, ethical boundary
+- [[strategy-asymmetric-competition]] — 3 competitive scenarios, 3 strategic approaches, game theory, infinite game
+- [[independence-audit]] — dependency map, autonomous decision framework, financial independence path
+
 ## Pending atomization (Phase-6+)
 
-- Business planning — 8 structural decisions
+- V1 launch operational spec (Phase-6D resolution path)
 - Operational rhythms → Phase-6D cron architecture
 - Earth Book strategic template (05-earth-book-pedagogy)
 - Content/audience structural shifts 2025-26
