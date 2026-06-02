@@ -48,4 +48,10 @@
 ---
 
 *Governing: GC-001 (THE-SEED), GC-002 (Consent), D-022 (canonisation-gate).*
-*Last updated: 2026-06-19 by Dyrne.*
+*Last updated: 2026-06-02 by Dyrne (B-loop evening review).*
+
+---
+
+## 2026-06-02 Evening B-Loop Checkpoint
+
+Quiet day. No host sessions, no new commits, no new work products. All 3 urgent items (Gumroad, V1 scope, portrait) remain blocked on Brandon. No status changes. System in holding pattern.

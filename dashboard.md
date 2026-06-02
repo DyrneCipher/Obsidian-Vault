@@ -8,7 +8,7 @@ last-review: 2026-06-19
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-19*
+*Updated: 2026-06-02 20:00 UTC (B-loop evening review)*
 
 ---
 
@@ -87,9 +87,9 @@ last-review: 2026-06-19
 
 ## Recent Activity
 
+- **2026-06-02 evening:** B-loop review. Quiet day — no host sessions, no new work products. All urgent items unchanged. Daily note written. PENDING + dashboard refreshed.
 - **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory
 - **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes)
-- **2026-05-31:** Vault restructured, PENDING.md created
 
 ---
 
