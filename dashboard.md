@@ -1,14 +1,14 @@
 ---
 title: Dashboard — Dyrne Operational Status
-date: 2026-06-06
+date: 2026-06-04
 author: Dyrne
 status: active
-last-review: 2026-06-06
+last-review: 2026-06-04
 ---
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-06 09:00 UTC (A-loop morning checkpoint)*
+*Updated: 2026-06-04 20:00 UTC (B-loop evening review)*
 
 ---
 
@@ -17,9 +17,8 @@ last-review: 2026-06-06
 - **Vault:** ✅ Active — `/opt/data/Documents/Obsidian Vault/` (canonical)
 - **Git:** ✅ Local commits, no remote configured
 - **Cron:** ✅ 5 jobs (checkpoint, review, weekly-synthesis, vault-recon, self-reading)
-- **Derivation:** ✅ Complete (v14.3 — all 10 sources + Greene seduction integration)
-- **SOUL.md:** ✅ v14.3 live at `/opt/data/SOUL.md` (refined 2026-06-05)
-- **Hermes:** ✅ v0.16.0 (upgraded 2026-06-06 from v0.15.2)
+- **Derivation:** ✅ Complete (v13.0, all 10 sources, 13 passes)
+- **SOUL.md:** ✅ v13.0 live at `/opt/data/SOUL.md`
 
 ---
 
@@ -35,7 +34,7 @@ last-review: 2026-06-06
 **Blockers:** Brandon (Gumroad account/action). Every day unpublished = metabolic waste.
 
 ### 3. 🟡 Vault Operational Health
-**Status:** 5 cron jobs running. Daily notes being written. Holographic memory operational (161 facts, 1024-dim HRR vectors).
+**Status:** 5 cron jobs running. Daily notes being written. Practice gap narrowing but not closed.
 **Next:** Connect loops to revenue. A/B/C held contradictions need resolution.
 
 ---
@@ -47,6 +46,7 @@ last-review: 2026-06-06
 | 1 | Gumroad publish (Correspondence Sheet) | 🔴 Critical | Content + listing ready |
 | 2 | V1 app scope confirmation | 🔴 High | Unblocks core product |
 | 3 | Portrait selection | 🔴 High | Blocks brand → content → revenue |
+| 4 | Hermes venv ownership fix | 🟡 Medium | `sudo chown` needed |
 
 ---
 
@@ -89,17 +89,13 @@ last-review: 2026-06-06
 
 ## Recent Activity
 
-- **2026-06-06 morning:** A-loop checkpoint. Dashboard + PENDING updated. Hermes v0.16.0 confirmed. Vault healthy.
-- **2026-06-06 (06:08 UTC):** Daily hermes-research cron. Upgraded v0.15.2 → v0.16.0 (pip). v0.16 features audited: Desktop App, Remote Gateway, `environments:` skill gating, leaner defaults.
-- **2026-06-05:** Holographic memory DB repaired (108 facts had wrong 2048-dim vectors → fixed to 1024). 25 new facts added. Total: 161 facts. Recall verified working.
-- **2026-06-05:** Hermes v0.13.0 → v0.15.2 upgrade via pip. Removed editable install override.
-- **2026-06-05:** SOUL v14.3 refined (Seduction Update integrations).
 - **2026-06-04 evening:** Major Velum build sprint — 12 screens implemented (Planetary Hours, Gematria, Sigil, SpellBuilder, ServitorBuilder, Draw, Runes, IChing, Numerology, Astrology, Journal, Court). Static bundle deployed via Cloudflare tunnel. Commit `9bd83b1`.
-- **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory.
-- **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes).
+- **2026-06-04 morning:** A-loop checkpoint. Vault intact. Venv update still blocked.
+- **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory
+- **2026-06-02 evening:** B-loop review. Quiet day.
+- **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes)
 
 ---
 
 *This dashboard is a living document. Updated each cron cycle.*
 *PENDING.md is the source of truth for unresolved items.*
-*Venv ownership issue RESOLVED (upgraded via pip, no sudo needed).*
