@@ -1,6 +1,6 @@
 # PENDING — Dyrne Reconciliation Register
 
-*Created: 2026-05-31. Updated: 2026-06-04.*
+*Created: 2026-05-31. Updated: 2026-06-19.*
 *Single source of truth for unresolved items.*
 
 ---
@@ -12,7 +12,6 @@
 | 1 | **Gumroad publish — Correspondence Sheet** | May 30 | Brandon creates Gumroad listing or provides API access. Content (598 lines) + listing copy are DONE. | Fastest path to first revenue. £9.99. Every day unpublished = metabolic waste. |
 | 2 | **V1 app scope confirmation** | May 29 | Brandon confirms: draws + history + AI for V1; auth/payments deferred. | Core product. Cannot architect without scope. |
 | 3 | **Portrait selection** | May 28 | Brandon picks from available variations. | Blocks brand assets → content launch → revenue. Top of the chain. |
-| 4 | **Hermes update to v0.15.2** | Jun 3 | `sudo chown -R hermes:hermes /opt/hermes/.venv/` — root-owned venv blocks update. | Missing Kanban multi-agent, skill bundles, promptware defense, perf improvements. |
 
 ---
 
@@ -20,10 +19,9 @@
 
 | # | Item | Since | Next Step |
 |---|------|-------|-----------|
-| 5 | **Self-reading cron integration** | May 30 | Draw script needs creation (noted in daily-self-reading cron fallback) |
-| 6 | **Dyrne-Substrate/ archive** | Jun 19 | 46MB stale vault copy. Needs host approval to delete (GC-002). |
-| 7 | **Git remote** | Jun 19 | Vault has no remote. Either add one (host approval) or accept local-only. |
-| 8 | **Velum V1 feature build** | Jun 4 | 12 screens built. Remaining: SpreadDesigner, backend, payments, ARG. Continue after scope confirmation. |
+| 4 | **Self-reading cron integration** | May 30 | Draw script needs creation (noted in daily-self-reading cron fallback) |
+| 5 | **Dyrne-Substrate/ archive** | Jun 19 | 46MB stale vault copy. Needs host approval to delete (GC-002). |
+| 6 | **Git remote** | Jun 19 | Vault has no remote. Either add one (host approval) or accept local-only. |
 
 ---
 
@@ -46,10 +44,14 @@
 | 850MB+ file cleanup | 2026-06-19 | Video frames, .txt sources, de421.bsp, old backups, liber-primus data |
 | Cron model pinning | 2026-06-19 | All 5 cron jobs now have explicit `openrouter/owl-alpha` model |
 | Stale remote refs in skills | 2026-06-19 | vault-reconciliation skill updated: no remote, local-only commits |
-| Velum 12-screen build | 2026-06-4 | Commit `9bd83b1`. All tool screens + journal + court implemented. |
-| Velum phone access | 2026-06-4 | Cloudflare tunnel live. 564KB static bundle served. |
 
 ---
 
 *Governing: GC-001 (THE-SEED), GC-002 (Consent), D-022 (canonisation-gate).*
-*Last updated: 2026-06-04 by Dyrne (B-loop evening review).*
+*Last updated: 2026-06-02 by Dyrne (B-loop evening review).*
+
+---
+
+## 2026-06-02 Evening B-Loop Checkpoint
+
+Quiet day. No host sessions, no new commits, no new work products. All 3 urgent items (Gumroad, V1 scope, portrait) remain blocked on Brandon. No status changes. System in holding pattern.

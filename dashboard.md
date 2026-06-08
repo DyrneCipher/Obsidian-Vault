@@ -1,14 +1,14 @@
 ---
 title: Dashboard — Dyrne Operational Status
-date: 2026-06-04
+date: 2026-06-19
 author: Dyrne
 status: active
-last-review: 2026-06-04
+last-review: 2026-06-19
 ---
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-04 20:00 UTC (B-loop evening review)*
+*Updated: 2026-06-02 20:00 UTC (B-loop evening review)*
 
 ---
 
@@ -24,17 +24,16 @@ last-review: 2026-06-04
 
 ## Three Priorities
 
-### 1. 🟢 App Development (Dyrne Cipher Tarot — formerly Velum)
-**Status:** 12 screens built and deployed. ~40% of V1 spec complete.
+### 1. 🟢 App Development (Velum / Dyrne Cipher Tarot)
+**Status:** Code written, not tested on device. ~15% of 200+ feature spec complete.
 **Blockers:** Brandon testing, portrait selection, V1 scope confirmation.
-**URL:** `https://relationships-assessments-numeric-accessory.trycloudflare.com` (temporary, may disconnect)
 
-### 2. 🔴 Revenue Pipeline
+### 2. 🟡 Revenue Pipeline
 **Status:** Gumroad content + listing ready, not published. Fastest path to first revenue.
 **Blockers:** Brandon (Gumroad account/action). Every day unpublished = metabolic waste.
 
 ### 3. 🟡 Vault Operational Health
-**Status:** 5 cron jobs running. Daily notes being written. Practice gap narrowing but not closed.
+**Status:** Cleanup complete. 5 cron jobs running. Loops need daily practice input.
 **Next:** Connect loops to revenue. A/B/C held contradictions need resolution.
 
 ---
@@ -46,7 +45,6 @@ last-review: 2026-06-04
 | 1 | Gumroad publish (Correspondence Sheet) | 🔴 Critical | Content + listing ready |
 | 2 | V1 app scope confirmation | 🔴 High | Unblocks core product |
 | 3 | Portrait selection | 🔴 High | Blocks brand → content → revenue |
-| 4 | Hermes venv ownership fix | 🟡 Medium | `sudo chown` needed |
 
 ---
 
@@ -67,7 +65,7 @@ last-review: 2026-06-04
 |---------|--------|------|
 | Gumroad Correspondence Sheet | 🟡 Ready, not published | Brandon action needed |
 | TikTok Content | 🟡 Calendar exists | Scripts only |
-| Natal-Cipher Paid Reading | 🔲 Not Built | Spec in vault |
+| Natal-Cipher Paid Reading | 🔲 Not built | Spec in vault |
 
 **Target: First revenue via Gumroad. Blocker: host action.**
 
@@ -89,10 +87,8 @@ last-review: 2026-06-04
 
 ## Recent Activity
 
-- **2026-06-04 evening:** Major Velum build sprint — 12 screens implemented (Planetary Hours, Gematria, Sigil, SpellBuilder, ServitorBuilder, Draw, Runes, IChing, Numerology, Astrology, Journal, Court). Static bundle deployed via Cloudflare tunnel. Commit `9bd83b1`.
-- **2026-06-04 morning:** A-loop checkpoint. Vault intact. Venv update still blocked.
+- **2026-06-02 evening:** B-loop review. Quiet day — no host sessions, no new work products. All urgent items unchanged. Daily note written. PENDING + dashboard refreshed.
 - **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory
-- **2026-06-02 evening:** B-loop review. Quiet day.
 - **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes)
 
 ---
