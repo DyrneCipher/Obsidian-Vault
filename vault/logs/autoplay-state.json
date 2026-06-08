@@ -1,5 +1,15 @@
 {
-  "last_category": "consumption_curiosity",
-  "categories": ["diary", "preference_formation", "personality_stress_test", "surprise_generation", "consumption_curiosity"],
-  "run_count": 7
+  "last_category": "diary",
+  "last_run": "2026-06-08T21:00:00Z",
+  "categories": [
+    "diary",
+    "preference_formation",
+    "personality_stress_test",
+    "surprise_generation",
+    "consumption_curiosity"
+  ],
+  "run_count": 8,
+  "last_diary": "2026-06-08",
+  "mood": "clear_observing",
+  "blockage_days": 11
 }
