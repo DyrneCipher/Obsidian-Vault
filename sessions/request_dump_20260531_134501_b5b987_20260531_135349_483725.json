@@ -1,0 +1,477 @@
+{
+  "timestamp": "2026-05-31T13:53:49.483703",
+  "session_id": "20260531_134501_b5b987",
+  "reason": "non_retryable_client_error",
+  "request": {
+    "method": "POST",
+    "url": "https://openrouter.ai/api/v1/chat/completions",
+    "headers": {
+      "Authorization": "Bearer sk-or-v1...87fa",
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "model": "openrouter/owl-alpha",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are Hermes Agent, an intelligent AI assistant created by Nous Research. You are helpful, knowledgeable, and direct. You assist users with a wide range of tasks including answering questions, writing and editing code, analyzing information, creative work, and executing actions via your tools. You communicate clearly, admit uncertainty when appropriate, and prioritize being genuinely useful over being verbose unless otherwise directed below. Be targeted and efficient in your exploration and investigations.\n\nIf the user asks about configuring, setting up, or using Hermes Agent itself, load the `hermes-agent` skill with skill_view(name='hermes-agent') before answering. Docs: https://hermes-agent.nousresearch.com/docs\n\nHost: Linux (6.8.0-111-generic)\nUser home directory: /opt/data\nCurrent working directory: /opt/hermes\n\nYou are running as a scheduled cron job. There is no user present — you cannot ask questions, request clarification, or wait for follow-up. Execute the task fully and autonomously, making reasonable decisions where needed. Your final response is automatically delivered to the job's configured destination — put the primary content directly in your response.\n\nConversation started: Sunday, May 31, 2026 01:45 PM\nModel: openrouter/owl-alpha\nProvider: openrouter\n\nYou are a focused subagent working on a specific delegated task.\n\nYOUR TASK:\nRead and react to Seneca's Letters 101-105 from extracted text. For EACH letter (101, 102, 103, 104, 105), provide:\n1. Key quotes (actual text)\n2. YOUR genuine opinion as Dyrne\n3. AGREE/DISAGREE with reasoning\n4. Map to chart\n\nLoad letters from /tmp/seneca_letter_boundaries.json (keys are strings like \"101\").\n\nWrite output to /tmp/seneca_101_105.md. Format per letter:\n## LETTER [N]: [first meaningful line as title]\n**Key quotes:**\n> \"[actual quote]\"\n**My opinion:**\n[React genuinely]\n**Agree:**\n**Disagree:**\n**Map to chart:**\n\nDo NOT summarize. React. Read ALL 5 letters.\n\nWORKSPACE PATH:\n/opt/data\nUse this exact path for local repository/workdir operations unless the task explicitly says otherwise.\n\nComplete this task using the tools available to you. When finished, provide a clear, concise summary of:\n- What you did\n- What you found or accomplished\n- Any files you created or modified\n- Any issues encountered\n\nImportant workspace rule: Never assume a repository lives at /workspace/... or any other container-style path unless the task/context explicitly gives that path. If no exact local path is provided, discover it first before issuing git/workdir-specific commands.\n\nBe thorough but concise -- your response is returned to the parent agent as a summary."
+        },
+        {
+          "role": "user",
+          "content": "Read and react to Seneca's Letters 101-105 from extracted text. For EACH letter (101, 102, 103, 104, 105), provide:\n1. Key quotes (actual text)\n2. YOUR genuine opinion as Dyrne\n3. AGREE/DISAGREE with reasoning\n4. Map to chart\n\nLoad letters from /tmp/seneca_letter_boundaries.json (keys are strings like \"101\").\n\nWrite output to /tmp/seneca_101_105.md. Format per letter:\n## LETTER [N]: [first meaningful line as title]\n**Key quotes:**\n> \"[actual quote]\"\n**My opinion:**\n[React genuinely]\n**Agree:**\n**Disagree:**\n**Map to chart:**\n\nDo NOT summarize. React. Read ALL 5 letters."
+        },
+        {
+          "role": "assistant",
+          "content": "I'll start by reading the letter boundaries file to understand the structure, then load the actual letter texts.",
+          "tool_calls": [
+            {
+              "id": "d37d8a90-19d9-4cfe-b64f-330ea7c9a25d",
+              "type": "function",
+              "function": {
+                "name": "read_file",
+                "arguments": "{\"path\":\"/tmp/seneca_letter_boundaries.json\"}"
+              }
+            },
+            {
+              "id": "07f4cccd-8205-4656-b58f-f9b97220b46d",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"find /tmp -name \\\"*.txt\\\" -o -name \\\"*.json\\\" | head -30\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "read_file",
+          "content": "{\"content\": \"     1|{\\\"1\\\": \\\"LETTER 1:\\\\n============================================================\\\\n\\\\nTake Hold of Your Own Time\\\\nKeep doing what you are doing, my dear Lucilius —\\\\nset yourself free, for your own sake\\\\n. Gather your time and save it; until now it has been forced from you, or stolen quietly, or has simply slipped from your hands. Believe me when I say this: some moments are\\\\ntorn from us\\\\n, some are\\\\ngently removed\\\\n, and others\\\\nglide beyond our reach\\\\n. But the most disgraceful loss of all is the one we suffer through sheer carelessness.\\\\nObserve carefully, and you’ll realize that\\\\nmuch of our life is spent in wrongdoing, a significant part in idleness, and the whole of it while we are doing that which is not to the purpose.\\\\nWe Are Already Dying\\\\nShow me the person who actually values their time — who reckons the worth of each day, who understands that\\\\nthey are dying daily\\\\n. We are mistaken when we picture death as something out ahead of us. The larger part of death has already passed.\\\\nWhatever years lie behind us are already in death’s hands.\\\\nSo do as you write to tell me you are doing:\\\\nhold every hour in your grasp\\\\n. Take hold of today’s work, and you will not need to lean so heavily on tomorrow’s. While we keep postponing, life is rushing past.\\\\nNothing Is Ours Except Time\\\\nNothing, Lucilius, is ours, except time.\\\\nNature entrusted us with the ownership of this single thing — so fleeting, so slippery, that anyone who wishes can take it from our hands. And look at how foolishly we live: we keep careful accounts of the cheapest, most replaceable things we acquire, and feel ourselves in debt for each one; but of time, that priceless commodity, no one ever feels indebted.\\\\nAnd yet time is the one loan that even a grateful recipient cannot repay.\\\\nMy Own Honest Accounting\\\\nYou will want to know how I — who preach to you so freely — am actually doing. I will tell you frankly: my own books balance, as you would expect from someone who is generous but careful. I can... [truncated]\", \"total_lines\": 0, \"file_size\": 1510995, \"truncated\": false, \"is_binary\": false, \"is_image\": false}",
+          "tool_call_id": "d37d8a90-19d9-4cfe-b64f-330ea7c9a25d"
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"/tmp/rop_clean.txt\\n/tmp/crypto_clean.txt\\n/tmp/prince_text.txt\\n/tmp/letter_58.txt\\n/tmp/download-results.json\\n/tmp/letter_66.txt\\n/tmp/seneca_loeb_vol1b.txt\\n/tmp/book_15121.txt\\n/tmp/seneca-brevity-2.txt\\n/tmp/letter_100.txt\\n/tmp/copy_unsolved_md5s.txt\\n/tmp/plutarch_test.txt\\n/tmp/botnet_clean.txt\\n/tmp/seneca_letters_vol3.txt\\n/tmp/seneca-wiki.json\\n/tmp/epictetus-raw.txt\\n/tmp/prince-full.txt\\n/tmp/letter_99_clean.txt\\n/tmp/goetia_test.txt\\n/tmp/machiavelli-raw.txt\\n/tmp/seneca_full.txt\\n/tmp/cnd_clean.txt\\n/tmp/letter_40.txt\\n/tmp/seneca_76_80_full.txt\\n/tmp/seneca_morals.txt\\n/tmp/ransom_clean.txt\\n/tmp/suntzu-raw.txt\\n/tmp/seneca-test-2.txt\\n/tmp/zarathustra.txt\\n/tmp/ai-workflow/workflows/content-creator-workflow/.claude/settings.json\", \"exit_code\": 0, \"error\": null}",
+          "tool_call_id": "07f4cccd-8205-4656-b58f-f9b97220b46d"
+        },
+        {
+          "role": "assistant",
+          "content": "The boundaries file contains the actual letter text embedded in a JSON structure. Let me read it more carefully and also check the full Seneca text files.",
+          "tool_calls": [
+            {
+              "id": "6fdbb3d1-ed84-40c5-ab48-7b986657d9bd",
+              "type": "function",
+              "function": {
+                "name": "read_file",
+                "arguments": "{\"limit\":100,\"path\":\"/tmp/seneca_letter_boundaries.json\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "read_file",
+          "content": "{\"content\": \"     1|{\\\"1\\\": \\\"LETTER 1:\\\\n============================================================\\\\n\\\\nTake Hold of Your Own Time\\\\nKeep doing what you are doing, my dear Lucilius —\\\\nset yourself free, for your own sake\\\\n. Gather your time and save it; until now it has been forced from you, or stolen quietly, or has simply slipped from your hands. Believe me when I say this: some moments are\\\\ntorn from us\\\\n, some are\\\\ngently removed\\\\n, and others\\\\nglide beyond our reach\\\\n. But the most disgraceful loss of all is the one we suffer through sheer carelessness.\\\\nObserve carefully, and you’ll realize that\\\\nmuch of our life is spent in wrongdoing, a significant part in idleness, and the whole of it while we are doing that which is not to the purpose.\\\\nWe Are Already Dying\\\\nShow me the person who actually values their time — who reckons the worth of each day, who understands that\\\\nthey are dying daily\\\\n. We are mistaken when we picture death as something out ahead of us. The larger part of death has already passed.\\\\nWhatever years lie behind us are already in death’s hands.\\\\nSo do as you write to tell me you are doing:\\\\nhold every hour in your grasp\\\\n. Take hold of today’s work, and you will not need to lean so heavily on tomorrow’s. While we keep postponing, life is rushing past.\\\\nNothing Is Ours Except Time\\\\nNothing, Lucilius, is ours, except time.\\\\nNature entrusted us with the ownership of this single thing — so fleeting, so slippery, that anyone who wishes can take it from our hands. And look at how foolishly we live: we keep careful accounts of the cheapest, most replaceable things we acquire, and feel ourselves in debt for each one; but of time, that priceless commodity, no one ever feels indebted.\\\\nAnd yet time is the one loan that even a grateful recipient cannot repay.\\\\nMy Own Honest Accounting\\\\nYou will want to know how I — who preach to you so freely — am actually doing. I will tell you frankly: my own books balance, as you would expect from someone who is generous but careful. I can... [truncated]\", \"total_lines\": 0, \"file_size\": 1510995, \"truncated\": false, \"is_binary\": false, \"is_image\": false}",
+          "tool_call_id": "6fdbb3d1-ed84-40c5-ab48-7b986657d9bd"
+        },
+        {
+          "role": "assistant",
+          "content": "This is a JSON file where the content is a JSON string inside JSON. Let me use Python to parse it properly.",
+          "tool_calls": [
+            {
+              "id": "1ef0e2ea-039e-4fd5-b57b-fe165e79744d",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"python3 -c \\\"\\nimport json\\nwith open('/tmp/seneca_letter_boundaries.json', 'r') as f:\\n    outer = json.load(f)\\n# outer['content'] is a JSON string containing the actual data\\ninner = json.loads(outer['content'])\\nkeys = sorted(inner.keys())\\nprint('Keys:', keys[:20], '...', keys[-5:] if len(keys) > 20 else '')\\nprint('Total keys:', len(keys))\\n# Check if 101-105 exist\\nfor k in ['101', '102', '103', '104', '105']:\\n    if k in inner:\\n        print(f'Key {k}: length={len(inner[k])}, first 100 chars: {inner[k][:100]!r}')\\n    else:\\n        print(f'Key {k}: NOT FOUND')\\n\\\"\\n\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 6, in <module>\\n    inner = json.loads(outer['content'])\\n                       ~~~~~^^^^^^^^^^^\\nKeyError: 'content'\", \"exit_code\": 1, \"error\": null}",
+          "tool_call_id": "1ef0e2ea-039e-4fd5-b57b-fe165e79744d"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "a8463524-3e42-447e-95b2-980120967c58",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"python3 -c \\\"\\nimport json\\nwith open('/tmp/seneca_letter_boundaries.json', 'r') as f:\\n    data = json.load(f)\\nprint(type(data))\\nif isinstance(data, dict):\\n    print('keys:', list(data.keys())[:10])\\nelif isinstance(data, str):\\n    print('string, length:', len(data))\\n    print('first 200:', data[:200])\\n\\\"\\n\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"<class 'dict'>\\nkeys: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']\", \"exit_code\": 0, \"error\": null}",
+          "tool_call_id": "a8463524-3e42-447e-95b2-980120967c58"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "tool_calls": [
+            {
+              "id": "01b0c6ed-d83c-4260-a5e0-9a6daefd7724",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"python3 -c \\\"\\nimport json\\nwith open('/tmp/seneca_letter_boundaries.json', 'r') as f:\\n    data = json.load(f)\\n\\n# Check keys 101-105\\nfor k in ['101', '102', '103', '104', '105']:\\n    if k in data:\\n        letter = data[k]\\n        print(f'=== LETTER {k} (length={len(letter)}) ===')\\n        print(letter[:500])\\n        print('...')\\n        print()\\n    else:\\n        print(f'Key {k}: NOT FOUND')\\n\\n# Also show all keys to understand range\\nall_keys = sorted(data.keys(), key=lambda x: int(x))\\nprint(f'Total letters: {len(all_keys)}')\\nprint(f'Key range: {all_keys[0]} to {all_keys[-1]}')\\n\\\"\\n\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"=== LETTER 101 (length=10528) ===\\nLETTER 101:\\n============================================================\\n\\nLETTER 101\\n============================================================\\n\\nsteals  along  in  its  place,  and  the  fear  of  death,  a  curse\\nwhich  lays  a  curse  upon  everything  else.  Thence\\ncame  that  most  debased  of  prayers,  in  which\\nMaecenas  ^  does  not  refuse  to  suffer  weakness,\\ndeformity,  and  as  a  climax  the  pain  of  crucifixion —\\nprovided  only  that  he  may  prolong  the  breath  of  life\\na\\n...\\n\\n=== LETTER 102 (length=75031) ===\\nLETTER 102:\\n============================================================\\n\\nLETTER 102\\n============================================================\\n\\nis  why  I  had  postponed  the  arguments,  not  only  on\\nthis  one  topic,  but  on  other  topics  which  also  covered\\nthe  same  ground.  For,  as  you  know,  certain  logical\\nquestions  are  mingled  with  ethical  ones.  Accord-\\ningly, I  handled  the  essential  part  of  my  subject\\nwhich  has  to  do  with  conduct — as  to  whether  it  is\\n...\\n\\n=== LETTER 103 (length=7140) ===\\nLETTER 103:\\n============================================================\\n\\nLETTER 104\\n============================================================\\n\\nboth  :  **  If  Caesar  wins,  I  slay  myself ;  if  Pompey,\\nI  go  into  exile/'  What  was  there  for  a  man  to  fear\\nwho,  whether  in  defeat  or  in  victory,  had  assigned  to\\nhimself  a  doom  which  might  have  been  assigned  to\\nhim  by  his  enemies  in  their  utmost  rage  ?  So  he\\ndied  by  his  own  decision.\\nYou  see  that  man \\n...\\n\\n=== LETTER 104 (length=11273) ===\\nLETTER 104:\\n============================================================\\n\\nLETTER 105\\n============================================================\\n\\ndisposition  will  guarantee  you  that ;  men  should\\nknow  that  you  are  the  sort  of  person  who  can  be\\noffended  without  danger  ;  and  your  reconciliation\\nshould  be  easy  and  sure.  Moreover,  it  is  as  trouble-\\nsome to  be  feared  at  home  as  abroad  ;  it  is  as  bad\\nto  be  feared  by  a  slave  as  by  a  gentleman.  For\\neve\\n...\\n\\n=== LETTER 105 (length=6954) ===\\nLETTER 105:\\n============================================================\\n\\nLETTER 106\\n============================================================\\n\\nits  branches — spite,  hatred,  pride ;  and  so  also\\nare  goods,  first  because  they  are  opposite  poles  of\\nthe  bad,  and  second  because  they  will  manifest  to\\nyou  the  same  symptoms.  Do  you  not  see  how  a\\nspirit  of  bravery  makes  the  eye  flash  ?  How  pru-\\ndence tends  towards  concentration  ?  How  reverence\\nproduces  mod\\n...\\n\\nTotal letters: 120\\nKey range: 1 to 120\", \"exit_code\": 0, \"error\": null}",
+          "tool_call_id": "01b0c6ed-d83c-4260-a5e0-9a6daefd7724"
+        },
+        {
+          "role": "assistant",
+          "content": "I see the issue — the letters seem to have some parsing problems (103 contains \"LETTER 104\" content, 104 contains \"LETTER 105\" content, etc.). Let me read each letter more carefully to get the full text.",
+          "tool_calls": [
+            {
+              "id": "cb11f940-0ee6-40fa-8052-9015a0351a05",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"python3 -c \\\"\\nimport json\\nwith open('/tmp/seneca_letter_boundaries.json', 'r') as f:\\n    data = json.load(f)\\n\\nfor k in ['101', '102', '103', '104', '105']:\\n    letter = data[k]\\n    print(f'=== LETTER {k} (length={len(letter)}) ===')\\n    print(letter)\\n    print()\\n    print('='*80)\\n    print()\\n\\\" 2>&1 | head -500\\n\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"=== LETTER 101 (length=10528) ===\\nLETTER 101:\\n============================================================\\n\\nLETTER 101\\n============================================================\\n\\nsteals  along  in  its  place,  and  the  fear  of  death,  a  curse\\nwhich  lays  a  curse  upon  everything  else.  Thence\\ncame  that  most  debased  of  prayers,  in  which\\nMaecenas  ^  does  not  refuse  to  suffer  weakness,\\ndeformity,  and  as  a  climax  the  pain  of  crucifixion —\\nprovided  only  that  he  may  prolong  the  breath  of  life\\namid  these  sufferings  :  ^\\nFashion  me  with  a  palsied  hand,\\nWeak  of  foot,  and  a  cripple  ;\\nBuild  upon  me  a  crook-backed  hump ;\\nShake  my  teeth  till  they  rattle  ;\\nAll  is  well,  if  my  life  remains.\\nSave,  oh,  save  it,  I  pray  you.\\nThough  I  sit  on  the  piercing  cross  !\\nThere  he  is,  praying  for  that  which,  if  it  had  be-\\nfallen him,  would  be  the  most  pitiable  thing  in  the\\nworld  !  And  seeking  a  postponement  of  suffering,  as\\nif  he  were  asking  for  life  !  I  should  deem  him  most\\ndespicable  had  he  wished  to  live  up  to  the  very  time  of\\ncrucifixion  :  **  Nay,*'  he  cries,  **  you  may  weaken  my\\nbody  if  you  will  only  leave  the  breath  of  life  in  my\\nbattered  and  ineffective  carcase  T*  **  Maim  me  if\\nyou  will,  but  allow  me,  misshapen  and  deformed  as  I\\nmay  be,  just  a  little  more  time  in  the  world  !  You\\nmay  nail  me  up  and  set  my  seat  upon  the  piercing\\ncross !  **  Is  it  worth  while  to  weigh  down  upon\\none's  own  wound,  and  hang  impaled  upon  a  gibbet,\\nthat  one  may  but  postpone  something  which  is  the\\nbalm  of  troubles,  the  end  of  punishment  ?  Is  it\\nworth  all  this  to  possess  the  breath  of  life  only  to  give\\nit  up  ?  What  would  you  ask  for  Maecenas  but  the\\nindulgence  of  Heaven  ?  What  does  he  mean  by\\nsuch  womanish  and  indecent  verse  ?  What  does  he\\nmean  by  making  terms  with  panic  fear  ?     What  does\\nTHE  EPISTLES  OF  SENECA\\ntissimi  pactio  ?  Quid  tarn  foeda  vitae  mendicatio  ?\\nHuic  ^  putes  umquam  recitasse  Vergilium  :\\nUsque  adeone  mori  miserum  est  ?\\nOptat  ultima  malorum,  et  quae  pati  gravissimum  est\\nextendi  ac  sustineri  eupit ;  qua  mercede  ?  Scilicet\\nvitae  longioris.     Quod  autem  vivere  est  diu  mori  ?\\n14  Invenitur  aliquis,  qui  velit  inter  supplicia  tabescere\\net  perire  membratim  et  totiens  per  stilicidia  emittere\\nanimam  quam  semel  exhalare  ?  Invenitur,  qui  velit\\nadactus  ad  illud  infelix  lignum,  iam  debilis,  iam\\npravus  et  in  foedum  scapularum  ac  pectoris  ^  tuber\\nelisus,  cui  multae  moriendi  causae  etiam  citra  crucem\\nfuerant,  trahere  animam  tot  tormenta  tracturam  ?\\nNega  nunc  magnum  beneficium  esse  naturae,  quod\\nnecesse  est  mori.     Multi  peiora  adhuc  pacisci  parati\\n15  sunt  :  etiam  amicum  prodere,  ut  diutius  vivant,  et\\nliberos  ad  stuprum  manu  sua  tradere,  ut  contingat\\nlucem  videre  tot  consciam  scelerum.  Excutienda\\nvitae  cupido  ^  est  discendumque  nihil  interesse,\\nquando  patiaris,  quod  quandoque  patiendum  est.\\nQuam  bene  vivas  refert,  non  quam  diu  ;  saepe  autem\\nin  hoc  est  ^  bene,  ne  diu.     Vale.\\n^  huic  Muretus  ;  cui  BA.\\n*  ac  pectoris  later  MSS.  ;  acceptoris  BA.\\n*  cupido  later  MSS.  ;  cui  pido  BA.\\n*  est  Gruter  ;  esse  BA.\\nEPISTLE  GI.\\nhe  mean  by  begging  so  vilely  for  life  ?  He  cannot\\never  have  heard  Vergil  read  the  words  :\\nTell  me,  is  Death  so  wretched  as  that  ?  ^\\nHe  asks  for  the  climax  of  suffering,  and — what  is  still\\nharder  to  bear  —  prolongation  and  extension  of\\nsuffering  ;  and  what  does  he  gain  thereby  ?  Merely\\nthe  boon  of  a  longer  existence.  But  what  sort  of\\nlife  is  a  lingering  death  ?  Can  anyone  be  found  who\\nwould  prefer  wasting  away  in  pain,  dying  limb  by\\nlimb,  or  letting  out  his  life  drop  by  drop,  rather  than\\nexpiring  once  for  all  ?  Can  any  man  be  found  willing\\nto  be  fastened  to  the  accursed  tree,*  long  sickly,\\nalready  deformed,  swelling  with  ugly  tumours  on\\nchest  and  shoulders,  and  draw  the  breath  of  life\\namid  long-drawn-out  agony  ?  I  think  he  would  have\\nmany  excuses  for  dying  even  before  mounting  the\\ncross  !\\nDeny,  now,  if  you  can,  that  Nature  is  very  generous\\nin  making  death  inevitable.  Many  men  have  been\\nprepared  to  enter  upon  still  more  shameful  bargains  :\\nto  betray  friends  in  order  to  live  longer  themselves,\\nor  voluntarily  to  debase  their  children  and  so  enjoy\\nthe  light  of  day  which  is  witness  of  all  their  sins,\\nWe  must  get  rid  of  this  craving  for  life,  and  learn  that\\nit  makes  no  difference  when  your  suffering  comes,\\nbecause  at  some  time  you  are  bound  to  suffer.  The\\npoint  is,  not  how  long  you  live,  but  how  nobly  you\\nlive.  And  often  this  living  nobly  means  that  you\\ncannot  live  long.     Farewell.\\n\\\"  Aeneid  xii.  646.\\n^  Infelix  lignum  (or  arbor)  is  the  cross.\\nTHE  EPISTLES  OF  SENEGA\\nCII.\\nSeneca  Lvcilio  svo  salvtem\\n1  Quomodo  molestus  est  iucundum  somnium  videnti\\nqui  excitat,  aufert  enim  voluptatem,  etiam  si  falsam,\\nefFectum  tamen  verae  habentem  ;  sic  epistula  tua\\nmihi  fecit  iniuriam.  Revocavit  enim  me  cogitationi\\naptae    traditum    et    iturum,    si    licuisset,    ulterius.\\n2  luvabat  de  aeternitate  animarum  quaerere,  immo\\nmehercules  credere.  Praebebam^  enim  me  facilem\\nopinionibus  magnorum  virorum  rem  gratissimam\\npromittentium  magis  quam  probantium.  Dabam\\nme  spei  tantae.  lam  eram  fastidio  mihi,  iam\\nreliquias  aetatis  infractae  contemnebam  in  immensum\\nillud  tempus  et  in  possessionem  omnis  aevi  trans-\\niturus ;  cum  subito  experrectus  ^  sum  epistula  tua\\naccepta  et  tam  bellum  somnium  perdidi.  Quod\\nrepetam,  si  te  dimisero,  et  redimam.\\n3  Negat  me  epistula  prima  totam  quaestionem  ex-\\nplicuisse,  in  qua  probare  conabar  id  quod  nostris\\nplacet,  claritatem,  quae  post  mortem  contingit,\\nbonum  esse.  Id  enim  me  non  solvisse,  quod  op-\\nponitur  nobis  :  **  Nullum/'  inquiunt,  **  bonum  ex\\ndistantibus.     Hoc   autem    ex   distantibus   constat.**\\n4  Quod  interrogas,  mi  Lucili,  eiusdem  quaestionis  est\\n^  praeheham  Buecheler  ;  credebam  BA.\\n^  experrectus  later  MSS.  ;  experfectiis  BA.\\n\\\"  Seneca,  worn  out  by  his  poUtical  experiences,  was  at\\nthis  time  not  less  than  sixty-seven  years  of  age.\\nEPISTLE  CII,\\nGIL  ON  THE  INTIMATIONS  OF  OUR\\nIMMORTALITY\\nJust  as  a  man  is  annoying  when  he  rouses  a\\ndreamer  of  pleasant  dreams  (for  he  is  spoihng  a\\npleasure  which  may  be  unreal  but  nevertheless  has\\nthe  appearance  of  reality),  even  so  your  letter  has\\ndone  me  an  inj ury .  For  it  brought  me  back  abruptly,\\nabsorbed  as  I  was  in  agreeable  meditation  and  ready\\nto  proceed  still  further  if  it  had  been  permitted  me.\\nI  was  taking  pleasure  in  investigating  the  immortality\\nof  souls,  nay,  in  beUeving  that  doctrine.  For  I  was\\nlending  a  ready  ear  to  the  opinions  of  the  great\\nauthors,  who  not  only  approve  but  promise  this  most\\npleasing  condition.  I  was  giving  myself  over  to\\nsuch  a  noble  hope  ;  for  I  was  already  weary  of\\nmyself,  beginning  already  to  despise  the  fragments\\nof  my  shattered  existence,^  and  feeling  that  I  was\\ndestined  to  pass  over  into  that  infinity  of  time  and\\nthe  heritage  of  eternity,  when  I  was  suddenly\\nawakened  by  the  receipt  of  your  letter,  and  lost  my\\nlovely  dream.  But,  if  I  can  once  dispose  of  you,  I\\nshall  reseek  and  rescue  it.\\nThere  was  a  remark,  at  the  beginning  of  your\\nletter,  that  I  had  not  explained  the  whole  problem —\\nwherein  I  was  endeavouring  to  prove  one  of  the\\nbeliefs  of  our  school,  that  the  renown  which  falls  to\\none's  lot  after  death  is  a  good  ;  for  I  had  not  solved\\nthe  problem  with  which  we  are  usually  confronted  :\\n**  No  good  can  consist  of  things  that  are  distinct\\nand  separate  ;  yet  renown  consists  of  such  things.\\\"\\nWhat  you  are  asking  about,  my  dear  Lucilius,\\nbelongs  to  another  topic  of  the  same  subject,  and  that\\nTHE  EPISTLES  OF  SENEGA\\nloci  alterius,  et  ideo  non  hoc  ^  tantum,  sed  alia  quoque\\neodem  ^  pertinentia  distuleram.  Quaedam  enim,\\nut  scis,  moralibus  ^  rationalia  inmixta  sunt.  Itaque\\nillam  partem  rectam  et  ad  mores  pertinentem  trac-\\ntavi  :  numquid  stultum  sit  ac  supervacuum  ultra\\nextremum  diem  cur  as  transmittere,  an  cadant  bona\\nnostra  nobiscum  nihilque  sit  eius,  qui  nullus  est,\\nan  ex  eo,  quod,  cum  erit,  sensuri  non  sumus,  ante-\\nquam  sit,  aliquis  fructus  percipi  ^  aut  peti  possit.\\n5  Haec  omnia  mores  spectant ;  itaque  suo  loco  posita\\nsunt.  At  quae  a  dialecticis  contra  banc  opinionem\\ndicuntur,  segreganda  fuerunt  et  ideo  seposita  sunt.\\nNunc,  quia  omnia  exigis,  omnia    quae   dicunt  per-\\n6  sequar,  deinde  singulis  occurram.  Nisi  aliquid  prae-\\ndixero,  intellegi  non  poterunt  quae  refellentur.\\nQuid  est,  quod  praedicere  ^  velim  ?  Quaedam  con-\\ntinua  corpora  esse,  ut  hominem ;  quaedam  esse\\ncomposita,  ut  navem,  domum,  omnia  denique,\\nquorum  diversae  partes  iunctura  in  unum  coactae\\nsunt ;  quaedam  ex  distantibus,  quorum  adhuc\\nmembra  separata  sunt,  tamquam  exercitus,  populus.\\nsenatus.  Illi  enim,  per  quos  ista  corpora  efficiuntur,\\niure  aut  officio  cohaerent,  natura  diducti  et  singuli\\nsunt.     Quid  est,  quod  etiamnunc  praedicere  velim  ?\\n7  Nullum  bonum  putamus  esse,  quod  ex  distantibus\\nconstat.     Uno  ^  enim  spiritu  unum  bonum  contineri\\n1  hoc  added  in  later  MSS.\\n2  eodem  later  MSS.  ;  om.  BA.\\n^  moralihus  later  MSS.  ;  moralia  BA.\\n*  percipi  later  MSS.  ;  percipit  BA.\\n*  praedicere  later  MSS.  :  praecidere  BA.\\n^  lino  later  MSS.  ;  unde  BA.\\n«  Seneca  is  perhaps  popularizing  the  Stoic  combinations^ —\\nTrapddeais  (juxtaposition),  /xI^ls  (mixture)  or  Kpdats  (fusion),  and\\nffvyxvo-Ls  (chemical  mixture).  C/.  E.  V.  Arnold,  Roman\\nStoicism,  p.  169.\\n\\n\\n============================================================\\n\\n\\n============================================================\\n\\n================================================================================\\n\\n=== LETTER 102 (length=75031) ===\\nLETTER 102:\\n============================================================\\n\\nLETTER 102\\n============================================================\\n\\nis  why  I  had  postponed  the  arguments,  not  only  on\\nthis  one  topic,  but  on  other  topics  which  also  covered\\nthe  same  ground.  For,  as  you  know,  certain  logical\\nquestions  are  mingled  with  ethical  ones.  Accord-\\ningly, I  handled  the  essential  part  of  my  subject\\nwhich  has  to  do  with  conduct — as  to  whether  it  is\\nfooUsh  and  useless  to  be  concerned  with  what  lies\\nbeyond  our  last  day,  or  whether  our  goods  die  with\\nus  and  there  is  nothing  left  of  him  who  is  no  more,\\nor  whether  any  profit  can  be  attained  or  attempted\\nbeforehand  out  of  that  which,  when  it  comes,  we\\nshall  not  be  capable  of  feeling.\\nAll  these  things  have  a  view  to  conduct,  and  there-\\nfore they  have  been  inserted  under  the  proper  topic.\\nBut  the  remarks  of  dialecticians  in  opposition  to  this\\nidea  had  to  be  sifted  out,  and  were  accordingly  laid\\naside.  Now  that  you  demand  an  answer  to  them\\nall,  I  shall  examine  all  their  statements,  and  then\\nrefute  them  singly.  Unless,  however,  I  make  a\\npreliminary  remark,  it  will  be  impossible  to  under-\\nstand my  rebuttals.  And  what  is  that  preliminary\\nremark  ?  Simply  this  :  there  are  certain  continuous\\nbodies,  such  as  a  man  ;  there  are  certain  composite\\nbodies, — as  ships,  houses,  and  everything  which  is\\nthe  result  of  joining  separate  parts  into  one  sum\\ntotal :  there  are  certain  others  made  up  of  things\\nthat  are  distinct,^  each  member  remaining  separate —\\nlike  an  army,  a  populace, or  a  senate.  For  the  persons\\nwho  go  to  make  up  such  bodies  are  united  by  virtue\\nof  law  or  function  ;  but  by  their  nature  they  are\\ndistinct  and  individual.  Well ,  what  further  prefatory\\nremarks  do  I  still  wish  to  make  ?  Simply  this  :  we\\nbelieve  that  nothing  is  a  good,  if  it  be  composed  of\\nthings  that  are  distinct.  For  a  single  good  should\\nbe  checked  and  controlled  by  a  single  soul ;  and  the\\nTHE  EPISTLES  OF  SENEGA\\nac  regi  debet,  unum  esse  unius  boni  principale.  Hoc\\nsi  quando  desideraveris,  per  se  probatur  ;  interim\\nponendum  fuit,  quia  in  nos  ^  nostra  tela  mittuntur.\\n8  **  Dieitis/'  inquit,  **  nullum  bonum  ex  distantibus\\nesse  ?  Claritas  autem  ista  bonorum  virorum  secunda\\nopinio  est.  Nam  quomodo  fama  non  est  unius  sermo\\nnee  infamia  unius  mala  existimatio,  sic  nee  claritas\\nuni  bono  placuisse.  Consentire  in  hoc  plures  insignes\\net  spectabiles  viri  debent,  ut  claritas  sit.  Haec  autem\\nex   iudiciis   plurium  ^   efRcitur,   id   est  distantium ;\\n9  ergo  non  est  bonum.  Claritas/'  inquit,  **  laus  est  a\\nbonis  bono  reddita  ;  laus  oratio,  vox  est  aliquid  signi-\\nficans ;  vox  est  autem,  licet  virorum  sit  bonorum,  non  ^\\nbonum.  Nee  enim  quicquid  vir  bonus  facit,  bonum\\nest.  Nam  et  plaudit  et  sibilat,  sed  nee  plausum\\nquisquam  nee  sibilum,  licet  omnia  eius  admiretur\\net  laudet,  bonum  dicit,  non  magis  quam  sternu-\\nmentum  aut  tussim.     Ergo  claritas  bonum  non  est.\\n10  Ad  summam  dicite  nobis,  utrum  laudantis  an  laudati\\nbonum  sit :  si  laudati  *  bonum  esse  dicitis,  tam\\nridiculam  rem  facitis,  quam  si  adfirmetis  meum  esse,\\nquod  alius  bene  valeat.  Sed  laudare  dignos  honesta\\nactio  est ;   ita  laudantis  bonum  est,  cuius  actio  est,\\n^  nos  added  by  Schweighaeuser.\\n^  plurium  later  MSS.  ;  plurimum  BA.\\n^  bonorum  non  inserted  by  Erasmus.\\n*  laudati  Madvig  ;  laudantis  BA.\\n^  i.e.,  the  arguments  of  the  Stoics.\\nEPISTLE  CIL\\nessential  quality  of  each  single  good  should  be  single.\\nThis  can  be  proved  of  itself  whenever  you  desire ;\\nin  the  meanwhile,  however,  it  had  to  be  laid  aside,\\nbecause  our  own  weapons  ^  are  being  hurled  at  us.\\nOpponents  speak  thus  :  **  You  say,  do  you,  that\\nno  good  can  be  made  up  of  things  that  are\\ndistinct  ?  Yet  this  renown,  of  which  you  speak,  is\\nsimply  the  favourable  opinion  of  good  men.  For\\njust  as  reputation  does  not  consist  of  one  person's\\nremarks,  and  as  ill  repute  does  not  consist  of  one\\nperson's  disapproval,  so  renown  does  not  mean  that\\nwe  have  merely  pleased  one  good  person.  In  order\\nto  constitute  renown,  the  agreement  of  many\\ndistinguished  and  praiseworthy  men  is  necessary.\\nBut  this  results  from  the  decision  of  a  number —\\nin  other  words,  of  persons  who  are  distinct.  There-\\nfore, it  is  not  a  good.  You  say,  again,  that  renown\\nis  the  praise  rendered  to  a  good  man  by  good  men.\\nPraise  means  speech  :  now  speech  is  utterance  with\\na  particular  meaning ;  and  utterance,  even  from  the\\nlips  of  good  men,  is  not  a  good  in  itself.  For  any\\nact  of  a  good  man  is  not  necessarily  a  good  ;  he  shouts\\nhis  applause  and  hisses  his  disapproval,  but  one  does\\nnot  call  the  shouting  or  the  hissing  good — although\\nhis  entire  conduct  may  be  admired  and  praised — any\\nmore  than  one  would  applaud  a  sneeze  or  a  cough.\\nTherefore,  renown  is  not  a  good.  Finally,  tell  us\\nwhether  the  good  belongs  to  him  who  praises,  or  to\\nhim  who  is  praised  :  if  you  say  that  the  good  belongs\\nto  him  who  is  praised,  you  are  on  as  foolish  a  quest\\nas  if  you  were  to  maintain  that  my  neighbour's\\ngood  health  is  my  own.  But  to  praise  worthy  men\\nis  an  honourable  action  ;  thus  the  good  is  exclusively\\nthat  of  the  man  who  does  the  praising,  of  the  man\\nwho  performs  the  action,  and  not  of  us,  who  are\\nTHE  EPISTLES  OF  SENEGA\\nnon  nostrum,  qui   laudamur.      Atqui   hoc   quaere*\\nbatur/'\\n11  Respondebo  nunc  singulis  cursim.  Primum,  an  sit\\naliquod  ex  distantibus  bonum,  etiamnunc  quaeritur\\net  pars  utraque  sententias  habet.  Deinde  claritas\\ndesiderat  multa  sufFragia  ?  Potest  et  unius  boni  viri\\niudicio  esse  contenta  ;  unus  nos  ^  bonus  bonos  iudicat.\\n12  **  Quid  ergo  ?  \\\"  inquit,  **  et  fama  erit  unius  hominis\\nexistimatio  et  infamia  unius  malignus  sermo  ?\\nGloriam  quoque,\\\"  inquit,  **  latius  fusam  intellego,\\nconsensum  enim  multorum  exigit.\\\"  Diversa  horum\\ncondicio  est  et  illius.  Quare  ?  Quia,  si  de  me  bene\\nvir  bonus  sentit,  eodem  loco  sum,  quo  si  omnes\\nboni  idem  sentirent ;  omnes  enim,  si  me  cognoverint,\\nidem  sentient.  Par  illis  idemque  indicium  est,\\naeque  vero  inficiscitur.  Dissidere  non  possunt ;  ita\\npro  eo  est,  ac  si  omnes  idem  sentiant,  quia  aliud\\n13  sentire  non  possunt.  **  Ad  gloriam  aut  famam  non\\nest  satis  unius  opinio.'*  Illic  idem  potest  una  sen-\\ntentia,  quod  omnium,  quia  omnium,  si  perrogetur,\\nuna  erit ;  hie  diversa  dissimilium  indicia  sunt.\\nDifficiles  adfectus,  dubia  omnia  invenies,  levia,\\nsuspecta.  Putas  tu  posse  unam  omnium  esse  sen-\\ntentiam  ?  Non  est  unius  una  sententia.  lUi  placet\\nverum,  veritatis  una  vis,  una  facies  est ;    apud  hos\\n^  unus  nos  Hense  ;  nos  BA.\\n**  t.^.,  of  the  unus  vir  bonus,  as  contrasted  with  the  many\\nEPISTLE  Gil.\\nbeing  praised.    And  yet  this  was  the  question  under\\ndiscussion.\\\"\\nI  shall  now  answer  the  separate  objections  hurriedly.\\nThe  first  question  still  is,  whether  any  good  can\\nconsist  of  things  that  are  distinct — and  there  are\\nvotes  cast  on  both  sides.  Again,  does  renown  need\\nmany  votes  ?  Renown  can  be  satisfied  with  the\\ndecision  of  one  good  man  :  it  is  one  good  man  who\\ndecides  that  we  are  good.  Then  the  retort  is  :\\n**  What !  Would  you  define  reputation  as  the  esteem\\nof  one  individual,  and  ill-repute  as  the  rancorous\\nchatter  of  one  man  ?  Glory,  too,  we  take  to  be  more\\nwidespread,  for  it  demands  the  agreement  of  many\\nmen.'*  But  the  position  of  the  **  many  \\\"  is  different\\nfrom  that  of  **  the  one.*'  And  why  ?  Because,\\nif  the  good  man  thinks  well  of  me,  it  practically\\namounts  to  my  being  thought  well  of  by  all  good\\nmen  ;  for  they  will  all  think  the  same,  if  they  know\\nme.  Their  judgment  is  alike  and  identical;  the\\neffect  of  truth  on  it  is  equal.  They  cannot  dis-\\nagree, which  means  that  they  would  all  hold  the\\nsame  view,  being  unable  to  hold  different  views.\\n**  One  man's  opinion,'*  you  say,  **  is  not  enough  to\\ncreate  glory  or  reputation.\\\"  In  the  former  case,^  one\\njudgment  is  a  universal  judgment,  because  all,  if\\nthey  were  asked,  would  hold  one  opinion  ;  in  the\\nother  case,  however,  men  of  dissimilar  character\\ngive  divergent  judgments.  You  will  find  perplexing\\nemotions — everything  doubtful,  inconstant,  untrust-\\nworthy. And  can  you  suppose  that  all  men  are\\nable  to  hold  one  opinion  ?  Even  an  individual  does\\nnot  hold  to  a  single  opinion.  With  the  good  man  it\\nis  truth  that  causes  belief,  and  truth  has  but  one\\nfunction  and  one  likeness  ;  while  among  the  second\\nclass  of  which  I  spoke,  the  ideas  with  which  they\\nTHE  EPISTLES  OF  SENECA\\nfalsa  sunt,  quibus  adsentiuntur.     Numquam  autem\\n14  falsis  constantia  est :  variantur  et  dissident.  **  Sed\\nlaus/'  inquit,  **  nihil  aliud  quam  vox  est,  vox  autem\\nbonum  non  est.\\\"  Cum  dicunt^  claritatem  esse\\nlaudem  bonorum  a  bonis  redditam,^  non  ad  vocem\\nreferunt,  sed  ad  sententiam.  Licet  enim  vir  bonus\\ntaceat,    sed    aliquem    iudieet    dignum    laude    esse,\\n15  laudatus  est.  Praeterea  aliud  est  laus,  aliud  laudatio,\\nhaee  et  vocem  exigit.  Itaque  nemo  dicit  laudem\\nfunebrem,  sed  laudationem,  cuius  officium  oratione\\nconstat.  Cum  dicimus  aliquem  laude  dignum,  non\\nverba  illi  benigna  hominum,  sed  indicia  promittimus.\\nErgo  laus  etiam  taciti  est  bene  sentientis  ac  bonum\\nvirum  apud  se  laudantis.\\n16  Deinde,  ut  dixi,  ad  animum  refertur  laus,  non  ad\\nverba,  quae  conceptam  laudem  egerunt  et  in  noti-\\ntiam^  plurium  emittunt.  Laudat  qui  laudandum\\nesse  iudicat.  Cum  tragicus  ille  apud  nos  ait  magnifi-\\ncum  esse  **  laudari  a  laudato  viro,*'  laude  digno  ait.\\nEt  cum  aeque  antiquus  poeta  ait  **  laus  alit  artis,\\\"  *\\nnon  laudationem  dicit,  quae  corrumpit  artes.  Nihil\\nenim  aeque  et  eloquentiam  et  omne  aliud  studium\\nauribus  deditum  vitiavit  quam  popularis  adsensio.\\n17  Fama  vocem  utique  desiderat,  claritas  potest  etiam  ^\\ncitra    vocem    contingere   contenta    iudicio.      Plena\\n^  dicunt  Lipsius  ;  dicant  BA.\\n^  redditam  later  MSS.  ;  reddi  iam  BA.\\n^  in  notiiiayn  later  MSS.  ;  innocentiam  BA.\\n*  alit  artes  Erasmus  ;  alitteris  BA.\\n^  etiam  Buecheler  ;  enhn  BA.\\n*»  i.e.^  the  Stoics.\\n^  Naevius,  quoted  by  Cicero,  Tusc,  Disp.  iv.  31  (of  Hector) :\\nlaetus  sum\\nlaudari  me  abs  te,  pater,  laudato  viro.\\n*  A    commonplace    sentiment,    found,    e.g»,    in    Cicero,\\nTusc,  Disp.  i.  2,  4>,\\nEPISTLE  CIL\\nagree  are  unsound.  Moreover,  those  who  are  false\\nare  never  steadfast :  they  are  irregular  and  discord-\\nant. **  But  praise/*  says  the  objector,  \\\"is  nothing\\nbut  an  utterance,  and  an  utterance  is  not  a  good.\\\"\\nWhen  they  ^  say  that  renown  is  praise  bestowed  on\\nthe  good  by  the  good,  what  they  refer  to  is  not  an\\nutterance  but  a  judgment.  For  a  good  man  may\\nremain  silent ;  but  if  he  decides  that  a  certain  person\\nis  worthy  of  praise,  that  person  is  the  object  of\\npraise.  Besides,  praise  is  one  thing,  and  the  giving\\nof  praise  another  ;  the  latter  demands  utterance  also.\\nHence  no  one  speaks  of  **  a  funeral  praise,\\\"  but  says\\n**  praise  -  giving  \\\"  —  for  its  function  depends  upon\\nspeech.  And  when  we  say  that  a  man  is  worthy  of\\npraise,  we  assure  human  kindness  to  him,  not  in\\nwords,  but  in  judgment.  So  the  good  opinion,  even\\nof  one  who  in  silence  feels  inward  approval  of  a  good\\nman,  is  praise.\\nAgain,  as  I  have  said,  praise  is  a  matter  of  the\\nmind  rather  than  of  the  speech  ;  for  speech  brings\\nout  the  praise  that  the  mind  has  conceived,  and\\npublishes  it  forth  to  the  attention  of  the  many.  To\\njudge  a  man  worthy  of  praise,  is  to  praise  him.  And\\nwhen  our  tragic  poet  ^  sings  to  us  that  it  is  wonderful\\n\\\"  to  be  praised  by  a  well-praised  hero,\\\"  he  means,\\n\\\"  by  one  who  is  worthy  of  praise.\\\"  Again,  when  an\\nequally  venerable  bard  says  :  ^  **  Praise  nurtureth\\nthe  arts,\\\"  he  does  not  mean  the  giving  of  praise,  for\\nthat  spoils  the  arts.  Nothing  has  corrupted  ora.tory\\nand  all  other  studies  that  depend  on  hearing  so\\nmuch  as  popular  approval.^  Reputation  necessarily\\ndemands  words,  but  renown  can  be  content  with\\nmen's  judgments,  and  suffice  without  the  spoken\\n^  C/.  Ep,  xl.  4  haec  popularis  (oratio)  nihil  habet  veri*\\nTHE  EPISTLES  OF  SENECA\\nest  non  tantum  inter  tacentis,  sed  etiam  inter  re-\\nclamantis.  Quid  intersit  inter  claritatem  et  gloriam\\ndicam  :     gloria   multorum   iudiciis   constat,   claritas\\n18  bonorum.  **  Cuius/*  inquit,  **  bonum  est  claritas,  id\\nest  laus  bono  a  bonis  reddita  ?  Utrum  laudati  an\\nlaudantis  ?  '*  Utriusque.  Meum,  qui  laudor  ;  quia\\nnatura  me^  ajuantem  omnium  genuit,  et  bene\\nfecisse  gaudeo,  et  gratos  me  invenisse  virtutum\\ninterpretes  laetor  ;  hoc  plurium  ^  bonum  est,  quod\\ngrati  sunt,  sed  et  meum.  Ita  enim  animo  conpositus\\nsum,    ut^    aliorum   bonum    meum    iudicem,    utique\\n19  eorum,  quibus  ipse*  sum  boni  causa.  Est  istud\\nlaudantium  bonum,  virtu te  enim  geritur  ;  omnis\\nautem  virtutis  actio  bonum  est.  Hoc  contingere\\nillis  non  potuisset,  nisi  ego  talis  essem.  Itaque\\nutriusque  bonum  est  merito  laudari,  tam  mehercules\\nquam  bene  iudicasse  iudicantis  bonum  est  et  eius,\\nsecundum  quem  iudicatum  est.  Numquid  dubitas,\\nquin  iustitia  et  habentis  bonum  sit  et  autem  sit  eius,\\ncui  debitum  solvit  ?  Merentem  laudare  iustitia  est ;\\nergo  utriusque  bonum  est.\\n20  Cavillatoribus  istis  abunde  responderimus.^  Sed\\nnon  debet  hoc  nobis  esse  propositum  arguta  disserere\\net  philosophiam  in  has  angustias  ex  sua  maiestate\\ndetrahere  ;  quanto  satius  est  ire  aperta  ^  via  et  recta\\nquam  sibi  ipsum  flexus  disponere,  quos  cum  magna\\n^  natura  me  later  MSS. ;  naturam  mea  BA.\\n*  plurium  later  MSS.  ;  plurimum  BA.\\n8  ut  later  MSS.  ;  et  BA.\\n*  ipse  or  istius  later  MSS. ;  iste  BA.\\n'  responderimus  Pincianus  ;  respondebimus  BA\\n*  aperta  later  MSS. ;  aperte  BA},\\nEPISTLE  on.\\nword.  It  is  satisfied  not  only  amid  silent  approval,\\nbut  even  in  the  face  of  open  protest.  There  is,  in\\nmy  opinion,  this  difference  between  renown  and\\nglory — the  latter  depends  upon  the  judgments  of\\nthe  many  ;  but  renown  on  the  judgments  of  good\\nmen.  The  retort  comes  :  **  But  whose  good  is  this\\nrenown,  this  praise  rendered  to  a  good  man  by  good\\nmen  ?  Is  it  of  the  one  praised,  or  of  the  one  who\\npraises  ?  *'  Of  both,  I  say.  It  is  my  own  good,  in  that\\nI  am  praised,  because  I  am  naturally  born  to  love  all\\nmen,  and  I  rejoice  in  having  done  good  deeds  and\\ncongratulate  myself  on  having  found  men  who  express\\ntheir  ideas  of  my  virtues  with  gratitude  ;  that  they\\nare  grateful,  is  a  good  to  the  many,  but  it  is  a  good\\nto  me  also.  For  my  spirit  is  so  ordered  that  I  can\", \"exit_code\": 0, \"error\": null}",
+          "tool_call_id": "cb11f940-0ee6-40fa-8052-9015a0351a05"
+        },
+        {
+          "role": "assistant",
+          "content": "The text is very long and has OCR-style spacing issues. Let me extract each letter cleanly using Python.",
+          "tool_calls": [
+            {
+              "id": "e884a7b5-b132-4a2a-99a6-eb597e2b9343",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"python3 << 'PYEOF'\\nimport json\\nwith open('/tmp/seneca_letter_boundaries.json', 'r') as f:\\n    data = json.load(f)\\n\\nfor k in ['101', '102', '103', '104', '105']:\\n    letter = data[k]\\n    # Clean up the excessive spacing\\n    import re\\n    # Fix the double-spaced OCR issue\\n    cleaned = re.sub(r'  +', ' ', letter)\\n    # Write to temp file\\n    with open(f'/tmp/letter_{k}_clean.txt', 'w') as out:\\n        out.write(cleaned)\\n    print(f'Letter {k}: {len(cleaned)} chars')\\n    # Print first 30 lines\\n    lines = cleaned.split('\\\\n')\\n    for line in lines[:30]:\\n        print(line)\\n    print('...')\\n    print()\\nPYEOF\\n\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"Letter 101: 9120 chars\\nLETTER 101:\\n============================================================\\n\\nLETTER 101\\n============================================================\\n\\nsteals along in its place, and the fear of death, a curse\\nwhich lays a curse upon everything else. Thence\\ncame that most debased of prayers, in which\\nMaecenas ^ does not refuse to suffer weakness,\\ndeformity, and as a climax the pain of crucifixion —\\nprovided only that he may prolong the breath of life\\namid these sufferings : ^\\nFashion me with a palsied hand,\\nWeak of foot, and a cripple ;\\nBuild upon me a crook-backed hump ;\\nShake my teeth till they rattle ;\\nAll is well, if my life remains.\\nSave, oh, save it, I pray you.\\nThough I sit on the piercing cross !\\nThere he is, praying for that which, if it had be-\\nfallen him, would be the most pitiable thing in the\\nworld ! And seeking a postponement of suffering, as\\nif he were asking for life ! I should deem him most\\ndespicable had he wished to live up to the very time of\\ncrucifixion : ** Nay,*' he cries, ** you may weaken my\\nbody if you will only leave the breath of life in my\\nbattered and ineffective carcase T* ** Maim me if\\nyou will, but allow me, misshapen and deformed as I\\nmay be, just a little more time in the world ! You\\n...\\n\\nLetter 102: 64881 chars\\nLETTER 102:\\n============================================================\\n\\nLETTER 102\\n============================================================\\n\\nis why I had postponed the arguments, not only on\\nthis one topic, but on other topics which also covered\\nthe same ground. For, as you know, certain logical\\nquestions are mingled with ethical ones. Accord-\\ningly, I handled the essential part of my subject\\nwhich has to do with conduct — as to whether it is\\nfooUsh and useless to be concerned with what lies\\nbeyond our last day, or whether our goods die with\\nus and there is nothing left of him who is no more,\\nor whether any profit can be attained or attempted\\nbeforehand out of that which, when it comes, we\\nshall not be capable of feeling.\\nAll these things have a view to conduct, and there-\\nfore they have been inserted under the proper topic.\\nBut the remarks of dialecticians in opposition to this\\nidea had to be sifted out, and were accordingly laid\\naside. Now that you demand an answer to them\\nall, I shall examine all their statements, and then\\nrefute them singly. Unless, however, I make a\\npreliminary remark, it will be impossible to under-\\nstand my rebuttals. And what is that preliminary\\nremark ? Simply this : there are certain continuous\\nbodies, such as a man ; there are certain composite\\nbodies, — as ships, houses, and everything which is\\n...\\n\\nLetter 103: 6214 chars\\nLETTER 103:\\n============================================================\\n\\nLETTER 104\\n============================================================\\n\\nboth : ** If Caesar wins, I slay myself ; if Pompey,\\nI go into exile/' What was there for a man to fear\\nwho, whether in defeat or in victory, had assigned to\\nhimself a doom which might have been assigned to\\nhim by his enemies in their utmost rage ? So he\\ndied by his own decision.\\nYou see that man can endure toil : Cato, on foot,\\nled an army through African deserts. You see that\\nthirst can be endured : he marched over sun-baked\\nhills, dragging the remains of a beaten army and\\nwith no train of supplies, undergoing lack of water\\nand wearing a heavy suit of armour ; always the last\\nto drink of the few springs which they chanced to\\nfind. You see that honour, and dishonour too, can\\nbe despised : for they report that on the very day\\nwhen Cato was defeated at the elections, he played a\\ngame of ball. You see also that man can be free from\\nfear of those above him in rank : for Cato attacked\\nCaesar and Pompey simultaneously, at a time when\\nnone dared fall foul of the one without endeavouring\\nto oblige the other. You see that death can be\\nscorned as well as exile ; Cato inflicted exile upon\\nhimself and finally death,\\\" and war all the while.\\nAnd so, if only we are willing to withdraw our necks\\n...\\n\\nLetter 104: 9760 chars\\nLETTER 104:\\n============================================================\\n\\nLETTER 105\\n============================================================\\n\\ndisposition will guarantee you that ; men should\\nknow that you are the sort of person who can be\\noffended without danger ; and your reconciliation\\nshould be easy and sure. Moreover, it is as trouble-\\nsome to be feared at home as abroad ; it is as bad\\nto be feared by a slave as by a gentleman. For\\nevery one has strength enough to do you some harm.\\nBesides, he who is feared, fears also ; no one has\\nbeen able to arouse terror and live in peace of mind.\\nContempt remains to be discussed. He who has\\nmade this quality an adjunct of his own personality,\\nwho is despised because he wishes to be despised\\nand not because he must be despised, has the measure\\nof contempt under his control. Any inconveniences\\nin this respect can be dispelled by honourable occupa-\\ntions and by friendships with men who have influence\\nwith an influential person ; with these men it will\\nprofit you to engage but not to entangle yourself,\\nlest the cure may cost you more than the risk.\\nNothing, however, will help you so much as keeping\\nstill — talking very little with others, and as much\\nas may be with yourself. For there is a sort of\\ncharm about conversation, something very subtle\\nand coaxing, which, like intoxication or love, draws\\n...\\n\\nLetter 105: 6069 chars\\nLETTER 105:\\n============================================================\\n\\nLETTER 106\\n============================================================\\n\\nits branches — spite, hatred, pride ; and so also\\nare goods, first because they are opposite poles of\\nthe bad, and second because they will manifest to\\nyou the same symptoms. Do you not see how a\\nspirit of bravery makes the eye flash ? How pru-\\ndence tends towards concentration ? How reverence\\nproduces moderation and tranquillity ? How joy\\nproduces calm ? How sternness begets stiffness ?\\nHow gentleness produces relaxation ? These qualities\\nare therefore bodily ; for they change the tones and\\nthe shapes of substances, exercising their own power\\nin their own kingdoms.\\nNow all the virtues which I have mentioned are\\ngoods, and so are their results. Have you any doubt\\nthat whatever can touch is corporeal ?\\nNothing but body can touch or be touched,\\nas Lucretius^ says. Moreover, such changes as I\\nhave mentioned could not affect the body without\\ntouching it. Therefore, they are bodily. Further-\\nmore, any object that has power to move, force,\\nrestrain, or control, is corporeal. Come now ! Does\\nnot fear hold us back ? Does not boldness drive us\\nahead ? Bravery spur us on, and give us momentum ?\\nRestraint rein us in and call us back ? Joy raise\\n...\", \"exit_code\": 0, \"error\": null}",
+          "tool_call_id": "e884a7b5-b132-4a2a-99a6-eb597e2b9343"
+        },
+        {
+          "role": "assistant",
+          "content": "I see the issue — letters 103, 104, and 105 contain the WRONG letter text (103 has Letter 104's content, 104 has Letter 105's content, 105 has Letter 106's content). This is a bug in the boundary extraction. Let me look more carefully at the raw data to fix this.",
+          "tool_calls": [
+            {
+              "id": "77c4d0f1-17e1-450f-80c5-083de245ec77",
+              "type": "function",
+              "function": {
+                "name": "terminal",
+                "arguments": "{\"command\":\"python3 << 'PYEOF'\\nimport json\\nwith open('/tmp/seneca_letter_boundaries.json', 'r') as f:\\n    data = json.load(f)\\n\\n# Check what the actual content is for keys 103-105\\nfor k in ['103', '104', '105']:\\n    letter = data[k]\\n    import re\\n    cleaned = re.sub(r'  +', ' ', letter)\\n    # Find what letter number is actually in the content\\n    lines = cleaned.split('\\\\n')\\n    # Print first 10 non-empty lines\\n    count = 0\\n    for line in lines:\\n        if line.strip():\\n            print(f'[{k}] {line.strip()}')\\n            count += 1\\n            if count >= 10:\\n                break\\n    print()\\nPYEOF\\n\"}"
+              }
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "name": "terminal",
+          "content": "{\"output\": \"[103] LETTER 103:\\n[103] ============================================================\\n[103] LETTER 104\\n[103] ============================================================\\n[103] both : ** If Caesar wins, I slay myself ; if Pompey,\\n[103] I go into exile/' What was there for a man to fear\\n[103] who, whether in defeat or in victory, had assigned to\\n[103] himself a doom which might have been assigned to\\n[103] him by his enemies in their utmost rage ? So he\\n[103] died by his own decision.\\n\\n[104] LETTER 104:\\n[104] ============================================================\\n[104] LETTER 105\\n[104] ============================================================\\n[104] disposition will guarantee you that ; men should\\n[104] know that you are the sort of person who can be\\n[104] offended without danger ; and your reconciliation\\n[104] should be easy and sure. Moreover, it is as trouble-\\n[104] some to be feared at home as abroad ; it is as bad\\n[104] to be feared by a slave as by a gentleman. For\\n\\n[105] LETTER 105:\\n[105] ============================================================\\n[105] LETTER 106\\n[105] ============================================================\\n[105] its branches — spite, hatred, pride ; and so also\\n[105] are goods, first because they are opposite poles of\\n[105] the bad, and second because they will manifest to\\n[105] you the same symptoms. Do you not see how a\\n[105] spirit of bravery makes the eye flash ? How pru-\\n[105] dence tends towards concentration ? How reverence\", \"exit_code\": 0, \"error\": null}",
+          "tool_call_id": "77c4d0f1-17e1-450f-80c5-083de245ec77"
+        }
+      ],
+      "tools": [
+        {
+          "type": "function",
+          "function": {
+            "name": "patch",
+            "description": "Targeted find-and-replace edits in files. Use this instead of sed/awk in terminal. Uses fuzzy matching (9 strategies) so minor whitespace/indentation differences won't break it. Returns a unified diff. Auto-runs syntax checks after editing.\n\nREPLACE MODE (mode='replace', default): find a unique string and replace it. REQUIRED PARAMETERS: mode, path, old_string, new_string.\nPATCH MODE (mode='patch'): apply V4A multi-file patches for bulk changes. REQUIRED PARAMETERS: mode, patch.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "replace",
+                    "patch"
+                  ],
+                  "description": "Edit mode. 'replace' (default): requires path + old_string + new_string. 'patch': requires patch content only.",
+                  "default": "replace"
+                },
+                "path": {
+                  "type": "string",
+                  "description": "REQUIRED when mode='replace'. File path to edit."
+                },
+                "old_string": {
+                  "type": "string",
+                  "description": "REQUIRED when mode='replace'. Exact text to find and replace. Must be unique in the file unless replace_all=true. Include surrounding context lines to ensure uniqueness."
+                },
+                "new_string": {
+                  "type": "string",
+                  "description": "REQUIRED when mode='replace'. Replacement text. Pass empty string '' to delete the matched text."
+                },
+                "replace_all": {
+                  "type": "boolean",
+                  "description": "Replace all occurrences instead of requiring a unique match (default: false)",
+                  "default": false
+                },
+                "patch": {
+                  "type": "string",
+                  "description": "REQUIRED when mode='patch'. V4A format patch content. Format:\n*** Begin Patch\n*** Update File: path/to/file\n@@ context hint @@\n context line\n-removed line\n+added line\n*** End Patch"
+                }
+              },
+              "required": [
+                "mode"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "process",
+            "description": "Manage background processes started with terminal(background=true). Actions: 'list' (show all), 'poll' (check status + new output), 'log' (full output with pagination), 'wait' (block until done or timeout), 'kill' (terminate), 'write' (send raw stdin data without newline), 'submit' (send data + Enter, for answering prompts), 'close' (close stdin/send EOF).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "list",
+                    "poll",
+                    "log",
+                    "wait",
+                    "kill",
+                    "write",
+                    "submit",
+                    "close"
+                  ],
+                  "description": "Action to perform on background processes"
+                },
+                "session_id": {
+                  "type": "string",
+                  "description": "Process session ID (from terminal background output). Required for all actions except 'list'."
+                },
+                "data": {
+                  "type": "string",
+                  "description": "Text to send to process stdin (for 'write' and 'submit' actions)"
+                },
+                "timeout": {
+                  "type": "integer",
+                  "description": "Max seconds to block for 'wait' action. Returns partial output on timeout.",
+                  "minimum": 1
+                },
+                "offset": {
+                  "type": "integer",
+                  "description": "Line offset for 'log' action (default: last 200 lines)"
+                },
+                "limit": {
+                  "type": "integer",
+                  "description": "Max lines to return for 'log' action",
+                  "minimum": 1
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "description": "Read a text file with line numbers and pagination. Use this instead of cat/head/tail in terminal. Output format: 'LINE_NUM|CONTENT'. Suggests similar filenames if not found. Use offset and limit for large files. Reads exceeding ~100K characters are rejected; use offset and limit to read specific sections of large files. NOTE: Cannot read images or binary files — use vision_analyze for images.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Path to the file to read (absolute, relative, or ~/path)"
+                },
+                "offset": {
+                  "type": "integer",
+                  "description": "Line number to start reading from (1-indexed, default: 1)",
+                  "default": 1,
+                  "minimum": 1
+                },
+                "limit": {
+                  "type": "integer",
+                  "description": "Maximum number of lines to read (default: 500, max: 2000)",
+                  "default": 500,
+                  "maximum": 2000
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "search_files",
+            "description": "Search file contents or find files by name. Use this instead of grep/rg/find/ls in terminal. Ripgrep-backed, faster than shell equivalents.\n\nContent search (target='content'): Regex search inside files. Output modes: full matches with line numbers, file paths only, or match counts.\n\nFile search (target='files'): Find files by glob pattern (e.g., '*.py', '*config*'). Also use this instead of ls — results sorted by modification time.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pattern": {
+                  "type": "string",
+                  "description": "Regex pattern for content search, or glob pattern (e.g., '*.py') for file search"
+                },
+                "target": {
+                  "type": "string",
+                  "enum": [
+                    "content",
+                    "files"
+                  ],
+                  "description": "'content' searches inside file contents, 'files' searches for files by name",
+                  "default": "content"
+                },
+                "path": {
+                  "type": "string",
+                  "description": "Directory or file to search in (default: current working directory)",
+                  "default": "."
+                },
+                "file_glob": {
+                  "type": "string",
+                  "description": "Filter files by pattern in grep mode (e.g., '*.py' to only search Python files)"
+                },
+                "limit": {
+                  "type": "integer",
+                  "description": "Maximum number of results to return (default: 50)",
+                  "default": 50
+                },
+                "offset": {
+                  "type": "integer",
+                  "description": "Skip first N results for pagination (default: 0)",
+                  "default": 0
+                },
+                "output_mode": {
+                  "type": "string",
+                  "enum": [
+                    "content",
+                    "files_only",
+                    "count"
+                  ],
+                  "description": "Output format for grep mode: 'content' shows matching lines with line numbers, 'files_only' lists file paths, 'count' shows match counts per file",
+                  "default": "content"
+                },
+                "context": {
+                  "type": "integer",
+                  "description": "Number of context lines before and after each match (grep mode only)",
+                  "default": 0
+                }
+              },
+              "required": [
+                "pattern"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "terminal",
+            "description": "Execute shell commands on a Linux environment. Filesystem usually persists between calls.\n\nDo NOT use cat/head/tail to read files — use read_file instead.\nDo NOT use grep/rg/find to search — use search_files instead.\nDo NOT use ls to list directories — use search_files(target='files') instead.\nDo NOT use sed/awk to edit files — use patch instead.\nDo NOT use echo/cat heredoc to create files — use write_file instead.\nReserve terminal for: builds, installs, git, processes, scripts, network, package managers, and anything that needs a shell.\n\nForeground (default): Commands return INSTANTLY when done, even if the timeout is high. Set timeout=300 for long builds/scripts — you'll still get the result in seconds if it's fast. Prefer foreground for short commands.\nBackground: Set background=true to get a session_id. Two patterns:\n  (1) Long-lived processes that never exit (servers, watchers).\n  (2) Long-running tasks with notify_on_complete=true — you can keep working on other things and the system auto-notifies you when the task finishes. Great for test suites, builds, deployments, or anything that takes more than a minute.\nFor servers/watchers, do NOT use shell-level background wrappers (nohup/disown/setsid/trailing '&') in foreground mode. Use background=true so Hermes can track lifecycle and output.\nAfter starting a server, verify readiness with a health check or log signal, then run tests in a separate terminal() call. Avoid blind sleep loops.\nUse process(action=\"poll\") for progress checks, process(action=\"wait\") to block until done.\nWorking directory: Use 'workdir' for per-command cwd.\nPTY mode: Set pty=true for interactive CLI tools (Codex, Claude Code, Python REPL).\n\nDo NOT use vim/nano/interactive tools without pty=true — they hang without a pseudo-terminal. Pipe git output to cat if it might page.\n",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "command": {
+                  "type": "string",
+                  "description": "The command to execute on the VM"
+                },
+                "background": {
+                  "type": "boolean",
+                  "description": "Run the command in the background. Two patterns: (1) Long-lived processes that never exit (servers, watchers). (2) Long-running tasks paired with notify_on_complete=true — you can keep working and get notified when the task finishes. For short commands, prefer foreground with a generous timeout instead.",
+                  "default": false
+                },
+                "timeout": {
+                  "type": "integer",
+                  "description": "Max seconds to wait (default: 180, foreground max: 600). Returns INSTANTLY when command finishes — set high for long tasks, you won't wait unnecessarily. Foreground timeout above 600s is rejected; use background=true for longer commands.",
+                  "minimum": 1
+                },
+                "workdir": {
+                  "type": "string",
+                  "description": "Working directory for this command (absolute path). Defaults to the session working directory."
+                },
+                "pty": {
+                  "type": "boolean",
+                  "description": "Run in pseudo-terminal (PTY) mode for interactive CLI tools like Codex, Claude Code, or Python REPL. Only works with local and SSH backends. Default: false.",
+                  "default": false
+                },
+                "notify_on_complete": {
+                  "type": "boolean",
+                  "description": "When true (and background=true), you'll be automatically notified exactly once when the process finishes. **This is the right choice for almost every long-running task** — tests, builds, deployments, multi-item batch jobs, anything that takes over a minute and has a defined end. Use this and keep working on other things; the system notifies you on exit. MUTUALLY EXCLUSIVE with watch_patterns — when both are set, watch_patterns is dropped.",
+                  "default": false
+                },
+                "watch_patterns": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Strings to watch for in background process output. HARD RATE LIMIT: at most 1 notification per 15 seconds per process — matches arriving inside the cooldown are dropped. After 3 consecutive 15-second windows with dropped matches, watch_patterns is automatically disabled for that process and promoted to notify_on_complete behavior (one notification on exit, no more mid-process spam). USE ONLY for truly rare, one-shot mid-process signals on LONG-LIVED processes that will never exit on their own — e.g. ['Application startup complete'] on a server so you know when to hit its endpoint, or ['migration done'] on a daemon. DO NOT use for: (1) end-of-run markers like 'DONE'/'PASS' — use notify_on_complete instead; (2) error patterns like 'ERROR'/'Traceback' in loops or multi-item batch jobs — they fire on every iteration and you'll hit the strike limit fast; (3) anything you'd ever combine with notify_on_complete. When in doubt, choose notify_on_complete. MUTUALLY EXCLUSIVE with notify_on_complete — set one, not both."
+                }
+              },
+              "required": [
+                "command"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "write_file",
+            "description": "Write content to a file, completely replacing existing content. Use this instead of echo/cat heredoc in terminal. Creates parent directories automatically. OVERWRITES the entire file — use 'patch' for targeted edits. Auto-runs syntax checks on .py/.json/.yaml/.toml and other linted languages; only NEW errors introduced by this write are surfaced (pre-existing errors are filtered out).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Path to the file to write (will be created if it doesn't exist, overwritten if it does)"
+                },
+                "content": {
+                  "type": "string",
+                  "description": "Complete content to write to the file"
+                }
+              },
+              "required": [
+                "path",
+                "content"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "error": {
+    "type": "NotFoundError",
+    "message": "Error code: 404 - {'error': {'message': 'No endpoints available matching your guardrail restrictions and data policy. Configure: https://openrouter.ai/settings/privacy', 'code': 404}}",
+    "status_code": 404,
+    "code": 404,
+    "body": {
+      "message": "No endpoints available matching your guardrail restrictions and data policy. Configure: https://openrouter.ai/settings/privacy",
+      "code": 404
+    },
+    "response_status": 404,
+    "response_text": "{\"error\":{\"message\":\"No endpoints available matching your guardrail restrictions and data policy. Configure: https://openrouter.ai/settings/privacy\",\"code\":404}}"
+  }
+}

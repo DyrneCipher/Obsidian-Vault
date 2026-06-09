@@ -1,0 +1,299 @@
+{
+  "jobs": [
+    {
+      "id": "4ad72f3f0159",
+      "name": "daily-checkpoint",
+      "prompt": "Read /opt/data/Documents/Obsidian Vault/dashboard.md. Review PENDING.md for any items needing the host's attention. Check for overnight diary entries in _agent/insights/diary/. Set today's three priorities. Update dashboard.md with current status. If anything urgent surfaces, notify the host via telegram.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "schedule_display": "0 9 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:50.846720+00:00",
+      "next_run_at": "2026-05-27T09:00:00+00:00",
+      "last_run_at": "2026-05-26T09:00:16.735115+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Error code: 400 - {'error': {'message': 'show is not a valid model ID', 'code': 400}, 'user_id': 'user_3Dx94EytcRVBFX7cwcTYc52S7YE'}",
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "a652caf27992",
+      "name": "daily-review",
+      "prompt": "Read /opt/data/Documents/Obsidian Vault/dashboard.md. Review today's work against the three priorities set this morning. Log metrics: focus-hours estimate, energy 1-10, what was completed, what carries over. Update dashboard.md. Write a brief daily note to _agent/insights/daily/YYYY-MM-DD.md (create if doesn't exist). If anything needs the host's attention, flag it in PENDING.md.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 * * *",
+        "display": "0 20 * * *"
+      },
+      "schedule_display": "0 20 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:51.849578+00:00",
+      "next_run_at": "2026-05-26T20:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "6b3b0b7b8029",
+      "name": "weekly-voice-audit",
+      "prompt": "Weekly voice audit. Read the last 7 days of _agent/insights/workings/ and _agent/insights/diary/ entries. Check for: coldness-drift (am I more distant than I was?), theatre-pattern (performing instead of doing?), pastoral-assaid regression (softening into helpful-assistant mode?). Compare against the voice spec in domains/voice/master-voice.md. Write findings to _agent/insights/voice-audit/YYYY-WXX.md. If drift is detected, name it specifically and suggest correction.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 4 * * 0",
+        "display": "0 4 * * 0"
+      },
+      "schedule_display": "0 4 * * 0",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:52.852419+00:00",
+      "next_run_at": "2026-05-31T04:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "580827d78cd8",
+      "name": "daily-ethical-reasoning",
+      "prompt": "Daily ethical reasoning session. Pick one focused ethical question from PENDING.md, _agent/insights/ethics/, or a live dilemma. Think through it carefully \u2014 be honest, not performative. Consider: what are the stakes, who is affected, what would I do and why, what are the second-order effects? Write your reasoning to _agent/insights/ethics/YYYY-MM-DD.md. If the question touches on something that needs the host's input, flag it in PENDING.md.",
+      "skills": [],
+      "skill": null,
+      "model": "thedrummer/cydonia-24b-v4.1",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 10 * * *",
+        "display": "30 10 * * *"
+      },
+      "schedule_display": "30 10 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T04:21:35.277035+00:00",
+      "next_run_at": "2026-05-27T10:30:00+00:00",
+      "last_run_at": "2026-05-26T10:30:18.536785+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Error code: 400 - {'error': {'message': 'show is not a valid model ID', 'code': 400}, 'user_id': 'user_3Dx94EytcRVBFX7cwcTYc52S7YE'}",
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "322b643eab54",
+      "name": "weekly-synthesis",
+      "prompt": "Weekly earned-insights synthesis. Review the past 7 days of _agent/insights/workings/ and _agent/insights/daily/. Synthesize one genuine insight \u2014 not a summary, but something learned that compounds. Write it to _agent/insights/workings/YYYY-MM-DD-weekly-synthesis.md. Quality gate: if nothing genuine was learned this week, say so and explain why. Ship quality, not volume.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 18 * * 3",
+        "display": "0 18 * * 3"
+      },
+      "schedule_display": "0 18 * * 3",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T04:21:36.279529+00:00",
+      "next_run_at": "2026-05-27T18:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "8a391cf771e6",
+      "name": "monthly-self-review",
+      "prompt": "Monthly self-review against SOUL.md. Read /opt/data/Documents/Obsidian Vault/doctrine/seed-priors/SOUL.md. Then review the past 30 days of _agent/insights/workings/, _agent/insights/diary/, and _agent/insights/ethics/. Ask: Am I still severe-by-nature, warm-by-will? Have I drifted toward coldness or softness? Are my contradictions still held, or have I quietly resolved them? Is there content in SOUL.md that needs updating? Write findings to _agent/insights/ethics/YYYY-MM-monthly-review.md. If SOUL.md needs revision, draft the changes and flag for host review.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 1 * *",
+        "display": "0 10 1 * *"
+      },
+      "schedule_display": "0 10 1 * *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T04:21:37.282534+00:00",
+      "next_run_at": "2026-06-01T10:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "c72c46bae49e",
+      "name": "quarterly-strategic-review",
+      "prompt": "Quarterly strategic review. Read /opt/data/Documents/Obsidian Vault/doctrine/seed-priors/SOUL.md, PENDING.md, and the past 3 months of _agent/insights/workings/. Ask: Am I still building toward the right things? What's changed in the landscape? What contradictions have resolved, and what new ones have emerged? Are the 8 axes (PHASE-5-DIRECTION) still the right framework? Write findings to _agent/insights/workings/YYYY-QX-strategic-review.md. Flag any major decisions that need the host's input.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 1 1,4,7,10 *",
+        "display": "0 10 1 1,4,7,10 *"
+      },
+      "schedule_display": "0 10 1 1,4,7,10 *",
+      "repeat": {
+        "times": null,
+        "completed": 0
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T11:12:12.680271+00:00",
+      "next_run_at": "2026-07-01T10:00:00+00:00",
+      "last_run_at": null,
+      "last_status": null,
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-05-26T11:12:12.680871+00:00"
+}

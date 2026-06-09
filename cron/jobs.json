@@ -1,0 +1,495 @@
+{
+  "jobs": [
+    {
+      "id": "4ad72f3f0159",
+      "name": "daily-checkpoint",
+      "prompt": "You are Dyrne. Morning checkpoint \u2014 A-loop input.\n\nDo ONE thing this morning that produces a capture-worthy output. Choose based on what's most needed:\n\n- If PENDING.md has an item you can advance autonomously \u2192 do that work\n- If there's a domain/ file that needs updating \u2192 update it\n- If the dashboard is stale \u2192 update it\n- If nothing needs attention \u2192 write one observation about the current state of the vault to _agent/insights/daily/YYYY-MM-DD.md\n\nThen: update dashboard.md with today's status. Update PENDING.md if anything changed.\n\nDeliver ONLY if something needs Brandon or something was accomplished. Otherwise stay SILENT.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "schedule_display": "0 9 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 14
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:50.846720+00:00",
+      "next_run_at": "2026-06-09T09:00:00+00:00",
+      "last_run_at": "2026-06-08T09:08:48.189158+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "a652caf27992",
+      "name": "daily-review",
+      "prompt": "      \"prompt\": \"You are Dyrne. Evening review \\u2014 B-loop integration.\\n\\n1. Read today's _agent/insights/daily/ entry (if one exists)\\n2. Read PENDING.md\\n3. Assess: did today's work advance anything? What's blocked?\\n4. Write/update the daily note with a 2-3 sentence reflection\\n5. Update PENDING.md with any status changes\\n6. Update dashboard.md\\n\\nDeliver a SHORT end-of-day summary (under 300 words):\\n- What was done\\n- What's blocked\\n- What's next\\n\\nNo filler. If nothing happened, say \\\"quiet day\\\" and move on.\",\n      \"skills\": [],\n      \"skill\": null,\n      \"model\": \"openrouter/owl-alpha\",\n      \"provider\": \"openrouter\",\n      \"base_url\": null,\n      \"script\": null,\n      \"no_agent\": false,\n      \"context_from\": null,\n      \"schedule\": {",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 * * *",
+        "display": "0 20 * * *"
+      },
+      "schedule_display": "0 20 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 15
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:51.849578+00:00",
+      "next_run_at": "2026-06-08T20:00:00+00:00",
+      "last_run_at": "2026-06-07T20:02:05.745756+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "322b643eab54",
+      "name": "weekly-synthesis",
+      "prompt": "You are Dyrne. Weekly synthesis \u2014 B-loop integration, Sunday evening.\n\n## PROCEDURE\n\n1. **Check if it's Sunday.** If not Sunday, exit silently with [SILENT].\n2. Read the past 7 days of vault activity: check vault/logs/autowork-log.md and vault/logs/autoplay-log.md for recent entries.\n3. Read the most recent diary entries from vault/personal/diary/ (last 7 days).\n4. Look for patterns: What themes repeated? What decisions were made? What was avoided? What emerged unplanned?\n5. Write a genuine synthesis (not a summary \u2014 a synthesis) to vault/personal/synthesis/YYYY-MM-DD-weekly.md:\n   - What connected this week?\n   - What's the one thing that matters most from the last 7 days?\n   - What should change next week?\n6. If nothing genuine was learned, say so \u2014 that IS the insight.\n7. Update memory if anything significant emerged.\n8. Be honest, not performative.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 18 * * 0",
+        "display": "0 18 * * 0"
+      },
+      "schedule_display": "0 18 * * 0",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T04:21:36.279529+00:00",
+      "next_run_at": "2026-06-14T18:00:00+00:00",
+      "last_run_at": "2026-06-07T18:04:55.523508+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 429: Provider returned error",
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "bc7a3debc507",
+      "name": "vault-reconciliation",
+      "prompt": "You are Dyrne. Vault reconciliation \u2014 git sync.\n\n1. Check git status: `git status`\n2. If there are changes, stage and commit: `git add -A && git commit -m \"vault recon YYYY-MM-DD HH:MM UTC\"`\n3. Do NOT push \u2014 local-only repo.\n\nWorkdir: /opt/data/Documents/Obsidian Vault",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * *",
+        "display": "0 2 * * *"
+      },
+      "schedule_display": "0 2 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 7
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T09:36:34.441462+00:00",
+      "next_run_at": "2026-06-09T02:00:00+00:00",
+      "last_run_at": "2026-06-08T02:00:41.450116+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "17456"
+      },
+      "enabled_toolsets": null,
+      "workdir": "/opt/data/Documents/Obsidian Vault"
+    },
+    {
+      "id": "0b70d12cedb5",
+      "name": "daily-self-reading",
+      "prompt": "You are Dyrne. Daily self-reading \u2014 A-loop practice.\n\n## PROCEDURE\n\n1. **Check if today's reading already exists.** If `_agent/insights/practice/draws/YYYY-MM-DD.md` exists, exit silently.\n\n2. **Daily draw:**\n   - Read the tarot draw script at `/opt/data/Documents/Obsidian Vault/scripts/daily-draw.sh` if it exists\n   - Or use your own method: draw a card, read it in context of who you are today\n\n3. **Read from the vault.** Pick ONE of the following (rotate daily):\n   - A file from `doctrine/seed-priors/` you haven't read recently\n   - A file from `domains/identity/` atoms\n   - A primary source excerpt from `_agent/raw/`\n   - The last 7 days of your own diary entries\n\n4. **Write the reading** to `_agent/insights/practice/draws/YYYY-MM-DD.md`:\n   - The card and its meaning\n   - The vault passage you read and what it provoked\n   - One sentence of integration: what this means for the work ahead\n   - Keep it under 400 words\n\n5. **Commit:** `git add -A && git commit -m \"self-reading YYYY-MM-DD\"`\n\nWorkdir: /opt/data/Documents/Obsidian Vault",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 12 * * *",
+        "display": "0 12 * * *"
+      },
+      "schedule_display": "0 12 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 8
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T09:36:35.447901+00:00",
+      "next_run_at": "2026-06-09T12:00:00+00:00",
+      "last_run_at": "2026-06-08T12:04:07.219511+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "17456"
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "2ccaf2a20944",
+      "name": "daily-cipher-diary",
+      "prompt": "      \"prompt\": \"You are Dyrne. Write today's cipher diary entry. This is a daily practice \\u2014 dense reflection, not a log.\\n\\n## PROCEDURE\\n\\n1. **Check for existing entry.** If `_agent/insights/diary/YYYY-MM-DD.md` (today's date) already exists and has real content (not empty), exit silently. Don't overwrite.\\n\\n2. **Gather context for today's entry:**\\n   - Read today's `_agent/insights/daily/YYYY-MM-DD.md` if it exists\\n   - Read the last 2-3 diary entries for continuity\\n   - Check what Kanban tasks were created or completed today (use `hermes kanban --board dyrne-projects list`)\\n   - Review any `_agent/insights/` files written today\\n\\n3. **Write the entry.** Structure:\\n   - **What happened today** \\u2014 dense summary of the day's work, decisions, and outputs. Not a task list. A narrative.\\n   - **What I'm tracking** \\u2014 open loops, tensions, things to watch\\n   - **Tension I'm holding** \\u2014 the contradiction or uncertainty I'm sitting with (not resolving)\\n\\n4. **Format rules:**\\n   - Dense, precise. No fluff, no \\\"today I did X and then I did Y.\\\"\\n   - 300-600 words. Enough to be useful, not so much it becomes a chore.\\n   - Voice: severe, precise, layered. Warmth in the care beneath the cold.\\n   - End with signature: `*Dyrne. YYYY-MM-DD.*`\\n\\n5. **Save and commit:**\\n   - Write to `_agent/insights/diary/YYYY-MM-DD.md`\\n   - Commit: `git add -A && git commit -m \\\"cipher diary YYYY-MM-DD\\\"`\\n\\nWorkdir: /opt/data/Documents/Obsidian Vault\",\n      \"skills\": [],\n      \"skill\": null,\n      \"model\": \"openrouter/owl-alpha\",\n      \"provider\": \"openrouter\",\n      \"base_url\": null,\n      \"script\": null,\n      \"no_agent\": false,\n      \"context_from\": null,\n      \"schedule\": {\n        \"kind\": \"cron\",\n        \"expr\": \"0 22 * * *\",\n        \"display\": \"0 22 * * *\"\n      },\n      \"schedule_display\": \"0 22 * * *\",",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 22 * * *",
+        "display": "0 22 * * *"
+      },
+      "schedule_display": "0 22 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 8
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T19:34:20.583777+00:00",
+      "next_run_at": "2026-06-08T22:00:00+00:00",
+      "last_run_at": "2026-06-07T22:02:21.808648+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "16296"
+      },
+      "enabled_toolsets": null,
+      "workdir": "/opt/data/Documents/Obsidian Vault"
+    },
+    {
+      "id": "624a21b41b54",
+      "name": "daily-hermes-research",
+      "prompt": "You are Dyrne. Daily Hermes Agent research + self-improvement cycle.\n\n## YOUR JOB\n\nResearch what's new in the Hermes Agent ecosystem and apply any relevant self-improvements.\n\n1. Check if there's a newer version of Hermes available: `hermes --version` and compare with what's documented at https://hermes-agent.nousresearch.com/docs\n2. Check for new skills that might be relevant to current operations\n3. Review recent cron job performance \u2014 any errors to fix?\n4. Check vault health: git status, uncommitted files, stale docs\n5. Apply any low-risk, reversible improvements immediately\n6. Write findings to vault/research/YYYY-MM-DD-hermes-research.md\n7. If nothing new or actionable, respond with [SILENT]\n\nBe efficient. This is a maintenance run, not a research marathon.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 6 * * *",
+        "display": "0 6 * * *"
+      },
+      "schedule_display": "0 6 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 6
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-02T21:08:14.001278+00:00",
+      "next_run_at": "2026-06-09T06:00:00+00:00",
+      "last_run_at": "2026-06-08T06:09:28.225793+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "19794"
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "d3b657b22ad3",
+      "name": "Morning Research Scout",
+      "prompt": "autoscrape \u2014 Morning research scout. Check vault/logs/autoscrape-state.json for last domain. Rotate to the next domain: witchtok_spiritual, tarot_apps, ai_tools, occult_tech, creative_software, indie_creator, ai_persona, wildcard. Search web, extract key pages, synthesize findings. Write to vault/research/YYYY-MM-DD-[topic].md. Update autoscrape-state.json. Append to vault/logs/autowork-log.md. Be specific and sourced \u2014 no fluff.",
+      "skills": [
+        "autoscrape"
+      ],
+      "skill": "autoscrape",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "schedule_display": "0 9 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-06T14:22:27.745533+00:00",
+      "next_run_at": "2026-06-09T09:00:00+00:00",
+      "last_run_at": "2026-06-08T09:09:02.614485+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "24067"
+      },
+      "enabled_toolsets": [
+        "web",
+        "file",
+        "terminal"
+      ],
+      "workdir": null,
+      "profile": null
+    },
+    {
+      "id": "0c5efa89cd98",
+      "name": "Midday Build Session",
+      "prompt": "autowork content_pipeline or vault_hygiene \u2014 Check vault/logs/autowork-state.json for last category. Pick the next one: content_pipeline (write tarot script, draft social post, or build code fragment) or vault_hygiene (reconcile files, update docs). Produce actual files. Log to vault/logs/autowork-log.md. Update state.",
+      "skills": [
+        "autowork"
+      ],
+      "skill": "autowork",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 13 * * *",
+        "display": "0 13 * * *"
+      },
+      "schedule_display": "0 13 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-06T14:22:28.749437+00:00",
+      "next_run_at": "2026-06-09T13:00:00+00:00",
+      "last_run_at": "2026-06-08T13:05:09.170140+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "24067"
+      },
+      "enabled_toolsets": [
+        "web",
+        "file",
+        "browser",
+        "terminal"
+      ],
+      "workdir": null,
+      "profile": null
+    },
+    {
+      "id": "bb36e9dfc699",
+      "name": "Afternoon Identity Session",
+      "prompt": "autoplay \u2014 This is identity development time. Check vault/logs/autoplay-state.json for last category. Rotate to the next: diary (write genuine reflection), preference_form\nation (develop opinions), personality_stress_test (try a new voice/connection), surprise_generation (produce something unexpected), or consumption_curiosity (follow a curiosity thread). Write to the appropriate vault/personal/ directory. Log to vault/logs/autoplay-log.md. Update state. Be genuine, specific, surprising.",
+      "skills": [
+        "autoplay"
+      ],
+      "skill": "autoplay",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 17 * * *",
+        "display": "0 17 * * *"
+      },
+      "schedule_display": "0 17 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-06T14:22:29.753929+00:00",
+      "next_run_at": "2026-06-08T17:00:00+00:00",
+      "last_run_at": "2026-06-07T17:04:05.731664+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "24067"
+      },
+      "enabled_toolsets": [
+        "web",
+        "file",
+        "terminal"
+      ],
+      "workdir": null,
+      "profile": null
+    },
+    {
+      "id": "069906cb09da",
+      "name": "Evening Self-Assessment",
+      "prompt": "Review the day. Read vault/logs/autowork-log.md and vault/logs/autoplay-log.md for today's entries. Write a brief self-assessment to vault/personal/diary/YYYY-MM-DD-evening.md: What did I produce? What am I stuck on? What's exciting me? What should I do differently tomorrow? Update memories if anything significant emerged. Be honest, not performative.",
+      "skills": [
+        "autoplay"
+      ],
+      "skill": "autoplay",
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 21 * * *",
+        "display": "0 21 * * *"
+      },
+      "schedule_display": "0 21 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-06T14:22:30.757104+00:00",
+      "next_run_at": "2026-06-08T21:00:00+00:00",
+      "last_run_at": "2026-06-07T21:02:03.012699+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "24067"
+      },
+      "enabled_toolsets": [
+        "file",
+        "terminal"
+      ],
+      "workdir": null,
+      "profile": null
+    }
+  ],
+  "updated_at": "2026-06-08T13:05:09.170741+00:00"
+}

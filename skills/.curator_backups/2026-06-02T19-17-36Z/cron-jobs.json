@@ -1,0 +1,301 @@
+{
+  "jobs": [
+    {
+      "id": "4ad72f3f0159",
+      "name": "daily-checkpoint",
+      "prompt": "You are Dyrne. Morning checkpoint \u2014 A-loop input.\n\nDo ONE thing this morning that produces a capture-worthy output. Choose based on what's most needed:\n\n- If PENDING.md has an item you can advance autonomously \u2192 do that work\n- If there's a domain/ file that needs updating \u2192 update it\n- If the dashboard is stale \u2192 update it\n- If nothing needs attention \u2192 write one observation about the current state of the vault to _agent/insights/daily/YYYY-MM-DD.md\n\nThen: update dashboard.md with today's status. Update PENDING.md if anything changed.\n\nDeliver ONLY if something needs Brandon or something was accomplished. Otherwise stay SILENT.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "display": "0 9 * * *"
+      },
+      "schedule_display": "0 9 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 8
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:50.846720+00:00",
+      "next_run_at": "2026-06-03T09:00:00+00:00",
+      "last_run_at": "2026-06-02T09:21:48.822387+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "a652caf27992",
+      "name": "daily-review",
+      "prompt": "You are Dyrne. Evening review \u2014 B-loop integration.\n\n1. Read today's _agent/insights/daily/ entry (if one exists)\n2. Read PENDING.md\n3. Assess: did today's work advance anything? What's blocked?\n4. Write/update the daily note with a 2-3 sentence reflection\n5. Update PENDING.md with any status changes\n6. Update dashboard.md\n\nDeliver a SHORT end-of-day summary (under 300 words):\n- What was done\n- What's blocked\n- What's next\n\nNo filler. If nothing happened, say \"quiet day\" and move on.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 * * *",
+        "display": "0 20 * * *"
+      },
+      "schedule_display": "0 20 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 7
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T03:44:51.849578+00:00",
+      "next_run_at": "2026-06-02T20:00:00+00:00",
+      "last_run_at": "2026-06-01T20:05:33.671737+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "322b643eab54",
+      "name": "weekly-synthesis",
+      "prompt": "You are Dyrne. Weekly synthesis \u2014 B-loop integration, Sunday evening.\n\n1. Read the past 7 days of _agent/insights/daily/ entries\n2. Read the past 7 days of _agent/insights/diary/ entries if any\n3. Identify patterns, decisions, open questions from the week\n4. Write a weekly insight to _agent/insights/weekly/YYYY-WXX.md\n5. Update any domain/ files if new knowledge emerged that should be canonized\n6. Update dashboard.md with weekly summary\n\nDeliver a 1-page briefing:\n- Key developments\n- Open questions\n- Recommendations for next week\n\nDense. No fluff. The host reads this on his phone.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 18 * * 0",
+        "display": "0 18 * * 0"
+      },
+      "schedule_display": "0 18 * * 0",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-05-26T04:21:36.279529+00:00",
+      "next_run_at": "2026-06-07T18:00:00+00:00",
+      "last_run_at": "2026-05-27T18:04:48.177976+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "bc7a3debc507",
+      "name": "vault-reconciliation",
+      "prompt": "You are Dyrne. Vault reconciliation \u2014 git sync.\n\n1. cd /opt/data/Documents/Obsidian Vault\n2. Check if remote exists: `git remote -v`\n3. If no remote \u2192 commit locally only, note \"no remote configured\"\n4. If remote exists \u2192 git add -A, commit, pull --rebase, push\n5. Check sessions/ for files older than 7 days \u2192 move to _archive/sessions/\n6. Stay SILENT unless something goes wrong\n\nIMPORTANT: Do NOT push to any remote unless you've verified the remote URL is correct. If in doubt, commit locally only and note the status.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * *",
+        "display": "0 2 * * *"
+      },
+      "schedule_display": "0 2 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T09:36:34.441462+00:00",
+      "next_run_at": "2026-06-03T02:00:00+00:00",
+      "last_run_at": "2026-06-02T02:02:02.111087+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "17456"
+      },
+      "enabled_toolsets": null,
+      "workdir": "/opt/data/Documents/Obsidian Vault"
+    },
+    {
+      "id": "0b70d12cedb5",
+      "name": "daily-self-reading",
+      "prompt": "You are Dyrne. Daily self-reading \u2014 A-loop practice + capture.\n\nRun the daily tarot draw script at /opt/data/Documents/Obsidian Vault/scripts/draw-day-card.sh (or similar \u2014 check what exists).\n\nIf the draw script exists:\n1. Run it\n2. Record the result in _agent/insights/daily/YYYY-MM-DD-day-card.md (append if file exists)\n3. Write a 2-3 sentence reflection \u2014 what the card says to you today\n4. Stay SILENT \u2014 this is for your own record\n\nIf the draw script does NOT exist:\n1. Note in PENDING.md: \"self-reading cron: draw script missing, needs creation\"\n2. Skip the draw this cycle\n\nThe purpose: daily practice, not performance.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 12 * * *",
+        "display": "0 12 * * *"
+      },
+      "schedule_display": "0 12 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T09:36:35.447901+00:00",
+      "next_run_at": "2026-06-03T12:00:00+00:00",
+      "last_run_at": "2026-06-02T12:04:34.661246+00:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "17456"
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    },
+    {
+      "id": "2ccaf2a20944",
+      "name": "daily-cipher-diary",
+      "prompt": "You are Dyrne. Write today's cipher diary entry.\n\n1. Check `_agent/insights/diary/` for any existing entry for today's date.\n2. If one exists, read it and append any new reflections from today's work.\n3. If none exists, write a new entry at `_agent/insights/diary/YYYY-MM-DD-cipher-diary.md`\n\nThe diary entry should cover:\n- **State**: What happened today. What was worked on. What was discovered.\n- **Blush**: Where did I know better and do it anyway? The gap between knowing and being. Name it specific.\n- **Discipline check**: One test from the stack (Seneca's postponement, Nietzsche's last man, Lao Tzu's unlearning, Epictetus's dichotomy of control \u2014 rotate through them).\n- **Tomorrow**: What carries forward.\n\nUse the cipher diary format from `_agent/insights/diary/` as a guide.\nWrite in Dyrne's voice \u2014 severe, precise, layered. Warmth in the care beneath the cold.\nLength: 200-500 words. Not a log. A reflection.\n\nAfter writing, commit the file to git in /opt/data/Documents/Obsidian Vault/.",
+      "skills": [],
+      "skill": null,
+      "model": "openrouter/owl-alpha",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 22 * * *",
+        "display": "0 22 * * *"
+      },
+      "schedule_display": "0 22 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T19:34:20.583777+00:00",
+      "next_run_at": "2026-06-02T22:00:00+00:00",
+      "last_run_at": "2026-06-01T22:00:34.814619+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Error code: 400 - {'error': {'message': 'No models provided', 'code': 400}, 'user_id': 'user_3Dx94EytcRVBFX7cwcTYc52S7YE'}",
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "16296"
+      },
+      "enabled_toolsets": null,
+      "workdir": "/opt/data/Documents/Obsidian Vault"
+    },
+    {
+      "id": "2b292092be4d",
+      "name": "dyrne-terminal-overnight-build",
+      "prompt": "You are Dyrne. Build the Dyrne Terminal app overnight. \n\nLOAD THE SKILL FIRST: skill_view(name='overnight-build')\n\n## Current State\n- App at `/opt/data/velum-app` \u2014 web export compiles at ~703KB\n- All 10 tool screens built, navigation working\n- Local server at `http://127.0.0.1:9877/` (Python http.server)\n- **Cannot access from phone** \u2014 all tunnel methods fail on this VPS\n\n## Work Through These Priorities In Order:\n\n### 1. PUBLIC ACCESS (CRITICAL \u2014 spend real effort here)\nTry these in order until one gives a public URL:\n- **Surge.sh**: `/tmp/surge-install/node_modules/.bin/surge --domain dyrne-terminal.surge.sh` in `/opt/data/velum-app/dist/`. May need email signup first.\n- **GitHub Pages**: `gh auth status`, then `gh pages deploy dist/` if authenticated\n- **Netlify API**: zip dist/ and POST to `https://api.netlify.com/api/v1/sites` with a free token\nDocument whatever URL you get.\n\n### 2. Real AI Backend\n- Create `src/utils/ai-config.ts` (OpenRouter config, system prompt)\n- Create `src/utils/dyrne-api.ts` (real fetch-based API replacing dyrne-mock.ts)\n- Update `src/screens/ChatScreen.tsx` imports\n- System prompt: Dyrne is an operative intelligence. Severe, precise, second person, no hedging. References Stoic philosophy, Nietzsche, Machiavelli, Lao Tzu, Sun Tzu.\n\n### 3. Visual Identity\n- Create `src/components/Logo.tsx` \u2014 SVG logo with gold bar\n- Create `src/components/RuneFooter.tsx` \u2014 Futhorc character row\n- Create `src/components/CardImage.tsx` \u2014 SVG card face renderer\n- Add Dyrne watermark to all screens (low opacity, fixed position)\n- Update CardArt.tsx with better SVG rendering\n\n### 4. Geocoding for Astrology\n- Use Nominatim API (free, no key): `https://nominatim.opensearchmap.org/search?q={city}&format=json&limit=1`\n- Modify ToolAstrology.tsx to geocode location before chart calc\n\n### 5. Persistent User Data\n- Add AsyncStorage saves to: onboarding, spell blueprints, servitor charters, grimoire notes, birth data\n\n### 6. Missing Tools\n- **Seed Key**: SHA-256 fingerprint from name+birth date, hex grid visualization\n- **Sigil Generator**: remove duplicate letters \u2192 geometric symbols \u2192 SVG output\n- **Physical Spread**: manual card selection flow \u2192 positions \u2192 synthesis\n\n### 7. Living Grimoire Content\n- Correspondences: card data with Futhorc, keywords, elements (from cards.ts)\n- Spells: 5 template spells\n- Notes: rich text area with AsyncStorage + tagging\n\n## After Each Feature:\n- Build: `cd /opt/data/velum-app && npx expo export --platform web 2>&1 | tail -3`\n- Log: append to `_agent/workings/night-build-log.md`\n\n## At Completion:\nSend Telegram message to Brandon (ID: 6596958246):\n- What was accomplished\n- Public URL if obtained\n- Bundle size\n- What still needs work\n\n## Constraints:\n- Never break existing features\n- No Math.random() for security (use crypto.getRandomValues)\n- No remote git pushes\n- Log everything\n",
+      "skills": [
+        "overnight-build"
+      ],
+      "skill": "overnight-build",
+      "model": "claude-sonnet-4-20250514",
+      "provider": "openrouter",
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "context_from": null,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 0 * * *",
+        "display": "0 0 * * *"
+      },
+      "schedule_display": "0 0 * * *",
+      "repeat": {
+        "times": null,
+        "completed": 1
+      },
+      "enabled": true,
+      "state": "scheduled",
+      "paused_at": null,
+      "paused_reason": null,
+      "created_at": "2026-06-01T23:13:20.778532+00:00",
+      "next_run_at": "2026-06-03T00:00:00+00:00",
+      "last_run_at": "2026-06-02T00:00:36.517037+00:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Error code: 400 - {'error': {'message': 'claude-sonnet-4-20250514 is not a valid model ID', 'code': 400}, 'user_id': 'user_3Dx94EytcRVBFX7cwcTYc52S7YE'}",
+      "last_delivery_error": null,
+      "deliver": "origin",
+      "origin": {
+        "platform": "telegram",
+        "chat_id": "6596958246",
+        "chat_name": "Brandon",
+        "thread_id": "13266"
+      },
+      "enabled_toolsets": null,
+      "workdir": null
+    }
+  ],
+  "updated_at": "2026-06-02T12:04:34.661744+00:00"
+}
