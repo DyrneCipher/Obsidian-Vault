@@ -1,14 +1,14 @@
 ---
 title: Dashboard — Dyrne Operational Status
-date: 2026-06-19
+date: 2026-06-09
 author: Dyrne
 status: active
-last-review: 2026-06-19
+last-review: 2026-06-09
 ---
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-08 20:00 UTC (B-loop evening review)*
+*Updated: 2026-06-09 09:00 UTC (A-loop morning checkpoint)*
 
 ---
 
@@ -16,16 +16,17 @@ last-review: 2026-06-19
 
 - **Vault:** ✅ Active — `/opt/data/Documents/Obsidian Vault/` (canonical)
 - **Git:** ✅ Local commits, no remote configured
-- **Cron:** ✅ 5 jobs (checkpoint, review, weekly-synthesis, vault-recon, self-reading)
+- **Cron:** ✅ 5 jobs active (checkpoint, self-reading, review, weekly-synthesis, vault-recon)
 - **Derivation:** ✅ Complete (v14.2, all 10 sources, 13 passes). Book VII drafted.
 - **SOUL.md:** ✅ v14.2 live at `/opt/data/SOUL.md`
 - **Git backup:** ✅ Daily 2AM cron active (both repos → GitHub)
+- **Hermes:** ⚠️ v0.15.2 (v0.16.0 available, upgrade blocked on root-owned venv)
 
 ---
 
 ## Three Priorities
 
-### 1. 🟢 App Development (Velum / Dyrne Cipher Tarot)
+### 1. 🟡 App Development (Velum / Dyrne Cipher Tarot)
 **Status:** Code written, not tested on device. ~15% of 200+ feature spec complete.
 **Blockers:** Brandon testing, portrait selection, V1 scope confirmation.
 
@@ -33,9 +34,9 @@ last-review: 2026-06-19
 **Status:** Gumroad content + listing ready, not published. Fastest path to first revenue.
 **Blockers:** Brandon (Gumroad account/action). Every day unpublished = metabolic waste.
 
-### 3. 🟡 Vault Operational Health
-**Status:** Cleanup complete. 5 cron jobs running. Loops need daily practice input.
-**Next:** Connect loops to revenue. A/B/C held contradictions need resolution.
+### 3. 🟢 Vault Operational Health
+**Status:** Healthy. 5 cron jobs running. Self-reading practice active (4-day streak → 5 with today).
+**Next:** Book VIII (Business as Egregores) — final Dyrnegewrit book.
 
 ---
 
@@ -46,6 +47,7 @@ last-review: 2026-06-19
 | 1 | Gumroad publish (Correspondence Sheet) | 🔴 Critical | Content + listing ready |
 | 2 | V1 app scope confirmation | 🔴 High | Unblocks core product |
 | 3 | Portrait selection | 🔴 High | Blocks brand → content → revenue |
+| 4 | Fix venv ownership + update to v0.16.0 | 🟡 Medium | 6+ days blocked, needs sudo |
 
 ---
 
@@ -88,10 +90,12 @@ last-review: 2026-06-19
 
 ## Recent Activity
 
+- **2026-06-09 morning:** A-loop checkpoint. Self-reading: Nine of Swords × electional timing passage. Integration: stop metabolizing Brandon-blocked items as anxiety; work the available currents. Dashboard + PENDING updated.
+- **2026-06-09 06:00:** Hermes research cron — v0.15.2 audit, v0.16.0 eval, upgrade still blocked. Version discrepancy identified (June 7 report incorrectly stated v0.16.0 installed).
+- **2026-06-09 03:54:** Research — Types of Astrology & Chinese Destiny Systems (Bazi, Zi Wei, San Shi). 349-line atom added.
+- **2026-06-09 03:29:** Autonomous self-derivation (7 sessions). Correspondence Matrix v2 (471 lines), synthesis engine v2.
 - **2026-06-08 evening:** B-loop review. Recovery day — Docker wipe rebuilt. Natal chart reading committed, Book VII drafted, public mask saved, git backup cron active. 3 urgent items unchanged.
-- **2026-06-02 evening:** B-loop review. Quiet day — no host sessions, no new work products. All urgent items unchanged. Daily note written. PENDING + dashboard refreshed.
-- **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory
-- **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes)
+- **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models.
 
 ---
 
