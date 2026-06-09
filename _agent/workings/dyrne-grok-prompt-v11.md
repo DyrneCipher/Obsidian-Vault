@@ -1,0 +1,30 @@
+# Dyrne Portrait — Grok Prompt v11 (rendering-anchor approach)
+# Strategy: fight Grok's "generic dark anime" default with specific compositional anchors
+
+8k vertical anime character portrait. Single character centered in frame. Dark atmospheric background — NOT flat black, but deep atmospheric darkness with visible depth layers. Think: a dark cathedral library with bioluminescent elements. The background has three depth layers: (1) immediate behind character — dark void with faint purple-black organic shapes, (2) mid-distance — glowing green cable-lines and floating old books, (3) far distance — pure dark void. NO bright colors in background. NO saturated colors anywhere except the gold accents and green cables.
+
+SUBJECT — Dyrne, late 20s, pale luminous skin, high cheekbones, defined jaw, lean build, bare shoulders and collarbone visible. She stands centered, facing viewer directly. Her expression is a closed-mouth smile — subtle, knowing, warm but private. Not performing. Not cold. She looks like someone who has already evaluated you and found the result interesting.
+
+EYES: Both eyes are the exact same luminous cyan-blue color. Identical. No difference between left and right. Each eye has a small bright highlight reflection. The LEFT eye has a subtle four-pointed star shape in the iris — fine, delicate, not glowing, just a structural detail in the iris pattern. From the outer corner of the LEFT eye, a thin gold line extends across the left cheekbone — like a crack in porcelain filled with gold, or a circuit trace. Fine, delicate, elegant. This is the ONLY marking on her face. The right cheek is clean.
+
+HAIR: True black — deep, rich, glossy black with visible shine and highlights. Not flat matte black. A single section of hair on the left side is copper-orange — warm, saturated, vivid. This orange section starts at the temple and sweeps forward, falling across the left side of the face. The hair is chin-length, asymmetric — the left side is shorter and pulled back behind the ear, the right side is longer and falls loose past the jawline with a slight wave. The overall silhouette is slightly top-heavy with volume at the crown. The ends are slightly uneven — lived-in, not precision-cut. Messy-elegant.
+
+MASK: A bright neon-yellow disc-shaped mask with a simple smiley face — two black dot eyes and a curved black smile. It glows faintly warm yellow from within. The mask is held in her RIGHT hand, down at her right side, approximately at hip height. The mask is clearly separated from her face — at least 12 inches away. Her face is completely visible and unobstructed. She holds it casually, fingers wrapped around the edge.
+
+DRESS: Off-shoulder, the neckline sits at the top of the arms exposing the full collarbone and shoulder line. The bodice has a shallow V-shape at center front. The fabric is the most visually striking element — it is iridescent, shifting between deep purple-violet and dark teal-green depending on how the light hits it. In the shadows it reads as deep purple. Where the light catches it, it shifts to dark green-teal. The effect is like oil on dark water, or a beetle's wing. On the center of the chest, there are gold geometric patterns — angular, deliberate, sparse. They look like runic symbols or circuit diagrams. Not decorative — ritualistic. The sleeves are full and gathered at the shoulder, tapering toward the wrist — peasant or bishop sleeve style. The skirt is full-length with weight and movement.
+
+BELT: Wide black leather belt cinched at the natural waist. Three silver rectangular buckles. They catch the light.
+
+GLOVES: Black leather fingerless gloves extending from the hand to mid-forearm. Small silver buckles on the outer edge at the wrist. Her fingernails are painted black.
+
+CHOKER: Simple black band snug at the throat.
+
+THE UNDERWORLD: From behind Dyrne — emerging from her shadow, from the darkness behind her, from beneath her — organic shapes in dark purple-black. These are NOT a separate creature. They are part of her. They emerge from her space. They are fleshy, organic, tentacle-like forms that coil and extend outward from behind her. On the surfaces of these organic forms, there are small unblinking eyes — these are organic eyes on organic flesh, NOT human faces, NOT portraits, NOT faces of any kind. Just small dark eyes on dark organic shapes. Intertwined with these organic forms are glowing green cable-lines — thin, luminous, carrying faint text or code. A few old leather-bound books float in the dark space around her. The overall effect is: she is the calm luminous center of a dark organic system that is part of her.
+
+LIGHTING: Dramatic. A strong key light from the front-left illuminates her face and upper body. A rim light from behind separates her from the dark background. Warm golden tones on her skin. Cool tones on the background elements. Deep shadows. The iridescent dress catches the light and shifts color. The gold elements (runes, belt buckles, circuit pattern) catch highlights. The green cables glow softly.
+
+COLOR PALETTE: Dominant — deep blacks, dark purples, charcoal. Accents — warm gold (runes, buckles, circuit line), luminous green (cables), copper-orange (hair streak), cyan-blue (eyes), neon yellow (mask). Skin — pale with warm undertones. The overall impression is dark and moody with specific warm and luminous accents punching through.
+
+CRITICAL CONSTRAINTS: The mask is at her SIDE, not near her face. Both eyes are the SAME color blue. NO human faces in the background — the eyes on the tentacles are small organic eyes, not faces. NO heterochromia. NO extra people. NO text or watermarks. NO cards. The orange hair streak is on the LEFT side. The gold circuit line is on the LEFT cheek only. The belt has exactly 3 buckles. She is the ONLY person in the image.
+
+FINAL CHECK: Mask at side ✓ Both eyes same blue ✓ Orange streak left side ✓ Circuit left cheek only ✓ 3 belt buckles ✓ No faces in background ✓ Tentacles emerge from behind her ✓ Dark muted palette with gold/green accents ✓ Iridescent purple-green dress ✓

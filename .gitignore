@@ -110,3 +110,7 @@ scripts/analysis/index/clean_vault/vectors.npy
 scripts/analysis/index/clean_vault/meta.jsonl
 scripts/analysis/index/clean_vault/*.npy
 scripts/analysis/index/clean_vault/*.jsonl
+
+
+# Holographic memory DB — tracked in vault, force-added
+# memory_store.db is NOT ignored — it's committed via git add -f

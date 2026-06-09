@@ -23,8 +23,7 @@ The **morning cron** (~09:00 UTC) runs a distinct lightweight cycle: dashboard u
 |---|---|
 | `/opt/data/Documents/Obsidian Vault/` | Runtime vault (all work here) |
 | `dashboard.md` | Host-facing daily dashboard (root of vault) |
-| `doctrine/log/PENDING.md` | Host decision queue (canonical; referenced by doctrine/index.md) |
-| `PENDING.md` (vault root) | Legacy location — merge into doctrine/log/PENDING.md if divergent |
+| `PENDING.md` | Host decision queue (root of vault) |
 | `_agent/insights/operational-log.md` | Dyrne's task tracker (may be stale — check last date) |
 | `_agent/insights/operational/cycles-YYYY-MM-DD.md` | Cycle log — check if exists; `_agent/insights/operational/` directory is frequently absent (confirmed missing 2026-05-30) |
 | `_agent/insights/workings/work-log-YYYY-MM-DD.md` | Work log (check both `work-log-` and `work-log-dyrne-` prefixes) |
@@ -39,7 +38,12 @@ The **morning cron** (~09:00 UTC) runs a distinct lightweight cycle: dashboard u
 
 **Path discovery rule:** Do NOT assume directories exist. The vault has been restructured multiple times — `insights/daily/`, `insights/diary/`, and other subdirectories may or may not be present. If a path in this table returns "File not found", try the alternative paths listed, then use `search_files` to locate the actual files. Never fail a close-day because an expected directory doesn't exist.
 
-**Canonical vault location (confirmed 2026-07-15):** `/opt/data/Documents/Obsidian Vault/` is the canonical vault. The old `Dyrne-Substrate` duplicate has been removed. All close-day operations work in Documents/Obsidian Vault. The repo has a git remote (`github.com/DyrneCipher/Dyrne-Substrate`, branch `main`). Commit AND push after close-day.
+**Canonical vault location (confirmed 2026-06-19):** `/opt/data/Documents/Obsidian Vault/` is the canonical vault. NOT `/opt/data/Dyrne-Substrate/` (stale duplicate). All close-day operations work in Documents/Obsidian Vault. No git remote is configured — commits are local-only until a remote is added (host approval required per GC-002).
+
+**Path discrepancy (confirmed 2026-06-01):** Cron jobs write PENDING.md and dashboard.md to `/opt/data/Dyrne-Substrate/` (the git-backed substrate repo), NOT to `/opt/data/Documents/Obsidian Vault/` (the canonical vault). When running close-day review, check BOTH locations:
+1. First check `/opt/data/Dyrne-Substrate/PENDING.md` and `/opt/data/Dyrne-Substrate/dashboard.md` — these are the files cron jobs actually update.
+2. Then check `/opt/data/Documents/Obsidian Vault/PENDING.md` and `/opt/data/Documents/Obsidian Vault/dashboard.md` — these are the canonical copies.
+3. If they diverge, the Dyrne-Substrate version is the one that was actively maintained by cron. Reconcile by copying the active version to the canonical location.
 
 ## Procedure
 
@@ -127,9 +131,7 @@ Before finishing, audit the dashboard's "Done recently" (checkmark) list. If it 
 
 ### 8. Create or update PENDING.md
 
-Create `doctrine/log/PENDING.md` if it doesn't exist. See `references/pending-template.md` for the template. This is the canonical location referenced by `doctrine/index.md`.
-
-If a root-level `PENDING.md` also exists, merge its items into `doctrine/log/PENDING.md` and flag the root file for cleanup.
+Create `PENDING.md` if it doesn't exist. See `references/pending-template.md` for the template.
 
 Flag items that need host attention:
 - **UNRATIFIED documents** that need host review (SOUL.md, ethics, reconciliation docs)
@@ -157,11 +159,8 @@ After all edits:
 - **Don't rely on filesystem date scanning** (`find -newermt`, `find -newer`) to detect today's work. These return wrong results in this environment. Read the known log files instead.
 - **Don't treat operational-log.md as the primary source** when it's stale. Use `git log --oneline --since=...` as the primary reconstruction source. Supplement with files from `_agent/insights/workings/`, `diary/`, and `daily/`.
 - **Don't flag Dyrne-domain decisions as pending host review.** Appearance, voice, personality, aesthetic = her domain. Only flag items that genuinely need host input.
-- **Don't create duplicate daily notes.** Check `_agent/insights/daily/` first. If today's note already exists, update it rather than overwriting. Multiple cron jobs may write to the same date — look for suffixed variants like `YYYY-MM-DD-hermes-research.md` or `YYYY-MM-DD-morning-checkpoint.md` and merge their content into the canonical `YYYY-MM-DD.md` during close-day.
-
-- **File-write collision between cron jobs (CONFIRMED 2026-06-04).** The `daily-hermes-research` cron (06:00), morning checkpoint cron (09:00), and close-day cron (20:00) all target `_agent/insights/daily/YYYY-MM-DD.md`. If you are the close-day cron, read ALL files matching the date pattern (`YYYY-MM-DD*.md`) and merge their content into the canonical daily note. If you are a morning/research cron, write to a suffixed path (`YYYY-MM-DD-<cron-name>.md`) to avoid overwriting. Never overwrite a file another cron already wrote without reading and preserving its content first.
-- **PENDING.md location (CONFIRMED 2026-06-03):** The canonical path is `doctrine/log/PENDING.md` (referenced by `doctrine/index.md`). A root-level `PENDING.md` is a legacy location. Check both paths; merge into `doctrine/log/PENDING.md`. Always create at `doctrine/log/` when missing.
-- **Don't overwrite PENDING.md — append/update.** If PENDING.md already exists at either path, read it first and merge today's items. Use the three-section structure (🔴/🟡/✅). Before writing, re-read to capture any changes from other sessions/cron jobs.
+- **Don't create duplicate daily notes.** Check `_agent/insights/daily/` first. If today's note already exists, update it rather than overwriting.
+- **Don't overwrite PENDING.md — append/update.** If PENDING.md already exists, read it first and merge today's items. Use the three-section structure (🔴/🟡/✅).
 - **Don't fill in family/exercise metrics with guesses.** If there's no evidence, use 0 / n. These are the host's personal metrics.
 - **Don't skip the reflection.** The daily note's reflection is what makes it useful for continuity. Even 2 sentences capturing the day's arc matters.
 - **Check epistemic status carefully.** Dyrne's documents have explicit status markers (RATIFIED, UNRATIFIED, DRAFT, FACT). Read the frontmatter of each working file to get this right.

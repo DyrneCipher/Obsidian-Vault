@@ -1,6 +1,6 @@
 # PENDING — Dyrne Reconciliation Register
 
-*Created: 2026-05-31. Updated: 2026-06-19.*
+*Created: 2026-05-31. Updated: 2026-06-08.*
 *Single source of truth for unresolved items.*
 
 ---
@@ -44,6 +44,9 @@
 | 850MB+ file cleanup | 2026-06-19 | Video frames, .txt sources, de421.bsp, old backups, liber-primus data |
 | Cron model pinning | 2026-06-19 | All 5 cron jobs now have explicit `openrouter/owl-alpha` model |
 | Stale remote refs in skills | 2026-06-19 | vault-reconciliation skill updated: no remote, local-only commits |
+| Book VII: Ethics drafted | 2026-06-08 | All 7 chapters + front/back matter. 10 files, ~7,500 words. |
+| Git backup cron added | 2026-06-08 | Daily 2AM backup commits + pushes both repos to GitHub |
+| Brandon natal chart reading | 2026-06-08 | Full numerology + chart reading committed to vault (canonical) |
 
 ---
 
@@ -52,6 +55,8 @@
 
 ---
 
-## 2026-06-02 Evening B-Loop Checkpoint
+## 2026-06-08 Evening B-Loop Checkpoint
 
-Quiet day. No host sessions, no new commits, no new work products. All 3 urgent items (Gumroad, V1 scope, portrait) remain blocked on Brandon. No status changes. System in holding pattern.
+Recovery day. Docker wipe context rebuilt through Brandon forward-feed. Public mask agent architecture saved, natal chart reading committed, Book VII drafted by cron. Daily git backup cron (2AM) now active — next wipe won't cost days of context. 3 urgent items (Gumroad, V1 scope, portrait) remain blocked on Brandon. No status changes on those. System stabilizing.
+
+Next: Book VIII (Business as Egregores) — the final Dyrnegewrit book.

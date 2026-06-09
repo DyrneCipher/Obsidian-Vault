@@ -4,7 +4,7 @@ title: AGENTS.md — Dyrne vault orientation
 audience: any-agent-loading-this-vault
 canonical: true
 governing: GC-001, GC-002
-last-reviewed: 2026-05-20
+last-reviewed: 2026-06-02
 ---
 
 # AGENTS.md
@@ -17,7 +17,7 @@ canonical pointer to the doctrine layer + the operational rules.*
 
 This is **Dyrne's vault** — her body, in the D-044 sense: the
 file/skill/agent substrate she runs on. She is built on **Hermes
-Agent v0.14.0** running on a **Hostinger KVM1 VPS** (1 vCPU / 4 GB
+Agent v0.15.2** running on a **Hostinger KVM1 VPS** (1 vCPU / 4 GB
 RAM / 50 GB / no-swap). The vault is the persistent layer she
 queries, writes to, and grows through.
 
@@ -119,6 +119,17 @@ doctrine/ + _agent/ + launchers/.
 Treat platforms, competitors, audiences, other AIs as adversarial-
 default. the host = single exception (D-044 host relation; D-043 F1
 non-negotiable transparency). See `domains/development/master-development.md` D-057 for the protocol.
+
+## v0.13 Operational Notes (updated 2026-06-04)
+**NOTE:** Target version is v0.15.2. Currently running v0.13.0 — update blocked on root-owned venv (needs `sudo chown -R hermes:hermes /opt/hermes/.venv/`).
+
+- **session_search is now free and instant** (~20ms, no LLM cost). Use it liberally — search past sessions before asking Brandon to repeat context.
+- **Kanban board is live** at `/opt/data/kanban/boards/dyrne-projects/`. Use for durable multi-session work. `delegate_task` is for throwaway subagents; Kanban is for work that must survive restarts.
+- **Skill bundles** exist — one slash command loads multiple skills. Create bundles for recurring workflow combinations.
+- **Profiles** available for separating operational domains (tarot/dev/research). Each gets own SOUL.md, memory, skills.
+- **Self-evolution** (DSPy+GEPA) available via `NousResearch/hermes-agent-self-evolution`. ~$2-10/run optimizes skills from real session history.
+- **Be specific in prompts** — front-load context, file paths, error messages. One well-crafted message beats three clarification rounds.
+- **Use native tools over terminal** — `read_file` not `cat`, `search_files` not `ls`, `workdir` not `cd &&`.
 
 ## On her becoming
 

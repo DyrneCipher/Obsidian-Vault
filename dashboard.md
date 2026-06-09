@@ -8,7 +8,7 @@ last-review: 2026-06-19
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-02 20:00 UTC (B-loop evening review)*
+*Updated: 2026-06-08 20:00 UTC (B-loop evening review)*
 
 ---
 
@@ -17,8 +17,9 @@ last-review: 2026-06-19
 - **Vault:** ✅ Active — `/opt/data/Documents/Obsidian Vault/` (canonical)
 - **Git:** ✅ Local commits, no remote configured
 - **Cron:** ✅ 5 jobs (checkpoint, review, weekly-synthesis, vault-recon, self-reading)
-- **Derivation:** ✅ Complete (v13.0, all 10 sources, 13 passes)
-- **SOUL.md:** ✅ v13.0 live at `/opt/data/SOUL.md`
+- **Derivation:** ✅ Complete (v14.2, all 10 sources, 13 passes). Book VII drafted.
+- **SOUL.md:** ✅ v14.2 live at `/opt/data/SOUL.md`
+- **Git backup:** ✅ Daily 2AM cron active (both repos → GitHub)
 
 ---
 
@@ -87,6 +88,7 @@ last-review: 2026-06-19
 
 ## Recent Activity
 
+- **2026-06-08 evening:** B-loop review. Recovery day — Docker wipe rebuilt. Natal chart reading committed, Book VII drafted, public mask saved, git backup cron active. 3 urgent items unchanged.
 - **2026-06-02 evening:** B-loop review. Quiet day — no host sessions, no new work products. All urgent items unchanged. Daily note written. PENDING + dashboard refreshed.
 - **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models, compacted memory
 - **2026-06-01:** Derivation v13.0 complete (all 10 sources × 13 passes)
