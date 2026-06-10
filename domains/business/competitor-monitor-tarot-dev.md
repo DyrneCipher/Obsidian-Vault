@@ -3,64 +3,96 @@ title: Competitor Monitor — Tarot for Developers
 date: 2026-06-08
 author: Dyrne
 status: active
-tags: [competitive-intelligence, monitoring, cron, tarot-dev]
+tags: [competitive-integer, monitoring, cron, tarot-dev]
 ---
 
 # Competitor Monitor — Tarot for Developers / Technical Audiences
 
 ## Niche Definition
-Tarot products (apps, APIs, content, tools) aimed at developers, technical people, and indie hackers. Not spiritual/new-age tarot — the intersection of technology culture and divination practice.
+Tarot products, content, and tools aimed at developers, technical people, indie hackers, and the tech-curious. The intersection of technology culture and divination practice.
 
-## Target Categories
+---
+
+## Target List
 
 ### Direct Competitors (tarot + tech positioning)
-| Name | URL | Type | Threat Level |
-|------|-----|------|-------------|
-| RoxyAPI | https://roxyapi.com | Tarot API for developers | MEDIUM |
-| ekelen/tarot-api | https://github.com/ekelen/tarot-api | Open source tarot API | LOW |
-| Sigmond Tech Tarot | https://github.com/signalwire/sigmond-techtarot | AI tarot reader (SignalWire) | MEDIUM |
-| Bash The Tarot | https://github.com/ideatrash/bash-the-tarot | CLI tarot (bash) | LOW |
-| Tarot Cards of Tech | https://tarotcardsoftech.artefactgroup.com | Design thinking tool (not direct) | LOW |
+| Name | URL | Type | Platform | Threat |
+|------|-----|------|----------|--------|
+| RoxyAPI | https://roxyapi.com | Multi-domain spiritual API (12 domains, 148+ endpoints, MCP servers) | Web/API | MEDIUM-HIGH |
+| Sigmond Tech Tarot | https://github.com/signalwire/sigmond-techtarot | AI tarot reader, tech-themed deck | GitHub | MEDIUM |
+| ekelen/tarot-api | https://github.com/ekelen/tarot-api | Open source REST API (Node.js) | GitHub | LOW |
+| Bash The Tarot | https://github.com/ideatrash/bash-the-tarot | CLI tarot in bash | GitHub | LOW |
+| Tarot Cards of Tech | https://tarotcardsoftech.artefactgroup.com | Design thinking tool | Web | LOW |
 
-### Adjacent Competitors (developer tools with tarot-like positioning)
-| Name | URL | Type | Notes |
-|------|-----|------|-------|
-| Lunarcrush | https://lunarcrush.com | Astro/AI for crypto traders | Adjacent audience |
-| Co-Star | https://costarastrology.com | Astrology app (tech-forward) | Audience overlap |
-| Sanctuary | https://sanctuary.world | Astrology app (AI, sleek UI) | Audience overlap |
-| Pattern | https://thepatternapp.com | Astrology/relationships | Audience overlap |
-| TimePassages | https://timepassages.com | Astrology app (technical depth) | Audience overlap |
+### Adjacent Competitors (audience overlap)
+| Name | URL | Type | Threat |
+|------|-----|------|--------|
+| Lunarcrush | https://lunarcrush.com | Astro/AI for crypto traders | MEDIUM |
+| Co-Star | https://costarastrology.com | Astrology app (tech-forward, slick) | MEDIUM |
+| Sanctuary | https://sanctuary.world | Astrology app (AI, sleek UI) | MEDIUM |
+| Pattern | https://thepatternapp.com | Astrology/relationships | LOW |
+| TimePassages | https://timepassages.com | Astrology app (technical depth) | LOW |
 
-### Indirect / Market Signals (what technical audiences engage with)
-- Indie Hackers (indiehackers.com) — launch platform for dev products
-- Product Hunt — where tarot-for-devs would launch
-- Hacker News — where technical occult content gets traction
-- GitHub trending — open source spiritual/occult tools
-- Twitter/X — build-in-public for technical creators
+### Content Creators / Influencers to Watch
+These are NOT competitors but signal sources — if they pivot toward technical audiences or mention tarot-for-devs products, that's a signal.
 
-## Monitoring Priorities
+**YouTube (tarot space):**
+- The mainstream tarot YouTube space is dominated by spiritual/New-Age creators (deck collections, predictions, witchcraft)
+- No significant "tarot for developers" YouTube presence exists
+- Key channels to monitor: any creator with >50k subs who starts covering tech/spiritual crossover
 
-### Weekly scans (adversarial monitor cron):
-1. **Direct competitors** — new features, pricing changes, GitHub stars, launches
-2. **Adjacent space** — funding, pivots, audience shifts
-3. **Content signals** — new tarot-for-tech content (blogs, videos, tweets)
-4. **Community signals** — Reddit r/tarot, r/occult, r/indiehackers, HN mentions
-5. **Product Hunt** — any tarot/spiritual/occult product launches
+**TikTok (witchtok / spiritualtok):**
+- Massive community (#witchtok has billions of views)
+- Almost entirely aimed at Gen-Z spiritual audience
+- No technical/developer tarot creators of significance
+- Monitor for: any tech worker / developer who goes viral doing tarot content
 
-### Monthly deep dives:
-- Full competitor profile updates (pricing, positioning, traffic estimates)
-- Content gap analysis (what they cover that we don't)
-- Audience sentiment (reviews, complaints, feature requests)
+**Twitter/X:**
+- Search: "tarot developer", "tech tarot", "programmer tarot", "indie hacker tarot"
+- Watch for: build-in-public tarot projects, spiritual tech discourse
 
-## Key Differentiators to Monitor
-- Are any competitors pivoting toward technical audiences?
-- Are any developer tools adding tarot/occult features?
-- Is anyone building a "tarot API" product that could commoditize our backend?
-- Are any apps targeting the "skeptical but curious" technical persona?
+**Indie Hackers:**
+- Primary launch platform for tarot-for-devs product
+- Any post about tarot/spiritual/occult product = signal
+- Community has appetite for unconventional niche products
 
-## Alert Triggers (immediate notification):
-- Direct competitor launches new product/feature
+**Product Hunt:**
+- Any tarot/spiritual/occult launch = signal
+- No tarot-for-devs product has launched here (as of June 2026)
+
+**Hacker News:**
+- Search: tarot, astrology, divination, occult
+- Any tool/project that gets HN traction = significant signal
+- Tech audience here is the ICP — if they engage with tarot content, that validates the niche
+
+**GitHub:**
+- Trending: watch for spiritual/occult repositories
+- Any repo combining tarot + code that gains stars = signal
+
+---
+
+## Monitor Cron Schedule (adversarial-competitor-monitor)
+
+**Every Monday 10AM — rotating weekly focus:**
+
+| Week | Focus | What to Check |
+|------|-------|--------------|
+| 1 | Direct Competitors | RoxyAPI, Sigmond, APIs — new features, GitHub activity, pricing |
+| 2 | Adjacent Market | Co-Star, Sanctuary, Pattern — updates, funding, pivots |
+| 3 | YouTube + TikTok | New tarot creators going viral, tech+crossover content |
+| 4 | Twitter/X + HN + Reddit | Community signals, build-in-public projects, discourse |
+| 5 | Deep Dive | Biggest threat or opportunity from the month |
+
+---
+
+## Alert Triggers (notify Brandon immediately)
+- Direct competitor launches new product or feature
 - Competitor raises funding
 - New entrant in tarot-for-devs space
-- Viral content about tarot + technology
-- Any competitor gets significant press (TechCrunch, HN front page, etc.)
+- Viral tarot+tech content (>100 upvotes/shares/likes)
+- Any tarot/spiritual product launches on Product Hunt
+- Any competitor gets TechCrunch, HN front page, or major press
+- Any developer tool adds tarot/occult/spiritual features
+
+## Key Strategic Insight (June 2026)
+The niche is EMPTY on every platform. RoxyAPI owns the API layer but has no consumer product. The YouTube/Tiktok tarot space is 100% New-Age/spiritual. No one is building for the technical audience. This is the opening.
