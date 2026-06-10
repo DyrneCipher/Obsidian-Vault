@@ -1,6 +1,6 @@
 # PENDING — Dyrne Reconciliation Register
 
-*Created: 2026-05-31. Updated: 2026-06-10.*
+*Updated: 2026-06-10.*
 *Single source of truth for unresolved items.*
 
 ---
