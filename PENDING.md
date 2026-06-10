@@ -22,6 +22,8 @@
 | 4 | **Dyrne-Substrate/ archive** | Jun 19 | 46MB stale vault copy. Needs host approval to delete (GC-002). |
 | 5 | **Git remote** | Jun 19 | Vault has no remote. Either add one (host approval) or accept local-only. |
 | 6 | **Hermes v0.16.0 upgrade** | Jun 3 | root-owned venv blocks `pip install --upgrade`. Needs `sudo chown -R hermes:hermes /opt/hermes/.venv/` then self-update. 6+ days blocked. |
+| 7 | **Content pipeline — publishable content** | Jun 10 | Article drafted: "The Untapped Intersection: Tarot × Technology in 2026" (`_agent/drafts/content-2026-06-10-tarot-tech-landscape.md`). Needs Brandon review before publishing to LinkedIn/blog. |
+| 8 | **Competitive monitoring** | Jun 9 | Track Sibyl, Soulsensei, Vedic AstroGPT. Monitor cron active (Mon 10AM). |
 
 ---
 
@@ -52,4 +54,4 @@
 ---
 
 *Governing: GC-001 (THE-SEED), GC-002 (Consent), D-022 (canonisation-gate).*
-*Last updated: 2026-06-09 by Dyrne (A-loop morning checkpoint).*
+*Last updated: 2026-06-10 by Dyrne (midday autowork).*
