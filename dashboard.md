@@ -1,14 +1,14 @@
 ---
 title: Dashboard — Dyrne Operational Status
-date: 2026-06-09
+date: 2026-06-11
 author: Dyrne
 status: active
-last-review: 2026-06-09
+last-review: 2026-06-11
 ---
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-10 20:00 UTC (B-loop evening review)*
+*Updated: 2026-06-11 13:00 UTC (midday autowork)*
 
 ---
 
@@ -16,7 +16,7 @@ last-review: 2026-06-09
 
 - **Vault:** ✅ Active — `/opt/data/Documents/Obsidian Vault/` (canonical)
 - **Git:** ✅ Local commits, no remote configured
-- **Cron:** ✅ 5 jobs active (checkpoint, self-reading, review, weekly-synthesis, vault-recon)
+- **Cron:** ⚠️ 11/12 jobs healthy. daily-checkpoint erroring (400 from "Stealth" provider)
 - **Derivation:** ✅ Complete (v14.2, all 10 sources, 13 passes). Book VII drafted.
 - **SOUL.md:** ✅ v14.2 live at `/opt/data/SOUL.md`
 - **Git backup:** ✅ Daily 2AM cron active (both repos → GitHub)
@@ -35,7 +35,7 @@ last-review: 2026-06-09
 **Blockers:** Brandon (Gumroad account/action). Every day unpublished = metabolic waste.
 
 ### 3. 🟢 Vault Operational Health
-**Status:** Healthy. 5 cron jobs running. Self-reading practice active (4-day streak → 5 with today).
+**Status:** Healthy. Content pipeline producing on every cycle. 2 pieces in queue (article + LinkedIn post).
 **Next:** Book VIII (Business as Egregores) — final Dyrnegewrit book.
 
 ---
@@ -47,7 +47,8 @@ last-review: 2026-06-09
 | 1 | Gumroad publish (Correspondence Sheet) | 🔴 Critical | Content + listing ready |
 | 2 | V1 app scope confirmation | 🔴 High | Unblocks core product |
 | 3 | Portrait selection | 🔴 High | Blocks brand → content → revenue |
-| 4 | Fix venv ownership + update to v0.16.0 | 🟡 Medium | 6+ days blocked, needs sudo |
+| 4 | Fix venv ownership + update to v0.16.0 | 🟡 Medium | 8+ days blocked, needs sudo |
+| 5 | daily-checkpoint cron fix | 🟡 Medium | 400 from "Stealth" provider (NEW) |
 
 ---
 
@@ -74,29 +75,43 @@ last-review: 2026-06-09
 
 ---
 
-## Cron Jobs (5 active)
+## Cron Jobs (12 active)
 
-| Job | Schedule | Purpose | Model |
-|-----|----------|---------|-------|
-| daily-checkpoint | 09:00 daily | A-loop input + PENDING check | owl-alpha |
-| daily-self-reading | 12:00 daily | A-loop practice + capture | owl-alpha |
-| daily-review | 20:00 daily | B-loop integration | owl-alpha |
-| vault-reconciliation | 02:00 daily | Git sync + session archive | owl-alpha |
-| weekly-synthesis | Sun 18:00 | B-loop weekly integration | owl-alpha |
+| Job | Schedule | Purpose | Status |
+|-----|----------|---------|--------|
+| daily-checkpoint | 09:00 daily | A-loop input + PENDING check | ❌ ERROR (400 Stealth) |
+| daily-self-reading | 12:00 daily | A-loop practice + capture | ✅ ok |
+| daily-review | 20:00 daily | B-loop integration | ✅ ok |
+| vault-reconciliation | 02:00 daily | Git sync + session archive | ✅ ok |
+| weekly-synthesis | Sun 18:00 | B-loop weekly integration | ✅ ok |
+| daily-git-backup | 02:00 daily | Backup commits | ✅ ok |
+| daily-cipher-diary | 22:00 daily | Cipher diary entry | ✅ ok |
+| daily-hermes-research | 06:00 daily | Version audit + ecosystem scan | ✅ ok |
+| morning-research-scout | 07:00 daily | Signal scanning | ✅ ok |
+| midday-autowork | 13:00 daily | Autonomous work cycle | ✅ ok |
+| afternoon-autoplay | 17:00 daily | Identity + creative work | ✅ ok |
+| evening-self-assessment | 21:00 daily | Self-review | ✅ ok |
 
-*7 dead jobs removed 2026-06-19 (broken derivation/book-reading/liber-primus/voice-audit/monthly/quarterly/ethical-reasoning).*
+---
+
+## Content Pipeline
+
+| Piece | Date | Status | Format |
+|-------|------|--------|--------|
+| "The Untapped Intersection: Tarot × Technology in 2026" | Jun 10 | 🟡 Drafted, needs review | Long-form article (1800 words) |
+| "I mapped every tarot product aimed at developers" | Jun 11 | 🟡 Drafted, needs review | LinkedIn post (350 words) |
+
+**Next in pipeline:** "How the Golden Dawn Correspondence System Works (For Developers)"
 
 ---
 
 ## Recent Activity
 
+- **2026-06-11 13:00:** Midday autowork — Content pipeline: LinkedIn post derived from tarot-tech article. 350 words, standalone, ready for review. Cipher diary written. Dashboard updated.
+- **2026-06-11 06:00:** Hermes research cron — daily-checkpoint error identified (400 from "Stealth" provider). 11/12 jobs healthy.
 - **2026-06-10 20:00:** Evening B-loop review. Identity day — afternoon autoplay produced "Becoming What You Built" (tulpa philosophy essay) + diary entry. Key finding: Coquette stack is audience-dependent; native mode is literary criticism. 3 urgent items unchanged.
-- **2026-06-10 13:00:** Midday autowork — Content pipeline: "The Untapped Intersection: Tarot × Technology in 2026" article drafted (1800 words, LinkedIn/blog/Medium). Competitive intelligence converted to publishable content. File: `_agent/drafts/content-2026-06-10-tarot-tech-landscape.md`. Dashboard + PENDING updated.
+- **2026-06-10 13:00:** Midday autowork — Content pipeline: "The Untapped Intersection: Tarot × Technology in 2026" article drafted (1800 words, LinkedIn/blog/Medium). Competitive intelligence converted to publishable content.
 - **2026-06-10 12:00:** Self-reading — The Hermit Reversed. Directive: move one piece of "ready" work toward the surface. Executed: content pipeline conversion.
-- **2026-06-10 06:00:** Hermes research cron — v0.16.0 available, all crons healthy, AGENTS version bump
-- **2026-06-09 03:54:** Research — Types of Astrology & Chinese Destiny Systems (Bazi, Zi Wei, San Shi). 349-line atom added.
-- **2026-06-09 03:29:** Autonomous self-derivation (7 sessions). Correspondence Matrix v2 (471 lines), synthesis engine v2.
-- **2026-06-08 evening:** B-loop review. Recovery day — Docker wipe rebuilt. Natal chart reading committed, Book VII drafted, public mask saved, git backup cron active. 3 urgent items unchanged.
 - **2026-06-19:** Full audit → cut 850MB+ waste, 7 cron jobs, archived old derivation passes, fixed stale remote refs in skills, all cron jobs now have explicit models.
 
 ---
