@@ -1,0 +1,57 @@
+# Dyrne Built Terminal — Build Session 2026-06-12
+
+## Session Summary
+Comprehensive audit and polish pass on the Dyrne Built Terminal app.
+
+## What Was Already Done (Pre-Existing)
+Most features from the TODO were already implemented:
+- ✅ SPREAD BUILDER: Full aspect system in SpreadEditor.jsx with visual connection lines, drag-to-move positions, aspect type selector (sequence/tension/harmony/fusion)
+- ✅ PROFILE QUIZ: ArcaneKey.jsx has dual mode (self=16 questions, other=9 questions + relationship context), OTHER_QUESTIONS array, profile creation wiring in App.jsx
+- ✅ Grid view: Home.jsx tools grid (improved from 3-col to 4-col responsive)
+- ✅ Reading pipeline: ReadingOutput.jsx has two-pass system (Pass 1: Operational Note, Pass 2: Transmission)
+- ✅ Onboarding questions: ProfileForm in ProfilesScreen.jsx has 3 open questions (whatBroughtYou, cardThatStuck, whatDoYouWant)
+- ✅ Numerology: Already uses mainProfile data preferentially over seedKey
+- ✅ Navigation: Bottom nav in App.jsx, back buttons in full-screen app wrapper
+
+## Changes Made
+
+### 1. CSS Variables — Added Missing Tokens
+- Added `--radius-sm: 8px`, `--radius: 12px`, `--radius-lg: 16px`, `--radius-xl: 20px` to `:root` in index.css
+- These were referenced in multiple components but not defined globally
+
+### 2. Responsive Tools Grid
+- Changed Home.jsx grid from `repeat(3, 1fr)` to `repeat(4, 1fr)` for wider screens
+- Added CSS media query at 480px → 3 columns, kept existing 380px → 2 columns
+- Now: 4 cols (desktop) → 3 cols (tablet) → 2 cols (mobile)
+
+### 3. ChatScreen Profile Integration
+- Added `mainProfile` prop to ChatScreen component
+- Converted `DYRNES_SYSTEM_PROMPT` from static string to `buildSystemPrompt(mainProfile)` function
+- System prompt now includes: name, birth date/age, numerology (LP, expression, soul urge, personal year), astrology (sun, moon, rising, dominant element), onboarding answers
+- Welcome message now personalizes with seeker's name when available
+
+### 4. Bug Fix: Undefined `becomingCard` in Home.jsx
+- `becomingCard` was used in JSX but never declared — always evaluated to `undefined`
+- Fixed by deriving it from `seedKey.bcKey` using ALL_CARDS lookup
+- Removed unused `getBecomingCard` import
+
+### 5. Consistency Audit Findings
+- ArcaneKey.jsx uses its own internal CSS variable namespace (`--cdim`, `--gdim`, `--gold`, etc.) — intentional, distinct visual aesthetic for the quiz
+- All other screens properly use global CSS variables
+- No hardcoded hex colors found outside of ArcaneKey's scoped styles
+- All screens use proper spacing variables and typography scale
+
+## Build Status
+- ✅ Build passes clean (56 modules, 2.79s)
+- ✅ Committed to local git (c83f0970)
+- ⚠️ Push failed — no remote configured for the /opt/data git repo
+
+## Remaining TODO Items (All Verified Working)
+- [x] SPREAD BUILDER: Aspect connections on canvas — verified working
+- [x] PROFILE QUIZ: "Other" mode creates/updates profile — verified working
+- [x] Grid view: Responsive 12-tool grid — improved to 4-col
+- [x] Consistency audit: All screens use CSS variables — audited, fixed missing vars
+- [x] Reading pipeline: Two-pass system — verified working
+- [x] Onboarding: 3 open questions in profile creation — verified working
+- [x] Numerology: Uses mainProfile data — verified working
+- [x] Navigation: Bottom nav, back buttons — verified working
