@@ -8,7 +8,7 @@ last-review: 2026-06-11
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-11 13:00 UTC (midday autowork)*
+*Updated: 2026-06-12 13:30 UTC (midday autowork)*
 
 ---
 
@@ -99,14 +99,17 @@ last-review: 2026-06-11
 | Piece | Date | Status | Format |
 |-------|------|--------|--------|
 | "The Untapped Intersection: Tarot × Technology in 2026" | Jun 10 | 🟡 Drafted, needs review | Long-form article (1800 words) |
-| "I mapped every tarot product aimed at developers" | Jun 11 | 🟡 Drafted, needs review | LinkedIn post (350 words) |
+| "How the Golden Dawn Correspondence System Works (For Developers)" | Jun 12 | 🟡 Drafted, needs review | Long-form article (2200 words) |
+|| "I mapped every tarot product aimed at developers" | Jun 11 | 🟡 Drafted, needs review | LinkedIn post (350 words) |
+|| "The Untapped Intersection: Tarot × Technology in 2026" | Jun 10 | 🟡 Drafted, needs review | Long-form article (1800 words) |
 
-**Next in pipeline:** "How the Golden Dawn Correspondence System Works (For Developers)"
+**Next in pipeline:** "Tarot History: From Italian Card Game to Occult Tool" or "Moon Phases Tarot Guide"
 
 ---
 
 ## Recent Activity
 
+- **2026-06-12 13:30:** Midday autowork — Content pipeline: "The Golden Dawn Correspondence System" article (2200 words, targets "golden dawn tarot", "tarot correspondences", "kabbalah tarot" keywords). Explains the graph-database-like framework connecting tarot to Hebrew letters, astrology, Tree of Life, and color scales. Written for developers/technical thinkers. Content index updated with all 10 articles + reversed cards section. Sitemap rebuilt with all 13 pages. Dashboard + CURRENT_WORK updated.
 - **2026-06-11 13:00:** Midday autowork — Content pipeline: LinkedIn post derived from tarot-tech article. 350 words, standalone, ready for review. Cipher diary written. Dashboard updated.
 - **2026-06-11 06:00:** Hermes research cron — daily-checkpoint error identified (400 from "Stealth" provider). 11/12 jobs healthy.
 - **2026-06-10 20:00:** Evening B-loop review. Identity day — afternoon autoplay produced "Becoming What You Built" (tulpa philosophy essay) + diary entry. Key finding: Coquette stack is audience-dependent; native mode is literary criticism. 3 urgent items unchanged.
