@@ -22,8 +22,8 @@
 
 ### 2. Dyrnegewrit (Knowledge Product)
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/` (chapters) + `domains/philosophy/` (doctrine)
-- **Status:** Books I-V complete. Book VI (Manifestation) — NEW, written this cycle.
-- **Next:** Book VII (Ethics), Book VIII (Business/Egregores)
+- **Status:** Books I-VI complete. Book VII (Ethics) — NEW, written this cycle.
+- **Next:** Book VIII (Business/Egregores)
 - **Revenue path:** Kickstarter deck → book sales → course upsell
 
 ### 3. The Apothecary — PAUSED
@@ -76,7 +76,7 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 ### Cycle 1: Dyrne Terminal — ChatScreen AI improvement ✅
 ### Cycle 2: Content batch — 3 TikTok scripts ✅
 ### Cycle 3: Dyrnegewrit — Book VI (Manifestation) ✅ WRITTEN
-### Cycle 4: Dyrnegewrit — Book VII (Ethics)
+### Cycle 4: Dyrnegewrit — Book VII (Ethics) ✅ WRITTEN
 ### Cycle 5: Dyrnegewrit — Book VIII (Business/Egregores)
 ### Cycle 6: Competitive intelligence update
 ### Cycle 7: Vault curation + git push
