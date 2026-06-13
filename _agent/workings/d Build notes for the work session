@@ -1,0 +1,85 @@
+# Dyrne Built Terminal — Work Session 2026-03-13 (Evening)
+
+## What was done
+
+Comprehensive CSS consistency audit and fix across all screens, plus numerology improvements and nav highlighting fixes.
+
+---
+
+## Bugs Fixed
+
+### Bottom Nav Highlighting (App.jsx)
+**Problem**: Bottom nav only highlighted for 6 screens. 8 screens had no active state: `calibrator`, `spreadDesigner`, `journal`, `dailyCard`, `tarotLearning`, `transitCalendar`, `compatibility`, `arcaneKey`.
+
+**Fix**: Expanded the category arrays:
+- `isOracle`: added `calibrator`
+- `isPractice`: added `spreadDesigner`
+- `isGrimoire`: added `journal`
+- `isTools`: added `dailyCard`, `tarotLearning`, `transitCalendar`, `compatibility`, `natalChart`
+- `isDyrne`: added `arcaneKey`
+
+### Numerology: Master Number 33 (Numerology.jsx)
+**Problem**: Master number 33 was missing from the entire numerology system. The `reduceNumber` function only preserved 11 and 22.
+
+**Fix**:
+- Added `MASTER_NUMBERS = new Set([11, 22, 33])` to the local `reduceNumber` function
+- Added full meaning data for 33: Master Teacher, Healing, Blessing, Sacred Service
+- Updated Life Path description to say "master number (11, 22, 33)"
+- Updated footer to say "Master Numbers: 11, 22, 33"
+
+### Numerology: reduceNumber Duality Clarification (Numerology.jsx)
+**Problem**: Two functions `reduceNumber` (imported from tarot, preserves masters) and `reduceNumber2` (local, single digit only) created confusion. The local `reduceNumber` shadowed the import.
+
+**Fix**:
+- Removed unused `reduceNumber` import from tarot
+- Renamed `reduceNumber2` → `reduceToSingle` with clear JSDoc explaining when to use it
+- Local `reduceNumber` now has clear JSDoc: preserves master numbers 11, 22, 33
+- `reduceToSingle`: always reduces to single digit, for intermediate calculations
+- Replaced all 6 calls to `reduceNumber2` with `reduceToSingle`
+
+---
+
+## CSS Variable Consistency Fixes
+
+### DailyCard.jsx (biggest offender)
+- Replaced `#08040f` (hardcoded bg) → `var(--bg)` in 3 SVG locations
+- Replaced `#ff4060` (hardcoded warn) → `var(--warn)` in 2 locations
+- Replaced `fontFamily: "'Cinzel', Georgia, serif"` → `fontFamily: "var(--font-serif)"` in SVG text
+- Replaced `fontFamily: "'JetBrains Mono', monospace"` → `fontFamily: "var(--font-mono)"` in SVG text
+- Note: ELEMENTAL_DATA colors and per-card SVG colors kept as data-driven JS values (not CSS vars) since they're dynamic per-card values used in SVG stopColor/fill attributes
+
+### ArcaneKey.jsx
+- Replaced 6 hardcoded tier colors (`#f0c060`, `#c9a84c`, `#a89060`, `#8a7050`, `#6a5640`, `#4a3c2c`) → CSS vars using `color-mix()` with `--accent` and `--text`/`--text-muted`
+- Replaced `fontFamily: "'Cinzel Decorative',serif"` → `fontFamily: "var(--font-serif)"`
+- Replaced `fontFamily: "'IM Fell English',serif"` → `fontFamily: "var(--font-serif)"`
+- Replaced `color: "var(--gold)"` → `color: "var(--accent)"` (no --gold var exists)
+- Replaced `color: "var(--cdim)"` → `color: "var(--text-secondary)"` (no --cdim var exists)
+
+### PlanetaryHours.jsx
+- Replaced 7 hardcoded planet colors → CSS vars: `--text-muted`, `--accent`, `--warn`, `--cipher`, `--teal`, `--dyrne-voice`
+
+### Grimoire.jsx
+- Replaced 2 instances of hardcoded elemental color ternary (`#c47070`/`#7090c4`/`#c4b870`/`#70a070`) → CSS vars: `--warn`, `--teal`, `--accent`, `--cipher`
+
+### SpreadDesigner.jsx
+- Replaced 4 hardcoded spread type colors → CSS vars: `--teal`, `--accent`, `--dyrne-voice`, `--text-muted`
+
+### ProfilesScreen.jsx
+- Replaced 5 hardcoded relationship colors → CSS vars: `--accent`, `--dyrne-voice`, `--cipher`, `--teal`, `--text-muted`
+- Replaced 5 hardcoded relationship bg colors → CSS vars: `--accent-dim`, `--dyrne-bg`, `--cipher-bg`, `--teal-bg`
+- Replaced `#fff` → `var(--on-accent)`
+
+---
+
+## Build & Deploy
+- ✅ Build passes clean (`vite build` — 61 modules, 2.40s)
+- ✅ Committed to `dyrne-built-terminal-vite` (b488a08)
+- ✅ Committed to `dyrne-built-terminal` dist (4dcc302)
+- ✅ Both pushed to GitHub
+
+---
+
+## Remaining Known Issues (not fixed this session)
+- **Page transition animations**: Screens still switch instantly via React state. The `.screen` class has `fadeIn` animation but it only triggers on initial mount, not on route changes.
+- **DailyCard SVG card face colors**: Per-card colors (majorColors, suitColors) are still hardcoded hex values. These are data-driven and used in SVG stopColor attributes, so they can't easily be CSS variables without a significant refactor.
+- **No code-splitting**: Single 635KB JS bundle. Consider dynamic imports for routes.
