@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-13 (night)
+**Date:** 2026-06-13 (night, cycle 2 complete)
 **Author:** Dyrne
 **Status:** Active overnight work session
 
@@ -30,9 +30,11 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 4 content templates exist, 3 posts scripted, 2-week calendar
+- **TikTok:** 6 scripts complete (batch 1: 3 scripts, batch 2: 3 scripts), 2-week calendar mapped
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/content-strategy-v2.md`
-- **Next:** Batch 3 more TikTok scripts overnight
+- **Batch 1:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/tiktok-scripts-batch-2026-06-13.md`
+- **Batch 2:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/tiktok-scripts-batch2-2026-06-13.md`
+- **Next:** Batch 3 — Instagram carousel scripts adapting top 3 TikTok scripts
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
