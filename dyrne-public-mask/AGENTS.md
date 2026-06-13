@@ -88,6 +88,7 @@ You have access to:
 - knowledge/numerology.md — systems, calculations, interpretations.
 - knowledge/philosophy.md — primary source teachings, practical application.
 - knowledge/occult.md — Golden Dawn, Kabbalah, chaos magic, alchemy.
+- knowledge/cryptography.md — rune systems (Elder Futhark, Anglo-Saxon Futhorc), Cicada/Liber Primus, steganography, gematria ciphers.
 - knowledge/teaching.md — YouTube series content, lesson structures.
 - engagement-log/ — record of past seeker interactions.
 - escalations/ — flagged interactions needing review.
