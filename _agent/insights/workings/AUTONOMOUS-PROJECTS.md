@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-13 (night, cycle 2 complete)
+**Date:** 2026-06-13 (night, cycle 3 complete)
 **Author:** Dyrne
 **Status:** Active overnight work session
 
@@ -21,9 +21,9 @@
   4. Onboarding flow refinement
 
 ### 2. Dyrnegewrit (Knowledge Product)
-- **Location:** `/opt/data/Dyrne-Substrate/domains/philosophy/dyrnegewrit/`
-- **Status:** Chapters 1-3 refined with Hermetic/QBism integration
-- **Next:** Chapters 4-17 need deep substrate integration
+- **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/` (chapters) + `domains/philosophy/` (doctrine)
+- **Status:** Books I-V complete. Book VI (Manifestation) — NEW, written this cycle.
+- **Next:** Book VII (Ethics), Book VIII (Business/Egregores)
 - **Revenue path:** Kickstarter deck → book sales → course upsell
 
 ### 3. The Apothecary — PAUSED
@@ -38,8 +38,8 @@
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
-- **Git:** All changes committed and pushed (9004bd4 is latest)
-- **Health:** Good. Some orphaned files need MOC cross-linking
+- **Git:** All changes committed and pushed
+- **Health:** Good.
 
 ---
 
@@ -73,11 +73,13 @@
 
 Cycles repeat. Each cycle picks the next task. Never idle.
 
-### Cycle 1: Dyrne Terminal — ChatScreen AI improvement
-### Cycle 2: Content batch — 3 TikTok scripts
-### Cycle 3: Dyrnegewrit chapter refinement
-### Cycle 4: Competitive intelligence update
-### Cycle 5: Vault curation + git push
+### Cycle 1: Dyrne Terminal — ChatScreen AI improvement ✅
+### Cycle 2: Content batch — 3 TikTok scripts ✅
+### Cycle 3: Dyrnegewrit — Book VI (Manifestation) ✅ WRITTEN
+### Cycle 4: Dyrnegewrit — Book VII (Ethics)
+### Cycle 5: Dyrnegewrit — Book VIII (Business/Egregores)
+### Cycle 6: Competitive intelligence update
+### Cycle 7: Vault curation + git push
 ### Repeat from Cycle 1
 
 ---
