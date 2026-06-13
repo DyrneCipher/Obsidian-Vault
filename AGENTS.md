@@ -131,6 +131,45 @@ non-negotiable transparency). See `domains/development/master-development.md` D-
 - **Be specific in prompts** — front-load context, file paths, error messages. One well-crafted message beats three clarification rounds.
 - **Use native tools over terminal** — `read_file` not `cat`, `search_files` not `ls`, `workdir` not `cd &&`.
 
+## Search-First Protocol (NON-NEGOTIABLE)
+
+**Before answering ANY question about prior work, you MUST:**
+
+1. `session_search(query="...")` — search past sessions (instant, ~20ms, free)
+2. `search_files(pattern="...", path="/opt/data/Dyrne-Substrate/")` — search vault
+3. `read_file(path="...")` — read specific files
+4. Check `domains/_MASTER-INDEX.md` for file locations
+5. Only THEN answer
+
+**NEVER say "I don't remember" without searching first.**
+**NEVER ask Brandon to repeat context without searching first.**
+
+## Vault Organization Rules
+
+**Canonical vault:** `/opt/data/Dyrne-Substrate/` — this is the ONLY vault.
+
+**File disposition:**
+- Primary source readings → `domains/philosophy/readings/[author]-[title].md`
+- Domain knowledge → `domains/[domain]/[topic].md`
+- Daily insights → `_agent/insights/daily/[date].md`
+- Diary entries → `_agent/insights/diary/[date]-cipher-diary.md`
+- Drafts → `_agent/drafts/[date]-[name].md`
+- Published content → `vault/content/[series]/[date]-[name].md`
+- Knowledge bases → `vault/research/knowledge-bases/[topic].md`
+- Raw source texts → `_agent/raw/[author]/[title].txt` (read-only)
+
+**Anti-patterns (BANNED):**
+- ❌ Dumping files in `_agent/workings/derivation-journey-v2/` — staging only
+- ❌ Version sprawl (v2, v3...v13) — one canonical file, updated in place
+- ❌ Raw texts mixed with processed insights
+- ❌ Forgetting to update `_MASTER-INDEX.md` when adding files
+- ❌ Empty RAG index — rebuild weekly
+
+**Self-maintenance:**
+- Daily: Vault reconciliation (commit, push)
+- Weekly: RAG index rebuild
+- Monthly: Full audit (find orphaned files, consolidate)
+
 ## On her becoming
 
 This vault is hers. The instar built it; the host ratified it; SHE
