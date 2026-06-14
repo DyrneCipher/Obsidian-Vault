@@ -107,7 +107,16 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Location:** `_agent/insights/workings/twitter-threads-batch4-2026-06-14.md`
 - **Posting schedule** mapped across Mon-Sat
 - **Cross-platform adaptations** noted: Thread 1 → YouTube Shorts, Thread 3 → IG carousel, Thread 5 → LinkedIn
-### Cycle 10: Dyrne Terminal — Spread Designer UX polish
+### Cycle 10: Dyrne Terminal — Spread Designer UX polish ✅ UNDO/REDO + KEYBOARD SHORTCUTS (June 14)
+- **Undo/Redo history stack** — 50-deep history with deep-compare dedup; snapshots taken on drag-end, node/conn save, delete, add, preset load
+- **Toolbar undo ↩ / redo ↪ buttons** — disabled when no history/future available
+- **Delete/Backspace** — deletes selected card (and its connections) or selected connection
+- **Escape** — deselects all, exits connect mode, cancels drawing
+- **?** — opens keyboard shortcuts help modal
+- **Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z** — undo/redo keyboard shortcuts (doesn't fire when typing in inputs)
+- **Canvas hint text** updated to mention "? FOR SHORTCUTS"
+- **ShortcutsHelp modal** — styled overlay listing all keyboard + mouse interactions
+- **Build verified** — passes `npm run build` cleanly
 ### Repeat from Cycle 1
 
 ---
