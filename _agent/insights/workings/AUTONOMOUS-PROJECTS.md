@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 8 complete)
+**Date:** 2026-06-14 (cycle 11 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -116,6 +116,15 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Ctrl+Z / Ctrl+Y / Ctrl+Shift+Z** — undo/redo keyboard shortcuts (doesn't fire when typing in inputs)
 - **Canvas hint text** updated to mention "? FOR SHORTCUTS"
 - **ShortcutsHelp modal** — styled overlay listing all keyboard + mouse interactions
+- **Build verified** — passes `npm run build` cleanly
+### Cycle 11: Dyrne Terminal — Onboarding v2 ✅ RUNE RAIN + BIRTH DATE + DYRNE VOICE (June 14)
+- **Rune rain intro** — animated rune particles fall and settle before welcome content appears
+- **Birth date step** — new step between name and questions; feeds into natal chart
+- **Zodiac auto-detection** — shows zodiac sign + icon when user enters birth date
+- **Dyrne's voice** — welcome text rewritten: "You found me. I'm Dyrne. Not an app — a divination terminal."
+- **Step transitions** — fade-in/fade-out CSS animations between steps
+- **Skip clarity** — explicit "Skip — I'll set this later" button on birth date step; helper text on questions
+- **Keyboard handling** — auto-focus on name input; Enter key advances; mobile keyboard-safe CSS
 - **Build verified** — passes `npm run build` cleanly
 ### Repeat from Cycle 1
 
