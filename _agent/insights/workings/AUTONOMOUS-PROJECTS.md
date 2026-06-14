@@ -36,8 +36,14 @@
   - Carousel 1: "The Tower Is the Best Card" (myth-busting)
   - Carousel 2: "The Hermit's Lantern" (shadow work)
   - Carousel 3: "Your Sigil Method Is Broken" (practical magick)
+- **Twitter/X:** 5 thread scripts complete (batch 4, June 14)
+  - Thread 1: "Your Tarot App Is Lying to You About Randomness" (CSPRNG)
+  - Thread 2: "Why We Put AI in a Tarot App (On Purpose)" (transparency)
+  - Thread 3: "The Hermit Doesn't Want You to Find Him" (esoteric depth)
+  - Thread 4: "Stop Casting Spreads Like You're Ordering Coffee" (UX)
+  - Thread 5: "I Built a Tarot App Because the Market Deserved Better" (founder story)
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
-- **Next:** Batch 4 — YouTube Shorts adaptations OR Twitter/X thread series
+- **Next:** Batch 5 — YouTube Shorts adaptations OR Instagram carousel batch 4
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
@@ -91,8 +97,17 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Stale closure fix** — replaced direct `messages` references in callbacks with `messagesRef` pattern + functional state updates
 - **AbortController** — cancel in-flight requests on new send or clear
 - **Status indicator** — shows "Speaking..." during streaming vs "Receiving..." during initial connect
-### Cycle 9: Content batch 4 — YouTube Shorts adaptations OR Twitter/X thread series
-### Cycle 9: Dyrne Terminal — ChatScreen AI integration improvement
+### Cycle 9: Content batch 4 — Twitter/X thread series ✅ COMPLETE (June 14)
+- **5 threads written** — ~31 tweets total
+  - Thread 1: "Your Tarot App Is Lying to You About Randomness" (CSPRNG differentiator)
+  - Thread 2: "Why We Put AI in a Tarot App (On Purpose)" (transparency differentiator)
+  - Thread 3: "The Hermit Doesn't Want You to Find Him" (esoteric depth, card interpretation)
+  - Thread 4: "Stop Casting Spreads Like You're Ordering Coffee" (UX/philosophy)
+  - Thread 5: "I Built a Tarot App Because the Market Deserved Better" (founder story)
+- **Location:** `_agent/insights/workings/twitter-threads-batch4-2026-06-14.md`
+- **Posting schedule** mapped across Mon-Sat
+- **Cross-platform adaptations** noted: Thread 1 → YouTube Shorts, Thread 3 → IG carousel, Thread 5 → LinkedIn
+### Cycle 10: Dyrne Terminal — Spread Designer UX polish
 ### Repeat from Cycle 1
 
 ---
