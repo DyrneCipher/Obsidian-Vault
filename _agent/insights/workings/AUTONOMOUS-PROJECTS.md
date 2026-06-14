@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 20 complete)
+**Date:** 2026-06-14 (cycle 21 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -187,7 +187,28 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Stale closure fix** — used functional `setLines(prev => ...)` pattern to avoid stale closure in setTimeout callbacks
 - **Mobile CSS** — responsive SVG sizing, coin sizing, trigram stacking, changing line padding at 480px and 380px breakpoints
 - **Build verified** — passes `npm run build` cleanly
-- **Next terminal priority:** Daily card notification / streak system OR PWA manifest + service worker
+- **Next terminal priority:** PWA manifest + service worker
+
+### Cycle 21: Daily Card Streak System + Home CTA ✅ (June 14)
+- **New `src/utils/streakTracker.js`** — localStorage-backed streak engine:
+  - Consecutive day tracking with gap detection (1-day streak freeze per week)
+  - 7 milestones: 3/7/14/21/30/50/100 days with titles, messages, emojis
+  - `recordDraw()`, `getStreakInfo()`, `hasDrewToday()` exports
+  - Total draws, longest streak, current streak, freeze count tracked
+- **Home.jsx:**
+  - Streak banner (🔥 N Days) with progress bar to next milestone, clickable → DailyCard
+  - Prominent "Your Daily Card Awaits" CTA when not drawn today (pulsing border animation, contextual messaging about streak)
+  - Compact daily draw summary after today's draw with "Full Reading →" link
+  - DailyCard as first tool in grid with dynamic description
+  - `StreakProgressBar` component with gradient fill
+- **DailyCard.jsx:**
+  - `recordDraw()` called on card reveal — updates streak, fires milestones
+  - Milestone celebration overlay: full-screen modal with emoji, title, message, tap-to-dismiss
+  - Streak info card: contextual flavor text by streak range, best/total/freeze status
+- **App.jsx:** `dailyCard` route wired
+- **index.css:** `pulse-border`, `fadeIn`, `scaleIn` keyframe animations
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — `22b2dad`
 
 ### Cycle 19: Content batch 5 — YouTube Shorts adaptations ✅ COMPLETE (June 14)
 - **7 YouTube Shorts written** — 60s each, ready for production
