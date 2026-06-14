@@ -18,8 +18,9 @@ Tarot products, content, and tools aimed at developers, technical people, indie 
 ### Direct Competitors (tarot + tech positioning)
 | Name | URL | Type | Platform | Threat |
 |------|-----|------|----------|--------|
-| RoxyAPI | https://roxyapi.com | Multi-domain spiritual API (12 domains, 148+ endpoints, MCP servers) | Web/API | MEDIUM-HIGH |
-| Sigmond Tech Tarot | https://github.com/signalwire/sigmond-techtarot | AI tarot reader, tech-themed deck | GitHub | MEDIUM |
+|| RoxyAPI | https://roxyapi.com | Multi-domain spiritual API (12 domains, 148+ endpoints, MCP servers) | Web/API | MEDIUM-HIGH |
+|| Zodii | https://zodii.com.br | Developer-first astrology + numerology + tarot API + consumer app (launched HN June 2026) | Web/API+App | MEDIUM 🆕 |
+|| Sigmond Tech Tarot | https://github.com/signalwire/sigmond-techtarot | AI tarot reader, tech-themed deck | GitHub | MEDIUM |
 | ekelen/tarot-api | https://github.com/ekelen/tarot-api | Open source REST API (Node.js) | GitHub | LOW |
 | Bash The Tarot | https://github.com/ideatrash/bash-the-tarot | CLI tarot in bash | GitHub | LOW |
 | Tarot Cards of Tech | https://tarotcardsoftech.artefactgroup.com | Design thinking tool | Web | LOW |
