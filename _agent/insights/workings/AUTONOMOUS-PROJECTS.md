@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-|**Date:** 2026-06-14 (cycle 38 complete)
+|**Date:** 2026-06-14 (cycle 39 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -35,7 +35,8 @@
     19. **Content batch 11 — TikTok batch 4 (Lovers myth-bust, AI 30-day experiment, horoscope critique)** ✅ Cycle 36
     20. **Statistics Dashboard — personal reading analytics: donut charts (type distribution, elemental balance), top cards/runes/spreads with bar charts, 16-week activity heatmap, day-of-week histogram, hour-of-day histogram, suit distribution, reversed ratio, streak tracking** ✅ Cycle 37
     21. **Achievement System — 24 badges across 5 categories (Oracle/Explorer/Streak/Mastery/Social), AchievementsScreen with badge grid + tier styling (bronze/silver/gold/platinum) + progress bars + celebration modal + unlock log, achievement tracking wired into Tarot/Runes/IChing/DailyCard/ChatScreen/Numerology/Astrology/Compatibility/ShareCard, synced from streak + readings** ✅ Cycle 38
-    22. Dyrne Terminal — next feature TBD
+    22. **Shadow Profile — personality archetype engine: analyzes reading history (tarot cards + runes) to derive Fear Archetype, Wound Archetype, Drive Archetype, Crisis Pattern, dominant/shadow element, elemental balance bars, top cards, reversed ratio, major arcana ratio, confidence scoring; 6 fear archetypes (Isolation/Chaos/Unworthiness/Stagnation/Truth/Loss), 6 wound archetypes (Authority/Trust/Self-Worth/Expression/Safety/Perfectionism), 6 drive archetypes (Creator/Seeker/Connector/Sovereign/Alchemist/Guardian), 6 crisis patterns (Freeze/Fight/Control/Flee/Dissolve/Overfunction); animated reveal cards with shadow text, integration guidance, strength/trap analysis; wired into App.jsx router + Home tools grid (◐) + achievement stats (shadowProfileViews)** ✅ Cycle 39
+    23. Dyrne Terminal — next feature TBD
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
