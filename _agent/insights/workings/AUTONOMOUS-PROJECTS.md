@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 34b complete)
+**Date:** 2026-06-14 (cycle 36 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -32,7 +32,8 @@
     16. Content batch 10 — YouTube Shorts batch 6 (reversed cards, Devil myth-bust, I Ching trigrams, birth time rectification, Moon card deep-dive) ✅ Cycle 34
     17. **ChatScreen bug fixes (tr() scope) + AI coherence enhancement** ✅ Cycle 34b
     18. **IChing.jsx full i18n wiring — 35 new translation keys, all hardcoded strings replaced** ✅ Cycle 35
-    19. Dyrne Terminal — next feature TBD
+    19. **Content batch 11 — TikTok batch 4 (Lovers myth-bust, AI 30-day experiment, horoscope critique)** ✅ Cycle 36
+    20. Dyrne Terminal — next feature TBD
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
@@ -45,7 +46,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 9 scripts complete (batch 1-3: 3 scripts each), 2-week calendar mapped
+- **TikTok:** 12 scripts complete (batch 1-4: 3 scripts each), 2-week calendar mapped
 - **Instagram:** 6 carousel scripts complete (batch 3-4, June 14)
   - Batch 3: "The Tower Is the Best Card" (myth-busting) · "The Hermit's Lantern" (shadow work) · "Your Sigil Method Is Broken" (practical magick)
   - Batch 4: "The Cards Know What You Won't Admit" · "Why Your Rune Reading Felt Empty" · "I Pulled the Same Card 5 Days in a Row"
@@ -60,7 +61,7 @@
   - Batch 6: Reversed cards controversial take · Devil card myth-bust · I Ching trigrams · Birth time rectification · Moon card deep-dive
 - **Blog/SEO:** 8 posts complete (batch 7: 3 posts, batch 9: 5 posts)
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
-- **Next:** Dyrne Terminal features (Cycle 35) → then content batch 11 (TikTok batch 4 OR blog cluster expansion)
+- **Next:** Dyrne Terminal features (Cycle 36) → then content batch 12 (YouTube Shorts batch 7 OR blog cluster expansion)
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
@@ -431,6 +432,23 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **max_tokens: 1536 → 2048** — Allows longer, more coherent responses.
 - **Build verified** — passes `npm run build` cleanly.
 - **Committed & pushed** — `2cc1560`
+
+### Cycle 35: Dyrne Terminal — IChing.jsx full i18n wiring ✅ (June 14)
+- **35 new translation keys** added across all 4 languages (en/la/oe/ru)
+- All hardcoded strings in IChing.jsx replaced with `tr()` calls — intro screen, casting animation, coin throwing sequence, result display, trigram labels, changing lines, transformed hexagram, line-by-line breakdown
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — `2b9796f`
+
+### Cycle 36: Content batch 11 — TikTok batch 4 ✅ COMPLETE (June 14)
+- **3 TikTok scripts written** — 12 total scripts ready to film
+  - Script 10: "The Lovers Card Doesn't Mean What You Think" (myth-bust, "Cards People Get Wrong" series #6 — DRAW pillar)
+  - Script 11: "I Let an AI Read Tarot for 30 Days" (experiment/transparency, "How Dyrne Works" series #3 — CIPHER pillar)
+  - Script 12: "Why Your Horoscope Is Wrong" (astrology critique, "Astrology Corrected" series #2 — VEIL pillar)
+- **Content pillars hit: ALL 4** (CIPHER, DRAW, GRIMOIRE, VEIL)
+- **Series progress:** "Cards People Get Wrong" 6/?? · "How Dyrne Works" 3/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 2/??
+- **Cross-platform derivatives:** 3 TikTok/Reels, 3 IG Reels, 3 IG carousels, 3 Twitter threads, 2 YouTube Shorts, 3 blog post seeds, 1 LinkedIn article = 18 derivative pieces
+- **Posting schedule:** Mon Jul 7 / Wed Jul 9 / Fri Jul 11
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch4-2026-06-14.md`
 
 ### Repeat from Cycle 1
 
