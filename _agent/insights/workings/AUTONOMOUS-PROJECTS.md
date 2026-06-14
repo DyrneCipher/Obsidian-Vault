@@ -126,6 +126,16 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Skip clarity** — explicit "Skip — I'll set this later" button on birth date step; helper text on questions
 - **Keyboard handling** — auto-focus on name input; Enter key advances; mobile keyboard-safe CSS
 - **Build verified** — passes `npm run build` cleanly
+### Cycle 12: Dyrne Terminal — ChatScreen coherence + Mobile CSS v2 + Transit Calendar integration ✅ (June 14)
+- **ChatScreen TypingIndicator fix** — removed permanent pulsing indicator that showed when idle (confusing UX)
+- **StopButton** — new component to abort streaming responses via AbortController
+- **System prompt enhancement** — added conversation continuity, tone matching, varied openings, long-chat summary rules
+- **Context window summary** — injects summary note when >20 messages trimmed (prevents AI from losing thread)
+- **Quick replies logic** — now based on user message count (≤3) not total messages
+- **Welcome message** — more evocative language
+- **Mobile CSS v2** — comprehensive safe area handling, touch targets, landscape mode, per-screen overrides
+- **Transit Calendar** — integrated into Home tools grid (☿ icon), receives mainProfile for personalized aspects
+- **Build verified** — passes `npm run build` cleanly
 ### Repeat from Cycle 1
 
 ---
