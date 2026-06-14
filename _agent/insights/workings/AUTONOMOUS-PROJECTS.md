@@ -31,7 +31,8 @@
     15. **Spread Designer polish — snap-to-grid wiring, duplicate spread, stats panel** ✅ Cycle 33
     16. Content batch 10 — YouTube Shorts batch 6 (reversed cards, Devil myth-bust, I Ching trigrams, birth time rectification, Moon card deep-dive) ✅ Cycle 34
     17. **ChatScreen bug fixes (tr() scope) + AI coherence enhancement** ✅ Cycle 34b
-    18. Dyrne Terminal — next feature TBD
+    18. **IChing.jsx full i18n wiring — 35 new translation keys, all hardcoded strings replaced** ✅ Cycle 35
+    19. Dyrne Terminal — next feature TBD
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
