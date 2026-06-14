@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 11 complete)
+**Date:** 2026-06-14 (cycle 13 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -135,6 +135,16 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Welcome message** — more evocative language
 - **Mobile CSS v2** — comprehensive safe area handling, touch targets, landscape mode, per-screen overrides
 - **Transit Calendar** — integrated into Home tools grid (☿ icon), receives mainProfile for personalized aspects
+- **Build verified** — passes `npm run build` cleanly
+### Cycle 13: Dyrne Terminal — Seeded PRNG draws + 3 new spreads (Horseshoe, Tree of Life, Crossroads) ✅ (June 14)
+- **Seeded PRNG utility** — created `src/utils/seeded.js` with `mulberry32`, `seededShuffle`, `hashString`, `deriveSeed` (extracted from duplicated ChatDraw/SpinDraw)
+- **Tarot.jsx drawCards** — replaced `Math.random()` with seeded PRNG; same seedKey+question+spread always produces the same draw (deterministic, reproducible readings)
+- **Runes.jsx castRunes** — replaced `Math.random()` with seeded PRNG; same seedKey+mode always produces the same cast
+- **3 new SPREADS added to tarot.js:**
+  - **Horseshoe** (7 cards) — Past, Present, Hidden Influences, Obstacles, Environment, Advice, Outcome
+  - **Tree of Life** (10 cards) — all 10 Sephiroth from Kether to Malkuth for Kabbalistic mapping
+  - **Crossroads** (5 cards) — Where You Stand, Path Behind, Path Ahead, What Calls You, What Holds You
+- **3 matching SpreadDesigner presets** — full node+connection architectures with relational notes
 - **Build verified** — passes `npm run build` cleanly
 ### Repeat from Cycle 1
 
