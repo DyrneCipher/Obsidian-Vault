@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 36 complete)
+**Date:** 2026-06-14 (cycle 37 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -33,7 +33,8 @@
     17. **ChatScreen bug fixes (tr() scope) + AI coherence enhancement** ✅ Cycle 34b
     18. **IChing.jsx full i18n wiring — 35 new translation keys, all hardcoded strings replaced** ✅ Cycle 35
     19. **Content batch 11 — TikTok batch 4 (Lovers myth-bust, AI 30-day experiment, horoscope critique)** ✅ Cycle 36
-    20. Dyrne Terminal — next feature TBD
+    20. **Statistics Dashboard — personal reading analytics: donut charts (type distribution, elemental balance), top cards/runes/spreads with bar charts, 16-week activity heatmap, day-of-week histogram, hour-of-day histogram, suit distribution, reversed ratio, streak tracking** ✅ Cycle 37
+    21. Dyrne Terminal — next feature TBD
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
