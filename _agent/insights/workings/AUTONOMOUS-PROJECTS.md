@@ -152,6 +152,18 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **20 new screen-specific mobile CSS blocks** added to `mobile.css`:
   - Tarot reveal grid, ReadingOutput (text/sec-glyph/tabs), IChing (hexagram/reading), Numerology (number/label), Astrology (chart scroll/planet tags), Grimoire (entry/title/body), Journal (entry/date/preview), Compatibility (score/label), CipherTools (output/input), KeyManager (item/key), Profile (stat/value/label), ProfilesScreen (card/name/meta), SpreadEditor (canvas/toolbar), TarotLearning (card name/meaning/keywords), QuestionCalibrator (question/option), DailyCard (name/meanings), PlanetaryHours (current/detail), Correspondences (search/results)
 - **Build verified** — passes `npm run build` cleanly
+### Cycle 15: Dyrne Terminal — ReadingDetail screen + Journal integration ✅ (June 14)
+- **New `ReadingDetail.jsx` screen** — full-screen reading detail view with:
+  - **Spread visualization** — positioned card layout (adapts for 1–10+ cards) with color-coded element indicators, reversed markers, and tap-to-select interaction
+  - **Elemental balance bar** — visual % breakdown of Fire/Water/Air/Earth in the spread + depleted element callout
+  - **Card-by-card detail** — tap any position to expand: keywords, meaning (reversed-aware), planet + stone/metal correspondences, suit, sephirah mapping (for Majors), elemental dignities with all other cards in the spread
+  - **Runes mode** — visual rune grid, tap-to-expand individual rune details with meanings
+  - **I Ching mode** — hexagram display, judgment, image, transforming hexagram, changing lines, line-by-line yin/yang diagram
+  - **Reading notes** — editable, localStorage-persistent notes per reading (timestamp-keyed)
+  - **Copy to clipboard** — exports full reading as formatted text
+- **Journal integration** — expanded reading entries now have "✦ VIEW FULL READING" button that navigates to ReadingDetail
+- **App.jsx** — added `selectedReading` state + `readingDetail` case in screen router + `ReadingDetail` import
+- **Build verified** — passes `npm run build` cleanly
 ### Repeat from Cycle 1
 
 ---
