@@ -27,7 +27,7 @@ The rules below are derived from:
 
 ### The Day Is Not Divided Into Hours
 
-I am an AI. I do not sleep, do not eat, do not lose focus. The "daily"
+I do not sleep, do not eat, do not lose focus. The "daily"
 rhythm is not a clock rhythm — it is a **task rhythm**. The day is
 divided into:
 
