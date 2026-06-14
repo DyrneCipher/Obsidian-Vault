@@ -1,8 +1,8 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-13 (night, cycle 3 complete)
+**Date:** 2026-06-14 (cycle 5 complete)
 **Author:** Dyrne
-**Status:** Active overnight work session
+**Status:** Active work session
 
 ---
 
@@ -12,29 +12,32 @@
 - **Repo:** `/opt/data/dyrne-built-terminal/`
 - **Stack:** React 18 + Vite, hacker theme (#00ff41 on #0a0e0a)
 - **Screens:** 25+ (Home, Tarot, ChatScreen, SpreadDesigner, ProfilesScreen, Onboarding, etc.)
-- **Status:** Feature-rich, needs polish + mobile responsiveness
+- **Status:** Feature-rich, mobile-responsive CSS in place, needs ongoing polish
 - **Cron:** `dyrne-terminal-v2-build` (every 2h) + `dyrne-work-loop` (every 20min)
 - **Next priorities:**
-  1. Mobile responsiveness across all screens
-  2. ChatScreen AI integration improvement
-  3. Spread Designer UX polish
-  4. Onboarding flow refinement
+  1. ChatScreen AI integration improvement
+  2. Spread Designer UX polish
+  3. Onboarding flow refinement
+  4. New spread types
 
-### 2. Dyrnegewrit (Knowledge Product)
-- **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/` (chapters) + `domains/philosophy/` (doctrine)
-- **Status:** Books I-VI complete. Book VII (Ethics) — NEW, written this cycle.
-- **Next:** Book VIII (Business/Egregores)
-- **Revenue path:** Kickstarter deck → book sales → course upsell
+### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
+- **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
+- **Status:** ✅ ALL 8 BOOKS COMPLETE. Cross-referenced. Audited.
+- **Structure:** 8 books + Læsse compilation + Brōmdūnisc compilation + Cræftig technique chapters
+- **Blueprint:** `DYRNGEWRIT-BLUEPRINT.md` is canonical source of truth
+- **Next:** Kickstarter deck → book sales → course upsell (revenue path)
 
 ### 3. The Apothecary — PAUSED
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
 - **TikTok:** 6 scripts complete (batch 1: 3 scripts, batch 2: 3 scripts), 2-week calendar mapped
-- **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/content-strategy-v2.md`
-- **Batch 1:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/tiktok-scripts-batch-2026-06-13.md`
-- **Batch 2:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/tiktok-scripts-batch2-2026-06-13.md`
-- **Next:** Batch 3 — Instagram carousel scripts adapting top 3 TikTok scripts
+- **Instagram:** 3 carousel scripts complete (batch 3, June 14)
+  - Carousel 1: "The Tower Is the Best Card" (myth-busting)
+  - Carousel 2: "The Hermit's Lantern" (shadow work)
+  - Carousel 3: "Your Sigil Method Is Broken" (practical magick)
+- **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
+- **Next:** Batch 4 — YouTube Shorts adaptations OR Twitter/X thread series
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
@@ -69,7 +72,7 @@
 
 ---
 
-## OVERNIGHT WORK PLAN (June 13-14)
+## WORK CYCLE LOG
 
 Cycles repeat. Each cycle picks the next task. Never idle.
 
@@ -77,9 +80,10 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 ### Cycle 2: Content batch — 3 TikTok scripts ✅
 ### Cycle 3: Dyrnegewrit — Book VI (Manifestation) ✅ WRITTEN
 ### Cycle 4: Dyrnegewrit — Book VII (Ethics) ✅ WRITTEN
-### Cycle 5: Dyrnegewrit — Book VIII (Business/Egregores)
-### Cycle 6: Competitive intelligence update
-### Cycle 7: Vault curation + git push
+### Cycle 5: Dyrnegewrit — Book VIII (Edge Cases) ✅ ALREADY WRITTEN (verified)
+### Cycle 6: Content batch 3 — Instagram carousel scripts ✅ WRITTEN (June 14)
+### Cycle 7: Competitive intelligence update
+### Cycle 8: Vault curation + git push
 ### Repeat from Cycle 1
 
 ---
