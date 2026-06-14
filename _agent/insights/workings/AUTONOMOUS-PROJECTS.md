@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 18 complete)
+**Date:** 2026-06-14 (cycle 19 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -176,6 +176,21 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Born as full-screen app** — wired into App.jsx with back button, title bar
 - **Home tools grid** — added ☍ Compatibility card
 - **Build verified** — passes `npm run build` cleanly
+### Cycle 19: Content batch 5 — YouTube Shorts adaptations ✅ COMPLETE (June 14)
+- **7 YouTube Shorts written** — 60s each, ready for production
+  - Short 1: "Your Tarot App Is Lying to You" (CSPRNG, from Twitter thread #1)
+  - Short 2: "Why We Put AI in a Tarot App (On Purpose)" (transparency, from Twitter thread #2)
+  - Short 3: "The Hermit Doesn't Want You to Find Him" (esoteric depth, from Twitter thread #3)
+  - Short 4: "Stop Casting Spreads Like You're Ordering Coffee" (UX/philosophy, from Twitter thread #4)
+  - Short 5: "I Built a Tarot App Because the Market Deserved Better" (founder story, from Twitter thread #5)
+  - Short 6: "Runes Are Not Tarot Cards" (original — system differentiation)
+  - Short 7: "Your Natal Chart in 60 Seconds" (original — astrology crossover)
+- **Each Short includes:** hook, full script with timestamps, visual direction, music direction, text overlays, hashtags
+- **Posting schedule:** 1 Short/day Mon-Sun
+- **Cross-platform:** All 7 → Instagram Reels; select → TikTok + LinkedIn
+- **Location:** `_agent/insights/workings/youtube-shorts-batch5-2026-06-14.md`
+- **Next content batch:** Instagram carousel batch 4 OR blog posts for SEO
+
 ### Cycle 18: Dyrne Terminal — Rune casting visual upgrade ✅ (June 14)
 - **Floating rune particles** — canvas-based particle field with 18 animated Elder Futhark glyphs drifting in the background during draw + casting phases
 - **Casting animation** — 3 expanding rings + pulsing center glyph + radial glow; 1.2s duration; plays while runes are "choosing you"
