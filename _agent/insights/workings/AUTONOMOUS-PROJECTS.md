@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 33 complete)
+**Date:** 2026-06-14 (cycle 34 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -29,7 +29,8 @@
     13. ~~Transit calendar polish — mobile layout + retrograde indicators~~ ✅ Cycle 31
     14. Content batch 9 — blog cluster expansion (individual spread pages) ✅ Cycle 32
     15. **Spread Designer polish — snap-to-grid wiring, duplicate spread, stats panel** ✅ Cycle 33
-    16. Dyrne Terminal — next feature TBD
+    16. Content batch 10 — YouTube Shorts batch 6 (reversed cards, Devil myth-bust, I Ching trigrams, birth time rectification, Moon card deep-dive) ✅ Cycle 34
+    17. Dyrne Terminal — next feature TBD
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
@@ -42,19 +43,22 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 6 scripts complete (batch 1: 3 scripts, batch 2: 3 scripts), 2-week calendar mapped
-- **Instagram:** 3 carousel scripts complete (batch 3, June 14)
-  - Carousel 1: "The Tower Is the Best Card" (myth-busting)
-  - Carousel 2: "The Hermit's Lantern" (shadow work)
-  - Carousel 3: "Your Sigil Method Is Broken" (practical magick)
+- **TikTok:** 9 scripts complete (batch 1-3: 3 scripts each), 2-week calendar mapped
+- **Instagram:** 6 carousel scripts complete (batch 3-4, June 14)
+  - Batch 3: "The Tower Is the Best Card" (myth-busting) · "The Hermit's Lantern" (shadow work) · "Your Sigil Method Is Broken" (practical magick)
+  - Batch 4: "The Cards Know What You Won't Admit" · "Why Your Rune Reading Felt Empty" · "I Pulled the Same Card 5 Days in a Row"
 - **Twitter/X:** 5 thread scripts complete (batch 4, June 14)
   - Thread 1: "Your Tarot App Is Lying to You About Randomness" (CSPRNG)
   - Thread 2: "Why We Put AI in a Tarot App (On Purpose)" (transparency)
   - Thread 3: "The Hermit Doesn't Want You to Find Him" (esoteric depth)
   - Thread 4: "Stop Casting Spreads Like You're Ordering Coffee" (UX)
   - Thread 5: "I Built a Tarot App Because the Market Deserved Better" (founder story)
+- **YouTube Shorts:** 12 scripts complete (batch 5: 7 scripts, batch 6: 5 scripts)
+  - Batch 5: CSPRNG explainer · AI transparency · Hermit depth · UX philosophy · Founder story · Runes vs tarot · Natal chart
+  - Batch 6: Reversed cards controversial take · Devil card myth-bust · I Ching trigrams · Birth time rectification · Moon card deep-dive
+- **Blog/SEO:** 8 posts complete (batch 7: 3 posts, batch 9: 5 posts)
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
-- **Next:** Batch 8 — TikTok batch 3 OR YouTube Shorts batch 2 OR blog cluster expansion (individual spread pages)
+- **Next:** Dyrne Terminal features (Cycle 35) → then content batch 11 (TikTok batch 4 OR blog cluster expansion)
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
@@ -397,6 +401,19 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Shortcuts help updated** — added G key to the shortcuts modal
 - **Build verified** — passes `npm run build` cleanly
 - **Committed & pushed** — `ad9adca`
+
+### Cycle 34: Content batch 10 — YouTube Shorts batch 6 ✅ COMPLETE (June 14)
+- **5 YouTube Shorts written** — 60s each, ready for production
+  - Short 1: "Why I Stopped Using Reversed Cards" (tarot methodology controversial take — CIPHER pillar)
+  - Short 2: "The Devil Card Is Not Evil" (myth-bust, "Cards People Get Wrong" series #4 — DRAW pillar)
+  - Short 3: "How to Read I Ching Without a Book" (educational, 8 trigrams framework — GRIMOIRE pillar)
+  - Short 4: "Your Birth Time Is Probably Wrong" (astrology hot take, rectification — VEIL pillar)
+  - Short 5: "The Moon Card Means What?" (card deep-dive, deception theme — DRAW pillar)
+- **Content pillars hit: ALL 4** (CIPHER, DRAW, GRIMOIRE, VEIL)
+- **Series progress:** "Cards People Get Wrong" 5/?? · "How Dyrne Works" 2/?? · "Astrology Corrected" 1/??
+- **Cross-platform derivatives:** 5 TikTok adaptations, 5 IG Reels, 3 Twitter threads, 2 blog post seeds, 1 IG carousel
+- **Posting schedule:** Mon Jun 30 – Fri Jul 4
+- **Location:** `_agent/insights/workings/youtube-shorts-batch6-2026-06-14.md`
 
 ### Repeat from Cycle 1
 
