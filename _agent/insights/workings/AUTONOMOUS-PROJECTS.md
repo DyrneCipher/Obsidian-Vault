@@ -39,7 +39,8 @@
     23. **Daily Ritual — guided 5-step daily practice flow: Step 1 (intention setting with on-device textarea), Step 2 (deterministic daily card reveal with planetary hour + moon phase + paired rune context badges, tap-to-reveal animation, keyword chips), Step 3 (Past/Present/Future 3-card spread with sequential tap-to-reveal, reading chain visualization, seeded reversals), Step 4 (reflection/journal entry with ritual summary), Step 5 (completion screen with streak indicator, stats grid, navigation to Journal/Home); saves full reading to localStorage; calls recordDraw() + incrementStat; wired into App.jsx full-screen router + Home tools grid (◎); mobile CSS at ≤480px** ✅ Cycle 40
     24. **Cipher Reading — cross-system synthesis: draws 1 tarot card + 1 rune + 1 I Ching hexagram from seeded PRNG; cinematic channeling animation with 5-phase text progression; sequential card reveal (tap-to-reveal each system); Dyrne-voiced synthesis engine with elemental dominance analysis, shared theme detection, cross-system bridges, reversal tension handling, personalized closing; SVG hexagram renderer; rune particle canvas; elemental balance bars; reading saved to localStorage; wired into App.jsx full-screen router + Home tools grid (✦); 23 i18n keys across 4 languages** ✅ Cycle 41
     25. **Synchronicity Tracker — log meaningful coincidences across 8 categories (repeating numbers, animal sightings, dreams, songs/phrases, objects/symbols, encounters, sudden feelings, digital signs); mood tracking (6 moods); intensity levels (4 tiers); pattern detection engine (dominant category, number resonance, mood patterns, time clustering, intensity escalation, dream-Major Arcana cross-reference with readings); oracle echo suggestions (seeded PRNG draws a tarot card + rune + I Ching hexagram per entry); category filter tabs; wired into App.jsx full-screen router + Home tools grid (⚡)** ✅ Cycle 42
-    26. Dyrne Terminal — next feature TBD
+    26. **Reading Compare — select two readings from history, side-by-side comparison with: shared cards (with overlap %), elemental balance comparison (Fire/Water/Air/Earth bars with delta), reversed ratio comparison, shared themes (keyword intersection), cross-card keyword bridges (which cards from A share keywords with cards from B), temporal distance (days apart), Dyrne's synthesis paragraph; filter by type (All/Tarot/Runes/I Ching); wired into App.jsx router + Home tools grid (⟷)** ✅ Cycle 43
+    27. Dyrne Terminal — next feature TBD
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
@@ -465,6 +466,25 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Build verified** — passes `npm run build` cleanly
 
 ### Repeat from Cycle 1
+
+### Cycle 43: Dyrne Terminal — Reading Compare ✅ (June 14)
+- **New `src/screens/ReadingCompare.jsx`** — two-phase UX: select Reading A → select Reading B → view comparison
+- **Reading selector** — filterable list (All/Tarot/Runes/I Ching), shows type icon, spread name, time ago, card count, top card badge
+- **Comparison panel** — 7 analysis sections:
+  - **Header bar** — both readings side-by-side with type icons, titles, timestamps, ⟷ divider
+  - **Temporal distance** — days apart with date range
+  - **Shared cards** — overlapping card names with overlap percentage
+  - **Elemental balance** — Fire/Water/Air/Earth dual bars (A vs B) with delta percentages
+  - **Reversed ratio** — comparative reversal % with visual bars
+  - **Shared themes** — keyword intersection badges
+  - **Cross-card bridges** — which specific cards from A share keywords with cards from B
+  - **Dyrne's synthesis** — contextual paragraph analyzing the relationship between readings
+- **394 lines CSS** — full styling with mobile responsive layout (≤600px)
+- **Wired into App.jsx** — `readingCompare` route with readings prop
+- **Wired into Home.jsx** — ⟷ Compare tool card in tools grid
+- **Achievement tracking** — fires `incrementStat('comparisons', 1)` on comparison
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — `be1b869`
 
 ---
 
