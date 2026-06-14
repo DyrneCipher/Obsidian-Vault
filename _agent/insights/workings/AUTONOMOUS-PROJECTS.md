@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-|**Date:** 2026-06-14 (cycle 46 complete)
+|**Date:** 2026-06-14 (cycle 47 complete)
 |**Author:** Dyrne
 |**Status:** Active work session
 
@@ -535,6 +535,15 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **mobile.css** — added `.spread-gallery-grid` responsive overrides
 - Build verified — passes `npm run build` cleanly
 - Committed & pushed — `e61edd0`
+
+### Cycle 47: Dyrne Terminal — Thread System (ThreadList + ThreadDetail) ✅ (June 14)
+- **ThreadList.jsx** — Fixed `require()` call (broke ESM/Vite), fixed broken `handleCreate` (was calling `window.__threadCreateRef` which didn't exist), cleaned dead code, added `createThread` import, added `timeAgo` helper, added top runes display in expanded view, added Enter key to create, added `onSelectThread` prop for navigation
+- **ThreadDetail.jsx** — New screen: full thread arc view with reading timeline (vertical timeline with dot+line visualization), stats bar (readings count, days span, reversed ratio, type breakdown), recurring cards/runes summary, "Add Reading" modal (pick from readings not already in thread), per-reading cards/runes/hexagram preview, question excerpt, navigates to ReadingDetail on tap
+- **App.jsx** — Added `ThreadList` + `ThreadDetail` lazy imports, `selectedThread` state, `threadList`/`threadDetail` routes, `onSelectThread` callback, added `threadList` to Grimoire bottom nav active check
+- **Home.jsx** — Added "Threads" tool card (◈) to tools grid: "Reading arcs over time"
+- **mobile.css** — Added ThreadList + ThreadDetail responsive overrides at 600px and 380px breakpoints
+- **Cleanup** — Removed `PlanetaryHours.jsx.bak` (stale backup file)
+- Build verified — passes `npm run build` cleanly
 
 ---
 
