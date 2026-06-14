@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 24 complete)
+**Date:** 2026-06-14 (cycle 25 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -20,7 +20,7 @@
   3. ~~Daily card notification / streak system~~ ✅ Cycle 21
   4. ~~PWA manifest + service worker~~ ✅ Cycle 22
   5. Blog posts for SEO ✅ Cycle 24
-  6. Advanced spread sharing / export (PDF, image)
+  6. Advanced spread sharing / export (PDF, image) ✅ Cycle 25
   7. Multi-language support (Latin, Old English, runic)
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
@@ -201,6 +201,18 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Content pillars:** Tech transparency, educational authority, system differentiation
 - **Location:** `_agent/insights/workings/blog-post-seo-batch7-2026-06-14.md`
 - **Next content batch:** TikTok batch 3 OR YouTube Shorts batch 2 OR blog cluster expansion (individual spread pages)
+
+### Cycle 25: Dyrne Terminal — Spread Export (PNG/PDF/JSON/Text) ✅ COMPLETE (June 14)
+- **New `src/utils/exportSpread.js`** — zero-dependency export utility using native Canvas API
+- **PNG export** — renders full spread canvas (cards, connections, grid, labels, title bar, footer) to off-screen canvas at 2x resolution, downloads as PNG
+- **PDF export** — renders to canvas, encodes as JPEG, embeds in minimal hand-written PDF 1.4 (no pdf library needed)
+- **JSON export** — serializes spread (nodes + connections + metadata) as versioned JSON file for import/sharing
+- **Text export** — generates plain-text summary of all positions and connections, copies to clipboard
+- **ExportModal component** — 4-format selector with descriptions, export button with loading state, confirmation feedback
+- **Toolbar integration** — EXPORT button added to Spread Designer top bar (between PROMPT and zoom controls)
+- **Zero new dependencies** — all export uses native browser APIs (Canvas 2D, Blob, URL.createObjectURL)
+- **Build verified** — passes `npm run build` cleanly
+- **Next terminal priorities:** Multi-language support (Latin, Old English, runic) OR content batching
 
 ### Cycle 23: Content batch 6 — Instagram carousel batch 4 ✅ COMPLETE (June 14)
 - **3 carousel scripts written** — ready for design + posting
