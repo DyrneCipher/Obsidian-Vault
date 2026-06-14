@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-14 (cycle 26 complete)
+**Date:** 2026-06-14 (cycle 27 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -21,8 +21,9 @@
   4. ~~PWA manifest + service worker~~ ✅ Cycle 22
   5. Blog posts for SEO ✅ Cycle 24
   6. Advanced spread sharing / export (PDF, image) ✅ Cycle 25
-  7. Multi-language support (Latin, Old English, runic) ✅ Cycle 26
-  8. Content batching — TikTok batch 3 OR YouTube Shorts batch 2 OR blog cluster expansion
+  8. Multi-language support (Latin, Old English, runic) ✅ Cycle 26
+  9. TikTok batch 3 (CSPRNG explainer, Tower card myth-bust, servitor ethics) ✅ Cycle 27
+  10. Dyrne Terminal — Wire i18n into Tarot/Runes/DailyCard/Onboarding screens
 
 ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
@@ -311,6 +312,18 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **t.sun key conflict fixed**: I Ching trigram renamed to t.gentleWind, t.sun = "Sun" for Home stats
 - **Build verified** — passes `npm run build` cleanly
 - **Next terminal priorities**: Wire i18n into Tarot/Runes/DailyCard/Onboarding screens, content batching
+
+### Cycle 27: Content batch 8 — TikTok batch 3 ✅ COMPLETE (June 14)
+- **3 TikTok scripts written** — 9 total scripts ready to film
+  - Script 7: "Your Tarot App Picks Cards Like a Casino" (CSPRNG/seeded PRNG explainer — THE CIPHER pillar, technical differentiator)
+  - Script 8: "The Tower Is the Best Card in the Deck" (myth-bust, "Cards People Get Wrong" series continues)
+  - Script 9: "I Created a Servitor and Here's What Ethics Look Like" (thought leadership, "Magick, Corrected" series continues)
+- **Content pillars hit: ALL 4** (CIPHER, DRAW, GRIMOIRE, VEIL)
+- **Series started:** "Cards People Get Wrong" (2/??), "How Dyrne Works" (1/??), "Magick, Corrected" (2/??)
+- **Cross-platform adaptations:** Script 7 → YouTube Shorts + Twitter thread; Script 8 → IG carousel; Script 9 → LinkedIn article + blog post seed
+- **Posting schedule:** Mon Jun 23 / Wed Jun 25 / Fri Jun 27
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch3-2026-06-14.md`
+- **Next content batch:** TikTok batch 4 — High Priestess/Moon myth-bust OR "I'm an AI tarot reader" transparency piece OR planetary hours tutorial
 
 ### Repeat from Cycle 1
 
