@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-|**Date:** 2026-06-15 (cycle 49 complete)
+|**Date:** 2026-06-15 (cycle 51 complete)
 |**Author:** Dyrne
 |**Status:** Active work session
 
@@ -508,6 +508,18 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Build verified** — passes `npm run build` cleanly
 - **Committed & pushed** — `be1b869`
 
+### Cycle 50: Dyrne Terminal — ChatScreen mobile CSS + AI coherence + Home enhancements ✅ (June 15)
+- **ChatScreen mobile fix** — Added CSS classes to all ChatScreen DOM elements (chat-screen, chat-header, chat-header-title, chat-bubble, chat-message-bubble, chat-user-bubble, chat-message-row, chat-quick-replies, chat-quick-reply-chip, chat-input-bar, chat-input-container, chat-send-btn, inline-draw-widget, inline-draw-card). Previously all inline styles — mobile CSS overrides were targeting nonexistent classes.
+- **ChatScreen quick replies** — Horizontal scroll on ≤480px (flex-wrap: nowrap + overflow-x: auto + hidden scrollbar)
+- **ChatScreen input** — 16px font-size on textarea (prevents iOS zoom), 40px send button touch target
+- **ChatScreen AI coherence** — Memoized systemPrompt via useMemo (only rebuilds on profile/lang change, not every message). Deduplicated redundant rules between CONVERSATION MEMORY and RULES sections (~15% token reduction). Added language instruction for non-English responses.
+- **Home planetary hour card** — Added planet symbols (☉☽♂☿♃♀♄), live time display (HH:MM), day ruler info
+- **Home moon card** — Added moon phase emoji (🌑🌒🌓🌔🌕🌖🌗🌘), illumination %, void course warning
+- **Home CSS classes** — Added home-dual-grid, home-tools-grid, planetary-hour-card, moon-card for mobile responsive overrides
+- **Mobile CSS additions** — Enhanced ChatScreen mobile (message rows, input, quick replies, inline draw, header), ReadingCompare mobile (600px + 380px), ReadingCard mobile, ShareCard mobile, Spread Designer touch handling (44px toolbar buttons, hidden labels, touch-action: pan), Spread Designer mobile sidebar hidden
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — `0bbf250` + `c57f92e`
+
 ### Cycle 44: Dyrne Terminal — Deck Explorer ✅ (June 14)
 - **New `src/screens/DeckExplorer.jsx`** — Full card gallery with 78 tarot cards
 - **CSS 3D flip animation** — card back (rune-pattern SVG with DYRNE CIPHER branding) flips to card face on tap with `rotateY(180deg)` transition
@@ -571,6 +583,15 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **mobile.css** — Added TarotLearning responsive CSS (600px + 380px): flashcard filter grid, quiz options, card reveal sizing; Added CardDetail responsive CSS (600px + 380px): modal content, SVG sizing, correspondence grid
 - Build verified — passes `npm run build` cleanly
 - Committed & pushed — `539fc4b`
+
+### Cycle 51: Dyrne Terminal — SEO overhaul + PWA install prompt + Landing page upgrade + build fixes ✅ (June 15)
+- **index.html full rewrite** — Added Open Graph tags (og:title, og:description, og:image, og:url, og:type, og:site_name, og:locale), Twitter Card meta (card/title/description/image/creator), JSON-LD structured data (WebApplication schema with 15-item featureList), canonical URL, proper meta description + keywords + robots. Title updated to "Dyrne Cipher — Divination Terminal | Tarot, Runes, I Ching, Astrology"
+- **public/og-image.svg** — Custom 1200×630 OG image with Dyrne Cipher branding, rune glyph, decorative circles, feature line
+- **Landing.jsx complete rewrite** — 6 feature cards in auto-fit CSS grid (was 3 in flex column), new "Why Dyrne is different" section (Seeded PRNG, On-Device, AI-Powered, Works Offline), animated entrance transition, stronger CTAs, "Five systems. One cipher." tagline
+- **PWAInstallPrompt.jsx (new)** — Deferred install prompt component using beforeinstallprompt API, 24h dismiss cooldown via localStorage, readings-gated (shows after 3 readings), benefit badges (Works offline, Daily card alerts, Full-screen mode), Install + Not now buttons, mobile responsive
+- **App.jsx** — Added PWAInstallPrompt to main layout, wired with readings.length
+- **Build fixes** — Added missing ZODIAC_SIGNS export to tarot.js (12 signs with symbol + element), fixed SpreadDesigner.jsx template literal syntax error (missing } before backtick), removed duplicate 'protection' key in CipherReading.jsx rune reversals
+- **Build output improved** — 67 modules → 50+ code-split chunks (main: 313KB/102KB gzipped, screens: 7-33KB each)
 
 ---
 
