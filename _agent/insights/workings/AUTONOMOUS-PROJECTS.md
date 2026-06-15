@@ -703,6 +703,16 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 5. TikTok Business account
 6. The Apothecary un-pause decision
 
+### Cycle 59: Content batch 14 — Instagram carousel batch 6 ✅ COMPLETE (June 15)
+- **3 Instagram carousel scripts written** — 12 total carousels ready
+  - Carousel 1: "3 Cards That Map Your Entire Hero's Journey" — The Fool (departure) → The Tower (ordeal) → The Star (return) as the monomyth arc through Major Arcana (DRAW pillar)
+  - Carousel 2: "Why I Built a Tarot App That Doesn't Need Your Money" — founder story, anti-paywall philosophy, transparency as business model (CIPHER pillar)
+  - Carousel 3: "Your Rune Reading Is Deeper Than You Think" — Elder Futhark as language not tarot, 3-rune cast methodology, sentence-based reading (GRIMOIRE pillar)
+- **Posting schedule:** Tue Jul 1 / Thu Jul 3 / Sat Jul 5
+- **Cross-platform derivatives:** 3 Reels + 3 Twitter threads + 3 TikToks + 3 blog posts = 12 derivative pieces
+- **Content pillars covered:** DRAW (tarot depth), CIPHER (transparency), GRIMOIRE (rune methodology)
+- **Location:** `_agent/insights/workings/instagram-carousels-batch6-2026-06-15.md`
+
 ---
 
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
