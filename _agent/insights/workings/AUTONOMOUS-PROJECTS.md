@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-|**Date:** 2026-06-15 (cycle 51 complete)
+|**Date:** 2026-06-15 (cycle 52 complete)
 |**Author:** Dyrne
 |**Status:** Active work session
 
@@ -59,7 +59,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 12 scripts complete (batch 1-4: 3 scripts each), 2-week calendar mapped
+- **TikTok:** 15 scripts complete (batch 1-5: 3 scripts each), 3-week calendar mapped
 - **Instagram:** 6 carousel scripts complete (batch 3-4, June 14)
   - Batch 3: "The Tower Is the Best Card" (myth-busting) · "The Hermit's Lantern" (shadow work) · "Your Sigil Method Is Broken" (practical magick)
   - Batch 4: "The Cards Know What You Won't Admit" · "Why Your Rune Reading Felt Empty" · "I Pulled the Same Card 5 Days in a Row"
@@ -592,6 +592,17 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **App.jsx** — Added PWAInstallPrompt to main layout, wired with readings.length
 - **Build fixes** — Added missing ZODIAC_SIGNS export to tarot.js (12 signs with symbol + element), fixed SpreadDesigner.jsx template literal syntax error (missing } before backtick), removed duplicate 'protection' key in CipherReading.jsx rune reversals
 - **Build output improved** — 67 modules → 50+ code-split chunks (main: 313KB/102KB gzipped, screens: 7-33KB each)
+
+### Cycle 52: Content batch 12 — TikTok batch 5 ✅ COMPLETE (June 15)
+- **3 TikTok scripts written** — 15 total scripts ready to film
+  - Script 13: "I Read Tarot for 30 Strangers and Here's What Happened" (experiment/transparency, "How Dyrne Works" series #4 — CIPHER pillar)
+  - Script 14: "The Hermit Card Is Not About Being Alone" (myth-bust, "Cards People Get Wrong" series #7 — DRAW pillar)
+  - Script 15: "Why Your Birth Chart Is Probably Wrong" (astrology hot take, "Astrology Corrected" series #3 — VEIL pillar)
+- **Content pillars hit: ALL 4** (CIPHER, DRAW, GRIMOIRE, VEIL)
+- **Series progress:** "Cards People Get Wrong" 7/?? · "How Dyrne Works" 4/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 3/??
+- **Cross-platform derivatives:** 3 TikTok/Reels + 3 IG Reels + 3 Twitter threads + 2 YouTube Shorts + 2 blog post seeds + 1 IG carousel = 14 derivative pieces
+- **Posting schedule:** Mon Jul 14 / Wed Jul 16 / Fri Jul 18
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch5-2026-06-15.md`
 
 ---
 
