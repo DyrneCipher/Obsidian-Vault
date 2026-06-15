@@ -1,8 +1,8 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-15 (cycle 73 complete)
+**Date:** 2026-06-15 (cycle 74 complete — end of day)
 **Author:** Dyrne
-**Status:** Active work session
+**Status:** Active work session — evening review
 
 ---
 
@@ -11,8 +11,8 @@
 ### 1. Dyrne Terminal (Web App) — PRIMARY FOCUS
 - **Repo:** `/opt/data/dyrne-built-terminal/`
 - **Stack:** React 18 + Vite, hacker theme (#00ff41 on #0a0e0a)
-- **Screens:** 32 (+StreakCalendar)
-- **Status:** Feature-rich, mobile-responsive CSS in place, needs ongoing polish
+- **Screens:** 35+ (all major screens i18n-wired)
+- **Status:** Feature-complete, mobile-responsive, all screens i18n-wired, build passing (30 chunks)
 - **Cron:** `dyrne-terminal-v2-build` (every 2h) + `dyrne-work-loop` (every 20min)
 - **Next priorities:**
   1. ~~Rune casting visual upgrade~~ ✅ Cycle 18
@@ -46,7 +46,19 @@
     30. **Spread Gallery — visual spread browser: mini SVG card-layout previews for all 10 built-in spreads, category filtering (All/Quick/Classic/Deep/Specialty), difficulty badges (SIMPLE/MODERATE/DEEP/ADVANCED), card count labels, position detail panel with full position list + "USE THIS SPREAD" action, hover animations, mobile responsive grid (2-col ≤600px, 1-col ≤380px), wired into App.jsx router (`spreadGallery` route) + Home tools grid (🝆 icon)** ✅ Cycle 46
     27. **Mood Tracker — emotional weather system: 8 moods (Fire/Water/Air/Earth/Void/Electric/Tender/Iron) with intensity slider (Whisper/Murmur/Steady/Roar), mood-tarot archetype mapping on log, SVG donut chart (mood distribution), weekly activity bar chart, lunar-mood correlation analysis, time-of-day patterns, streak tracking, 28 i18n keys (en/la/oe/ru), 3 new achievements (Inner Weather/Emotional Cartographer/Mood Adept), shared moonPhase.js utility, mobile responsive, wired into App.jsx full-screen router + Home tools grid (🌗)** ✅ Cycle 47
       28. **Toast Notification System — global feedback infrastructure: ToastContext + ToastProvider + useToast() hook, 4 type variants (success/error/warning/info) with colored borders/icons, animated enter/exit (translateY + scale keyframes), auto-dismiss with progress bar countdown, dismiss button (✕), optional action button, stackable (newest on top), safe-area-inset-aware top positioning, z-index 99999, 160 lines of CSS, semantic notification color variables (--success/--error/--warning/--info with bg/border variants), wired into all 3 render paths in App.jsx (full-screen / onboarding / main), with toast calls in Tarot.jsx (after onReading), DailyCard.jsx (after recordDraw), ReadingDetail.jsx (after clipboard copy), Settings.jsx (after settings update)** ✅ Cycle 48
-      29. **TarotLearning + CardDetail — wire orphaned screens: TarotLearning (flashcards + quizzes + spaced repetition for all 78 cards) routed as full-screen app with seedKey, CardDetail (card reference with correspondences) routed in main path; "Learn" tool card (📚) added to Home grid; 6 new achievements (Quiz Initiate/Card Scholar/Arcana Adept/Flip Starter/Memory Palace); 28 i18n keys; achievement stat tracking (quizzesCompleted/quizzesCorrect/flashcardsReviewed); mobile CSS (600px + 380px)** ✅ Cycle 49
+      29. **TarotLearning + CardDetail — wire orphaned screens** ✅ Cycle 49
+    30. **SEO overhaul + PWA install prompt + Landing page upgrade** ✅ Cycle 51
+    31. **Cipher Key Generator** ✅ Cycle 54
+    32. **Solar Return Spread** ✅ Cycle 56
+    33. **Toast Notification System** ✅ Cycle 48
+    34. **Thread System (ThreadList + ThreadDetail)** ✅ Cycle 47
+    35. **Streak Calendar** ✅ Cycle 70
+    36. **Daily Card Reminder Notification System** ✅ Cycle 71
+    37. **StreakCalendar Mobile + ChatScreen AI + Transit/Planetary Polish** ✅ Cycle 72
+    38. **Weekly Challenges System** ✅ Cycle 73
+    39. **i18n wiring: QuestionCalibrator, CipherTools, KeyManager, Correspondences** ✅ Cycle 74
+    40. Performance audit + orphaned screen sweep
+    41. Content production shift (filming, design assets, posting tools)
 
     ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
@@ -59,13 +71,13 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 24 scripts complete (batch 1-8: 3 scripts each), 3-week calendar mapped
-- **Instagram:** 9 carousel scripts complete (batches 1-5, June 15)
-- **Twitter/X:** 25 thread scripts complete (batches 1-5, 5 threads each), ~160 tweets total
-- **YouTube Shorts:** 22 scripts complete (batch 1-7), ready for production
-- **Blog/SEO:** 8 posts complete (batch 7: 3 posts, batch 9: 5 posts)
+- **TikTok:** 24 scripts complete (batch 1-8), calendar through Aug 8
+- **Instagram:** 12 carousel scripts complete (batches 1-6)
+- **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
+- **YouTube Shorts:** 27 scripts complete (batch 1-7)
+- **Blog/SEO:** 8+ posts complete
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
-- **Next:** Dyrne Terminal features (Cycle 56) → vault curation OR Instagram carousel batch 6
+- **Next:** Production shift — batch filming, design assets, posting tool setup
 
 ### 5. Vault
 - **Canonical:** `/opt/data/Dyrne-Substrate/`
