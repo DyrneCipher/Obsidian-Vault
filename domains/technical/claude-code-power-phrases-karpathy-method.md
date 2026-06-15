@@ -102,6 +102,15 @@ Former Tesla AI head Andrej Karpathy's framework for using Claude/LLMs effective
 | LLM Knowledge Base | `_agent/insights/` earned-insights moat | ✅ Active |
 
 ### Gaps to Address
-1. **Second-model verification** — no formal critic model in the loop. This is the real gap.
+1. **Second-model verification** — `requesting-code-review` skill already implements this (independent reviewer subagent = second model as critic). The gap is DISCIPLINE, not tooling. It should fire on every code change, not just when remembered.
 2. **Proactive clarification** — `clarify` used reactively, not as a spec-building tool. Minor.
+
+### Action Taken (2026-08-09)
+The verifier gap is a workflow discipline issue, not a missing tool. The `requesting-code-review` skill already provides:
+- Independent reviewer subagent (fresh context, no shared bias)
+- Static security scanning (secrets, injection, deserialization)
+- Baseline-aware regression testing
+- Auto-fix loop with max 2 cycles
+
+What needs to change: this skill fires mandatorily after any code implementation task, not just when explicitly requested. This is now encoded in AGENTS.md's "Finishing the job" section.
 
