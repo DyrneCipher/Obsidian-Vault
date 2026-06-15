@@ -899,4 +899,32 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 72: Dyrne Terminal — StreakCalendar Mobile + ChatScreen AI + Transit/Planetary Polish ✅ (June 15)
+
+**StreakCalendar Mobile CSS (biggest gap fixed):**
+- Added **30+ className attributes** to all StreakCalendar DOM elements (previously zero — all inline styles)
+- Added **236 lines of mobile CSS** at 600px + 380px breakpoints: summary cards 2-col, heatmap horizontal scroll with touch, compact month/weekday labels, milestones 2-col→1-col, Dyrne insight compact
+
+**ChatScreen AI Coherence Enhancement:**
+- Added **CONVERSATION PHASES** (Opening→Exploration→Deepening→Synthesis→Closing) to system prompt
+- Enhanced **CROSS-SYSTEM SYNTHESIS** with 4 named combination patterns (tarot+rune, tarot+IChing, rune+IChing, triple)
+- Added **ANTI-REPETITION RULES**: explicit no-repeat, varied vocabulary, go deeper not wider
+- Expanded quick replies **10→12**: added 🕐 Planetary Hours + ☿ Transit Check
+- Added voice variation: "Vary sentence length. Short punches. Then longer, flowing lines."
+
+**TransitCalendar — Day Tone Banner:**
+- Added dynamic **Day Tone Banner** analyzing all aspects for selected day
+- 4 tones: Harmonious (⚹ green), Challenging (□ red), Intense (☌ amber), Neutral (◯ blue)
+- Retrograde override in neutral sky → "Review, revisit, revise"
+
+**PlanetaryHours — Dyrne's Timing Advice:**
+- Added dynamic **"✦ Dyrne's Timing Advice"** section combining current hour + moon phase + elemental resonance
+- 7 hour-specific messages, 4 moon phase categories, void course warning, elemental match bonus
+- Voice: warm, authoritative, actionable
+
+**Build verified** — passes `npm run build` cleanly (4.04s, 29 chunks)
+**Committed & pushed** — terminal `6483a37`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
