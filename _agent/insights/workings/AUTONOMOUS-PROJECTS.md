@@ -732,4 +732,12 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 61: Dyrne Terminal — ArcaneKey tool card added to Home tools grid ✅ (June 15)
+- **ArcaneKeyQuiz was already fully built** (752 lines), imported as lazy in App.jsx, routed in isFullScreen array with title "The Arcane Key", and wired with handleKeyGenerated callback
+- **Missing piece**: not in Home tools grid — users couldn't discover it
+- **Added** `{ id: 'arcaneKey', name: 'Arcane Key', icon: '🝳', desc: 'Discover your Major Arcana archetype' }` between tarotLearning and cipherKey
+- **Build verified** — ArcaneKey chunk: 33.82 kB / 11.11 kB gzipped
+- **Committed & pushed** — terminal `2e1f7b2`
+
+---
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
