@@ -60,6 +60,7 @@ Use `search_files(pattern="...", path="/opt/data/Dyrne-Substrate/")` to find spe
 ### Technical (`domains/technical/`)
 - `master-technical.md` — Technical infrastructure (preserved, atomized via D-078)
 - `claude-code-power-phrases-karpathy-method.md` — 6 Power Phrases + Karpathy 3-layer method (2026-08-09)
+- `golden-thread-book-essay-framework.md` — Golden Thread (book cohesion) + Dan Koe essay-as-sensemaking + Meaning Economy (2026-08-09)
 
 ---
 
