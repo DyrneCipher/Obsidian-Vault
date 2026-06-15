@@ -771,4 +771,20 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 65: Dyrne Terminal — Onboarding Life Focus step ✅ (June 15)
+- **New onboarding step** — Added 6th step to onboarding flow: "What calls you right now?" visual chip selector
+- **8 life focus areas** — Love (💜), Career (⚡), Spirituality (✦), Creativity (🎨), Health (🌿), Money (◈), Family (☉), Self (◐) — each with unique color
+- **Multi-select toggle chips** — tap to select/deselect, selected chips get colored border + glow box-shadow + tinted background
+- **Progress bar updated** — 5 → 6 steps across all step screens (welcome/name/birthDate/questions/lifeFocus)
+- **Slide transitions** — questions → lifeFocus (out-left/in-right), back button returns to questions
+- **Skip + Enter buttons** — Skip passes null lifeFocus, Enter passes selected array
+- **Selected count indicator** — "N SELECTED" text appears when chips are selected
+- **completeOnboarding()** — new function that passes lifeFocus array in onboardingAnswers
+- **14 new i18n keys** — lifeFocusTitle, lifeFocusSub, finalStep, selected, focusLove/Career/Spirituality/Creativity/Health/Money/Family/Self (en/la/oe/ru)
+- **Mobile CSS** — 480px: reduced gap + padding; 380px: smaller icons + micro font labels
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — terminal `6256824`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
