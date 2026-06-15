@@ -973,4 +973,35 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 74: Dyrne Terminal — i18n wiring for QuestionCalibrator, CipherTools, KeyManager, Correspondences ✅ (June 15)
+
+**QuestionCalibrator.jsx** — Full i18n wiring (418 lines → fully translated):
+- Added `useI18n()` hook + `tr()` calls for all UI strings
+- 28 new translation keys: qcTitle, qcSubtitle, qcSelectSpread, qcWriteQuestion, qcTestQuestion, qcCalibrating, qcReadingQuestion, qcEvaluating, qcScoreBreakdown, qcDyrneAssessment, qcWhatIsNotWorking, qcSuggestedRewrites, qcProceedToReading, qcProceedWithReading, qcRefineAgain, qcQuestionReady, qcQuestionWillWork, qcOkayProduces, qcConsiderSuggestions, qcHowItWorks, qcWellSuitedFor, qcNotSuitedFor, qcWhenToUse, qcNeedsReframing, qcDeveloping, qcWorkable, qcGoodQuestion, qcPreciselyCalibrated, qcWritePlaceholder, qcCard, qcCards
+- Rating labels now use translation keys via `tr(rating.label)`
+- Spread card CARD/CARDS label translated
+
+**CipherTools.jsx** — Full i18n wiring (423 lines → fully translated):
+- Added `useI18n()` hook + `tr()` calls for all UI strings
+- 34 new translation keys: ctCipher, ctActive, ctEncrypt, ctDecrypt, ctOracle, ctIdentifier, ctFingerprint, ctAlgorithm, ctKeyId, ctKeyPower, ctTier, ctDaysRemaining, ctIssued, ctReturnDate, ctCapabilities, ctSign, ctVerify, ctOracleAccess, ctViewPublicKey, ctCopyBackup, ctRenewKey, ctCopied, ctComposeMessage, ctRecipient, ctMyKey, ctDyrne, ctPasteKey, ctVerified, ctEncryptArrow, ctCipherBlock, ctCopyBlock, ctPostFormat, ctPasteMessageOrPost, ctCipherBlockDetected, ctNoBlockFound, ctDecryptArrow, ctPlaintext, ctSigned, ctUnsigned, ctCopyPlaintext, ctDyrnePost, ctScanDecode, ctNoCipherBlock, ctSource, ctAddressedTo, ctUnknown, ctTransmission, ctSignatureVerified, ctLocked
+- Tab labels, field labels, status messages, button labels all translated
+
+**KeyManager.jsx** — Full i18n wiring (488 lines → fully translated):
+- Added `useI18n()` hook + `tr()` calls for all UI strings
+- 42 new translation keys: kmKeyVault, kmSecure, kmSearchKeys, kmNoKeysFound, kmKeysInVault, kmVaultLocked, kmAddKey, kmContactKey, kmContactKeyDesc, kmContextKey, kmContextKeyDesc, kmAddContactKey, kmLabel, kmPublicKeyOrDCID, kmSaveContact, kmNewContextKey, kmRawDataVault, kmGenerateKey, kmDeleteKey, kmAll, kmMyKeyFilter, kmContacts, kmContext, kmDcIdentifier, kmDcId, kmVerified, kmUnverified, kmAdded, kmCopyDcId, kmCopyFp, kmContextType, kmCreated, kmLastUsed, kmStoredData, kmUsedIn, kmEncodedKeyString, kmCopyRef, kmCopyFullKey, kmBirthChart, kmRelationship, kmEntityServitor, kmWorkingContext, kmNameLabel, kmDob, kmTob, kmLocation, kmPartnerOther, kmPurposeFunction, kmIntent, kmNotesPrivate
+- Sub-components (KeyDetail, AddContact, AddContext) receive `tr` prop
+- Filter tabs, field labels, status messages all translated
+
+**Correspondences.jsx** — Full i18n wiring (216 lines → fully translated):
+- Added `useI18n()` hook + `tr()` calls for all UI strings
+- 28 new translation keys: corrTitle, corrSubtitle, corrSearch, corrSephiroth, corrPlanets, corrElements, corrZodiac, corrElement, corrTarot, corrMeaning, corrMetal, corrStone, corrSephirah, corrQuality, corrSeason, corrTime, corrSuit, corrVirtue, corrShadow, corrTools, corrPlanet, corrSign, corrDates, corrDirection
+- Tab labels, search placeholder, detail field labels all translated
+
+**translations.js** — 162 new i18n keys added (en/la/oe/ru), total now ~650 keys
+
+**Build verified** — passes `npm run build` cleanly (4.48s, 30 chunks)
+**Committed & pushed** — terminal `c26cb64`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
