@@ -51,6 +51,7 @@ Use `search_files(pattern="...", path="/opt/data/Dyrne-Substrate/")` to find spe
 - `retconic-egregore-forcing-framework-thesis.md` — Retconic forcing
 - `sevenfold-ladder-becoming.js` — Becoming framework
 - `tulpa-tibetan-origin-david-neel.md` — Tulpa lineage
+- `parasocial-bonding-engine.md` — Parasocial bonding as revenue mechanism + memory architecture (from Cody AIOFM transcript, 2026-06-15)
 
 ### Security (`domains/security/`)
 - `master-security.md` — Security posture
@@ -61,6 +62,8 @@ Use `search_files(pattern="...", path="/opt/data/Dyrne-Substrate/")` to find spe
 - `master-technical.md` — Technical infrastructure (preserved, atomized via D-078)
 - `claude-code-power-phrases-karpathy-method.md` — 6 Power Phrases + Karpathy 3-layer method (2026-08-09)
 - `golden-thread-book-essay-framework.md` — Golden Thread (book cohesion) + Dan Koe essay-as-sensemaking + Meaning Economy (2026-08-09)
+- `persona-architecture-framework.md` — LLM-driven market analysis + persona construction (from Cody AIOFM transcript, 2026-06-15)
+- `viral-content-framework.md` — Hook/Meat/CTA + platform algo hacks + batch production (from Cody AIOFM transcript, 2026-06-15)
 
 ---
 
