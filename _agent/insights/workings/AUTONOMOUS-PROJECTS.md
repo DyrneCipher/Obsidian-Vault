@@ -787,4 +787,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 66: Dyrne Terminal — ArcaneKey.jsx full i18n wiring ✅ (June 15)
+- **Added `useI18n()` hook + `tr`/`lang` destructuring** to ArcaneKey.jsx (was the largest screen without i18n — 752 lines)
+- **54 new translation keys** added to translations.js (en/la/oe/ru):
+  - Welcome phase: arcaneKey, arcaneKeySubtitle, arcaneKeyBodySelf/Other/Null, arcaneKeyForMe, arcaneKeyForOther, arcaneKeyBegin
+  - Birth phase: arcaneKeyBeforeBegin, arcaneKeyYour/TheirFoundation, arcaneKeyBirthDataAnchor/Other, arcaneKeyYour/TheirName, arcaneKeyAsYou/TheyKnow, arcaneKeyDob, arcaneKeyRelationship/Ph, arcaneKeyContinueQuestions
+  - Quiz phase: arcaneKeyQuestionOf (with {n}/{m} placeholders), arcaneKeyShadowQ, arcaneKeyBack
+  - Calculating phase: arcaneKeyReadingPattern, arcaneKeyCalcArchetype/Arcana/Forging/Clear
+  - Result phase: arcaneKeyYourSeed, arcaneKeyLivingKey, arcaneKeyCopied/Copy, arcaneKeyMajorArcana (with {n}), arcaneKeyTeaserPrefix (with {name}/{card}/{mbti}), arcaneKeyTeaserShadow, arcaneKeyFullReading, arcaneKeyUnlockReading, arcaneKeyPoweredBy
+  - Reading phase: arcaneKeyOracleReads, arcaneKeyOracleSilent, arcaneKeyBecoming, arcaneKeyNextArchetype, arcaneKeyLivingKeyDecays (with {n}), arcaneKeyReturnBeforeFade, arcaneKeySeedKey
+  - Seed tier names: arcaneKeySovereign, arcaneKeyStrong, arcaneKeySteady, arcaneKeyWeakened, arcaneKeyFaintEcho, arcaneKeyWhisper
+- **All ~50 hardcoded English strings replaced** with `tr()` calls
+- **Seed tier function** `seedTier(p, tr)` now uses translated tier names
+- **Error fallback** in unlock() now uses `tr("arcaneKeyOracleSilent")` instead of hardcoded string
+- **Build verified** — passes `npm run build` cleanly (ArcaneKey chunk: 33.00 kB / 10.65 kB gzipped)
+- **Committed & pushed** — terminal `71d5884`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
