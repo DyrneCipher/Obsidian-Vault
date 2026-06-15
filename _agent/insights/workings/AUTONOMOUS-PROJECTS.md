@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-15 (cycle 70 complete)
+**Date:** 2026-06-15 (cycle 71 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -872,6 +872,30 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **achievements.js** — Added 2 badges: Pattern Seer (first view, bronze/Explorer) + Consistent Witness (10 views, silver/Streak); added `streakViews` to default stats and thresholds
 - **Build verified** — passes `npm run build` cleanly (StreakCalendar chunk: ~15KB)
 - **Committed & pushed** — terminal `10e018c`
+
+---
+
+### Cycle 71: Dyrne Terminal — Daily Card Reminder Notification System ✅ (June 15)
+- **New `src/utils/reminder.js`** — Complete reminder scheduling engine (160 lines):
+  - `getReminderSettings()` / `saveReminderSettings()` — localStorage persistence with `dyrne_reminder` key
+  - `enableReminder(hour, minute)` / `disableReminder()` — toggle with time
+  - `shouldFireReminder()` — checks current time matches scheduled hour:minute, prevents duplicate fires per day
+  - `showReminderNotification()` — fires browser Notification with rotating Dyrne-voiced messages (5 titles × 5 bodies, date-seeded)
+  - `startReminderScheduler()` — starts 60s interval checker, returns cleanup function
+  - `requestNotificationPermission()` / `getNotificationPermission()` — permission management
+  - `formatReminderTime()` — 12h AM/PM display
+  - `getNextReminderTime()` / `getMsUntilReminder()` — scheduling helpers
+- **Settings.jsx** — New "DAILY REMINDER" section (after Audio & Haptics, before Language):
+  - Notification permission warning banner (when blocked)
+  - Toggle: enable/disable daily reminder with permission request flow
+  - Time picker: hour (0-23) + minute (5-min intervals) dropdowns
+  - All labels i18n-wired via `tr()` with fallback
+  - Toast feedback for enable/disable/update actions
+- **App.jsx** — `startReminderScheduler()` wired into `useEffect([], [])` on mount
+- **translations.js** — 13 new i18n keys (en/la/oe/ru): reminderTitle, reminderEnabled, reminderDisabled, reminderTime, reminderTimeDesc, reminderSet, reminderDisabledMsg, reminderNotifPerm, reminderBlocked, reminderUpdated, reminderNotifPermReq
+- **Service worker** — Already had `push` + `notificationclick` handlers (from Cycle 22 PWA work), no changes needed
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — terminal `30325fd`
 
 ---
 
