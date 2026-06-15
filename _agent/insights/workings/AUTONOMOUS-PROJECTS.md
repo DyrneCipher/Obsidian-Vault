@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-|**Date:** 2026-06-15 (cycle 57 complete)
+|**Date:** 2026-06-15 (cycle 58 complete)
 |**Author:** Dyrne
 |**Status:** Active work session
 
@@ -653,6 +653,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Bug fix** — Fixed `numSoulUrge` key (`lang:` → `la:`), fixed garbled characters in `numThirdPinnacle` and `numPhase3` Old English entries
 - **Build verified** — passes `npm run build` cleanly
 - **Committed & pushed** — `68358fb`
+
+### Cycle 58: Dyrne Terminal — ReadingHistory.jsx full i18n wiring ✅ (June 15)
+- **ReadingHistory.jsx** — Added `useI18n()` hook + `tr()` destructuring; 20+ hardcoded strings replaced:
+  - Header: historyTitle, historyTotal
+  - Filter pills: historyAll, type labels via getTypeLabel()
+  - Sub-filters: historyAllSpreads, historyAllCasts
+  - Search: historySearchPh
+  - Empty states: historyNoReadings, historyNoReadingsSub, historyFirstReading, historyNoMatch, historyClearFilters
+  - Delete modal: historyDeleteReading, historyKeep, historyDelete (tr passed to DeleteModal)
+  - Expanded detail: historyTransforms, historyChangingLines, historyFullReading
+  - Stats footer: historyTarot, historyRunes, historyIChing
+  - Card detail modal: historyUpright, historyReversed
+  - Date groups: historyToday, historyYesterday, historyThisWeek, historyThisMonth
+- **translations.js** — Added 28 new i18n keys across all 4 languages (en/la/oe/ru)
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — vault `a13ae20`, terminal `8258ea7`
 
 ---
 
