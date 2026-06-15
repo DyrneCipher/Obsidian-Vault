@@ -1,0 +1,18 @@
+{
+  "last_build": "2026-06-15T01:33:53.637418+00:00",
+  "total_examples": 123,
+  "new_examples": 0,
+  "by_tier": {
+    "tier1": 0,
+    "tier2": 0,
+    "tier3": 0,
+    "tier4": 0,
+    "skipped": 23
+  },
+  "quality_filters": {
+    "min_words": 50,
+    "max_words": 2000,
+    "bad_phrases_count": 18,
+    "max_non_ascii_pct": 2
+  }
+}
