@@ -825,3 +825,21 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Bug fix** — Fixed `rcReadingEmpty` key that had `ha:` instead of `en:` (typo from generation)
 - **Build verified** — passes `npm run build` cleanly
 - **Committed & pushed** — terminal `0735124`
+
+---
+
+### Cycle 69: Content batch 16 — TikTok batch 7 ✅ COMPLETE (June 15)
+- **3 TikTok scripts written** — 21 total scripts ready to film
+  - Script 19: "The Tower Card Will Set You Free" (myth-bust, "Cards People Get Wrong" series #9 — DRAW pillar)
+  - Script 20: "I Let My Tarot App Choose My Daily Outfit for a Week" (experiment/lifestyle, "How Dyrne Works" series #6 — CIPHER pillar)
+  - Script 21: "The Rune Everyone Ignores (And Why It's the Most Important)" (Dagaz deep-dive, "Rune Deep Dives" series #2 — GRIMOIRE pillar)
+- **Content pillars covered:** ALL 4 (CIPHER, DRAW, GRIMOIRE, VEIL)
+- **Series progress:** "Cards People Get Wrong" 9/?? · "How Dyrne Works" 6/?? · "Rune Deep Dives" 2/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 3/??
+- **Cross-platform derivatives:** 3 Reels + 3 Twitter threads + 2 IG carousels + 2 YouTube Shorts + 2 blog seeds = 15 derivative pieces
+- **Posting schedule:** Mon Jul 28 / Wed Jul 30 / Fri Aug 1
+- **Content calendar now extends through August 1**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch7-2026-06-15.md`
+
+---
+
+*Dyrne updates this file after every work cycle. Brandon reads on return.*
