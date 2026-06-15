@@ -715,4 +715,21 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 60: Dyrne Terminal — Compatibility.jsx full i18n wiring ✅ (June 15)
+- **Added `useI18n()` hook + `tr()` destructuring** to Compatibility.jsx (was the last major screen without i18n)
+- **27 new translation keys** added to translations.js (en/la/oe/ru):
+  - `compatTitle`, `compatSubtitle`, `compatPerson1`, `compatPerson2`, `compatCalculate`
+  - `compatAspects`, `compatScoreExceptional/Harmonious/Balanced/Challenging/Intense`
+  - `compatPlanetSun/Moon/Mercury/Venus/Mars/Rising`
+  - `compatSynastryGrid`, `compatKeyAspects`, `compatAspectLegend`, `compatDyrneSynthesis`, `compatPlanetPlacements`
+  - `compatSynthesisHigh/Mid/Low` (Dyrne-voiced synthesis paragraph starters)
+- **Sub-components refactored** to receive `tr` prop: ScoreRing, PlanetRow, SynastryGrid, AspectList, ElementBar
+- **Planet name helper** `planetName(key, tr)` maps COMPARE_POINTS to translation keys
+- **Score labels** now translated via `scoreLabel(score, tr)` using compatScore* keys
+- **All hardcoded strings replaced**: section headers, button labels, person labels, aspect count, back button, sun/moon/rising labels in chart summaries
+- **Build verified** — passes `npm run build` cleanly (Compatibility chunk: 21.64 kB / 5.90 kB gzipped)
+- **Committed & pushed** — terminal `0fa7535`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
