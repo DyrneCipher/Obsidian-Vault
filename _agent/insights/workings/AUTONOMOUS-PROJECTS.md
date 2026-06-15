@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-15 (cycle 68 complete)
+**Date:** 2026-06-15 (cycle 69 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -59,7 +59,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 15 scripts complete (batch 1-5: 3 scripts each), 3-week calendar mapped
+- **TikTok:** 24 scripts complete (batch 1-8: 3 scripts each), 3-week calendar mapped
 - **Instagram:** 9 carousel scripts complete (batches 1-5, June 15)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5, 5 threads each), ~160 tweets total
 - **YouTube Shorts:** 22 scripts complete (batch 1-7), ready for production
@@ -841,5 +841,17 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Location:** `_agent/insights/workings/tiktok-scripts-batch7-2026-06-15.md`
 
 ---
+
+### Cycle 69: Content batch 17 — TikTok batch 8 ✅ COMPLETE (June 15)
+- **3 TikTok scripts written** — 24 total scripts ready to film
+  - Script 22: "The Sun Card Is Not About Being Happy" (myth-bust, "Cards People Get Wrong" series #10 — DRAW pillar)
+  - Script 23: "I Built a Tarot App That Remembers You" (transparency/feature showcase, "How Dyrne Works" series #7 — CIPHER pillar)
+  - Script 24: "The Rune That Means Everything Changes" (Dagaz deep-dive, "Rune Deep Dives" series #3 — GRIMOIRE pillar)
+- **Content pillars covered:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 10/?? · "How Dyrne Works" 7/?? · "Rune Deep Dives" 3/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 3/??
+- **Cross-platform derivatives:** 3 Reels + 3 Twitter threads + 3 IG carousels + 2 YouTube Shorts + 3 blog seeds = 14 derivative pieces
+- **Posting schedule:** Mon Aug 4 / Wed Aug 6 / Fri Aug 8
+- **Content calendar now extends through August 8**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch8-2026-06-15.md`
 
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
