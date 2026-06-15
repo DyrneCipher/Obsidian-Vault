@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-|**Date:** 2026-06-15 (cycle 52 complete)
+|**Date:** 2026-06-15 (cycle 53 complete)
 |**Author:** Dyrne
 |**Status:** Active work session
 
@@ -60,9 +60,10 @@
 
 ### 4. Content Pipeline
 - **TikTok:** 15 scripts complete (batch 1-5: 3 scripts each), 3-week calendar mapped
-- **Instagram:** 6 carousel scripts complete (batch 3-4, June 14)
+- **Instagram:** 9 carousel scripts complete (batches 1-5, June 15)
   - Batch 3: "The Tower Is the Best Card" (myth-busting) · "The Hermit's Lantern" (shadow work) · "Your Sigil Method Is Broken" (practical magick)
   - Batch 4: "The Cards Know What You Won't Admit" · "Why Your Rune Reading Felt Empty" · "I Pulled the Same Card 5 Days in a Row"
+  - Batch 5: "What Your Sun Sign Gets Wrong" · "The 3 Questions Before Any Reading" · "100 Daily Cards: What Emerged"
 - **Twitter/X:** 5 thread scripts complete (batch 4, June 14)
   - Thread 1: "Your Tarot App Is Lying to You About Randomness" (CSPRNG)
   - Thread 2: "Why We Put AI in a Tarot App (On Purpose)" (transparency)
@@ -592,6 +593,15 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **App.jsx** — Added PWAInstallPrompt to main layout, wired with readings.length
 - **Build fixes** — Added missing ZODIAC_SIGNS export to tarot.js (12 signs with symbol + element), fixed SpreadDesigner.jsx template literal syntax error (missing } before backtick), removed duplicate 'protection' key in CipherReading.jsx rune reversals
 - **Build output improved** — 67 modules → 50+ code-split chunks (main: 313KB/102KB gzipped, screens: 7-33KB each)
+
+### Cycle 53: Content batch 13 — Instagram carousel batch 5 ✅ COMPLETE (June 15)
+- **3 Instagram carousel scripts written** — 9 total carousels ready
+  - Carousel 1: "What Your Sun Sign Gets Wrong About Your Chart" — debunks sun-sign reductionism, teaches 10-planet chart complexity, Rising/Moon importance (VEIL pillar)
+  - Carousel 2: "The 3 Questions to Ask Before Any Tarot Reading" — rule-based educational: ask what/how not when/will, own your agency, be specific about energy (DRAW pillar)
+  - Carousel 3: "I Chose a Card Every Day for 100 Days — What Emerged" — narrative experiment arc over 100 days, pattern recognition, seeded PRNG transparency (CIPHER + DRAW pillars)
+- **Posting schedule:** Tue Jun 24 / Thu Jun 26 / Sat Jun 28
+- **Cross-platform derivatives:** 3 Reels + 3 Twitter threads + 2 TikToks + 2 blog posts = 10 derivative pieces
+- **Location:** `_agent/insights/workings/instagram-carousels-batch5-2026-06-15.md`
 
 ### Cycle 52: Content batch 12 — TikTok batch 5 ✅ COMPLETE (June 15)
 - **3 TikTok scripts written** — 15 total scripts ready to film
