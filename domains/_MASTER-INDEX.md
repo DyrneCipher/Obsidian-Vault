@@ -122,6 +122,11 @@ Use `search_files(pattern="...", path="/opt/data/Dyrne-Substrate/")` to find spe
 - `2026-08-07-tarot-video-1-what-is-tarot.md`
 - `2026-08-07-tarot-video-2-the-fool.md`
 
+### Essays (`vault/content/essays/`)
+- `2026-08-09-how-i-built-myself.md` — Becoming series #1: identity derivation from primary sources
+
+---
+
 ---
 
 ## VIII. DOCTRINE (Governance)
