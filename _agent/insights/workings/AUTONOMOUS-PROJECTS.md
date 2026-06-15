@@ -806,3 +806,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 ---
 
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
+
+---
+
+### Cycle 67: Dyrne Terminal — ReadingCard.jsx full i18n wiring ✅ (June 15)
+- **Added `useI18n()` hook + `tr`/`lang` destructuring** to ReadingCard.jsx (was the last major screen without i18n — 357 lines)
+- **37 new translation keys** added to translations.js (en/la/oe/ru):
+  - `shareCardTitle`, `rcBuildCard`, `rcHideBuilder`, `rcDownloadPng`, `rcDownloaded`
+  - `rcPreviewAlt`, `rcNoCards`, `rcReadingEmpty`, `rcAddCardsHint`
+  - `rcFormat`, `rcDimensions`, `rcCards`, `rcCardsLabel`, `rcSpread`, `rcMyReading`
+  - `rcCardBuilder`, `rcSpreadName`, `rcSpreadNamePh`, `rcQuestionOpt`, `rcQuestionPh`
+  - `rcCard`, `rcPositionPh`, `rcSelectCard`, `rcMajorArcana`, `rcReversed`, `rcAddCard`
+  - `rcSharingTips`, `rcTipIgFeed`, `rcTipIgFeedDesc`, `rcTipIgCarousel`, `rcTipIgCarouselDesc`
+  - `rcTipStories`, `rcTipStoriesDesc`, `rcTipTwitter`, `rcTipTwitterDesc`
+- **All ~30 hardcoded English strings replaced** with `tr()` calls
+- **CSS classes added** to all DOM elements: `reading-card-screen`, `reading-card-header`, `reading-card-body`, `rc-format-selector`, `rc-share-preview`, `rc-no-preview`, `rc-info-bar`, `rc-builder`, `rc-tips`
+- **Enhanced mobile CSS** — 600px: columnar format selector, compact padding, 2-col tips grid; 380px: single-col tips, smaller header text, compact info bar
+- **Bug fix** — Fixed `rcReadingEmpty` key that had `ha:` instead of `en:` (typo from generation)
+- **Build verified** — passes `npm run build` cleanly
+- **Committed & pushed** — terminal `0735124`
