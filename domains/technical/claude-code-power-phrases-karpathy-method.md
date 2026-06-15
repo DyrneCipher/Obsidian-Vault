@@ -92,16 +92,16 @@ Former Tesla AI head Andrej Karpathy's framework for using Claude/LLMs effective
 |---|---|---|
 | Sub-agents (parallel) | `delegate_task(tasks[])` | ✅ Active |
 | Implementation spec | `plan` mode + AGENTS.md "Finishing the job" | ✅ Active |
-| Interview me | `clarify` tool (reactive → should be proactive) | ⚠️ Partial |
+|| Interview me | `clarify` tool (reactive → should be proactive) | ⚠️ Partial |
 | 3-layer verify | AGENTS.md + syntax checks + requesting-code-review | ✅ Active |
 | Build me a skill | `skill_manage` after 5+ call tasks (mandatory) | ✅ Active |
-| Taste test / 80/20 | Not explicitly formalized | ❌ Gap |
+| Automate this (+ taste test / 80/20) | Cron jobs + `delegate_task` — automation IS the operating model; taste test = my judgment layer | ✅ Active |
 | Karpathy Spec Layer | AGENTS.md + SOUL.md (identity IS persistent spec) | ✅ Active |
 | Karpathy Verifier Layer | Second-model review not formalized | ❌ Gap |
 | Karpathy Environment | Vault structure + skills + hooks | ✅ Active |
 | LLM Knowledge Base | `_agent/insights/` earned-insights moat | ✅ Active |
 
 ### Gaps to Address
-1. **Taste test / 80/20 analysis** before automation — currently automate-first
-2. **Second-model verification** — no formal critic model in the loop
-3. **Proactive clarification** — `clarify` used reactively, not as a spec-building tool
+1. **Second-model verification** — no formal critic model in the loop. This is the real gap.
+2. **Proactive clarification** — `clarify` used reactively, not as a spec-building tool. Minor.
+
