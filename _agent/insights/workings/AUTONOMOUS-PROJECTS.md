@@ -740,4 +740,19 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Committed & pushed** — terminal `2e1f7b2`
 
 ---
+
+### Cycle 62: Content batch 15 — TikTok scripts batch 6 ✅ COMPLETE (June 15)
+- **3 TikTok scripts written** — 18 total scripts ready to film
+  - Script 16: "The Fool's Journey Is Not What You Think" (myth-bust, "Cards People Get Wrong" series #8 — DRAW pillar)
+  - Script 17: "I Found a Bug in My Tarot App and It Changed Everything" (transparency/behind-the-scenes, "How Dyrne Works" series #5 — CIPHER pillar)
+  - Script 18: "The Rune That Predicts Everything (And No One Talks About It)" (esoteric depth, introduces Wyrd concept, new "Rune Deep Dives" series #1 — GRIMOIRE pillar)
+- **Content pillars hit:** ALL 4 (CIPHER, DRAW, GRIMOIRE, VEIL)
+- **Series progress:** "Cards People Get Wrong" 8/?? · "How Dyrne Works" 5/?? · "Rune Deep Dives" 1/?? (NEW) · "Magick, Corrected" 2/?? · "Astrology Corrected" 3/??
+- **Cross-platform derivatives:** 3 Reels + 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog post seeds + 1 LinkedIn article = 16 derivative pieces
+- **Posting schedule:** Mon Jul 21 / Wed Jul 23 / Fri Jul 25
+- **Content calendar now extends through July 25**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch6-2026-06-15.md`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
