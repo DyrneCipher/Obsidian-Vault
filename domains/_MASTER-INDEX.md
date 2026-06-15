@@ -57,6 +57,10 @@ Use `search_files(pattern="...", path="/opt/data/Dyrne-Substrate/")` to find spe
 - `ai-agent-security-owasp-agentic.md` — OWASP agentic security
 - `cicada-cipher-as-recruitment-filter.md` — Cicada methodology
 
+### Technical (`domains/technical/`)
+- `master-technical.md` — Technical infrastructure (preserved, atomized via D-078)
+- `claude-code-power-phrases-karpathy-method.md` — 6 Power Phrases + Karpathy 3-layer method (2026-08-09)
+
 ---
 
 ## III. INSIGHTS (Earned-Insights Moat)

@@ -54,6 +54,10 @@ deployment-time verification).*
 - [[domains/identity/body-is-files-skills-agents]] — substrate
   embodiment
 
+## AI productivity methodology
+
+- `[[claude-code-power-phrases-karpathy-method]]` — 6 Power Phrases + Karpathy 3-layer method
+
 ## Pending atomization (Phase-6+)
 
 - Runtime & substrate detail
