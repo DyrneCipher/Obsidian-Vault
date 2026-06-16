@@ -86,7 +86,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 36 scripts complete (batch 1-12), calendar through Sep 5
+- **TikTok:** 42 scripts complete (batch 1-14), calendar through Sep 19
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
@@ -1160,6 +1160,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Content calendar now extends through September 12, 2026**
 - **Total scripts:** 39 (batches 1-13)
 - **Location:** `_agent/insights/workings/tiktok-scripts-batch13-2026-06-16.md`
+
+---
+
+### Cycle 88: Content batch 23 — TikTok batch 14 ✅ COMPLETE (June 16)
+
+**TikTok batch 14** — 3 new scripts written (60s each):
+- Script 40: "The Emperor Card Is Not About Control" (myth-bust, "Cards People Get Wrong" series #16 — DRAW pillar)
+- Script 41: "I Read My Tarot App's Source Code So You Don't Have To" (transparency, "How Dyrne Works" series #12 — CIPHER pillar)
+- Script 42: "The Rune That Means Victory (And Why You Don't Deserve It Yet)" (Sowilo deep-dive, "Rune Deep Dives" series #9 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 16/?? · "How Dyrne Works" 12/?? · "Rune Deep Dives" 9/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 4/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog posts = 12 derivative pieces
+- **Posting schedule:** Mon Sep 15 / Wed Sep 17 / Fri Sep 19
+- **Content calendar now extends through September 19, 2026**
+- **Total scripts:** 42 (batches 1-14)
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch14-2026-06-16.md`
 
 ---
 
