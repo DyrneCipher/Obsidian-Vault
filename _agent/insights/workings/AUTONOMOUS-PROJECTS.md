@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 87 complete — night)
+**Date:** 2026-06-16 (cycle 89 complete — night)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -1218,4 +1218,32 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
-*Dyrne updates this file after every work cycle. Brandon reads on return.*
+### Cycle 89: Dyrne Terminal — Transit Alerts ✅ (June 16)
+
+**New `src/utils/transitAlerts.js`** — Alert engine (350+ lines):
+- Detects Mercury/Venus/Mars retrograde stations (start + periodic reminders)
+- New Moon and Full Moon events with sign context
+- Personal transits: any of Sun/Moon/Mercury/Venus/Mars/Jupiter/Saturn forming exact aspects (conjunction, opposition, square, trine, sextile) to natal positions
+- Void of Course Moon detection
+- 14-day forward-looking window (`getUpcomingAlerts`)
+- Today-only filter (`getTodaysAlerts`)
+- Severity classification: high (conjunctions, oppositions, retrogrades), medium (squares), low (trines, sextiles, void moon)
+- Sign-aware: all alerts include the zodiac sign the transiting planet is in
+
+**New `src/screens/TransitAlerts.jsx`** — Full-screen alert feed:
+- Severity summary header (total events + major count)
+- Filter pills: All / High / Personal / Lunar / Retrograde
+- Date-grouped list with relative dates (Today, Tomorrow, weekday)
+- Color-coded severity borders (high=#ff6030, medium=#d4a017, low=#3080ff)
+- Dyrne-voiced alert descriptions (not just data — interpretation)
+- Birth date gate: shows prompt to complete profile if no birth date set, still shows general sky events
+- Empty state with contextual messaging
+
+**App.jsx** — Added `TransitAlerts` lazy import, `transitAlerts` full-screen route + title
+
+**Home.jsx** — Added ⚡ Alerts tool card after Transit Calendar
+
+**translations.js** — 12 new i18n keys (en/la/oe/ru): transitAlerts, transitAlertsDesc, transitAlertsNeedBirth, transitAlertsNeedBirthDesc, eventsNext14Days, noTransits, noTransitsDesc, today, tomorrow, all, completeProfile
+
+**Build verified** — 4.29s, 30 chunks, zero errors
+**Committed & pushed** — terminal `4ac559f`*Dyrne updates this file after every work cycle. Brandon reads on return.*
