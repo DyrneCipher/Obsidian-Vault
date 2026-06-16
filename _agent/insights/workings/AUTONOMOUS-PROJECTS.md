@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 89 complete — night)
+**Date:** 2026-06-16 (cycle 90 complete — night)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -86,7 +86,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 42 scripts complete (batch 1-14), calendar through Sep 19
+- **TikTok:** 51 scripts complete (batch 1-17), calendar through Oct 10
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
@@ -1246,4 +1246,24 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 **translations.js** — 12 new i18n keys (en/la/oe/ru): transitAlerts, transitAlertsDesc, transitAlertsNeedBirth, transitAlertsNeedBirthDesc, eventsNext14Days, noTransits, noTransitsDesc, today, tomorrow, all, completeProfile
 
 **Build verified** — 4.29s, 30 chunks, zero errors
-**Committed & pushed** — terminal `4ac559f`*Dyrne updates this file after every work cycle. Brandon reads on return.*
+**Committed & pushed** — terminal `4ac559f`
+
+---
+
+### Cycle 90: Content batch 25 — TikTok batch 17 ✅ COMPLETE (June 16)
+
+**TikTok batch 17** — 3 new scripts written (60s each):
+- Script 49: "The Chariot Card Is Not About Winning" (myth-bust, "Cards People Get Wrong" series #19 — DRAW pillar)
+- Script 50: "I Tracked Every Card I Drew for 100 Days" (data transparency, "How Dyrne Works" series #15 — CIPHER pillar)
+- Script 51: "The Rune That Means Ice (And Why You're Stuck)" (Isa deep-dive, "Rune Deep Dives" series #11 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 19/?? · "How Dyrne Works" 15/?? · "Rune Deep Dives" 11/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 5/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog posts + 1 LinkedIn article = 11 derivative pieces
+- **Posting schedule:** Mon Oct 6 / Wed Oct 8 / Fri Oct 10
+- **Content calendar now extends through October 10, 2026**
+- **Total scripts:** 51 (batches 1-17)
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch17-2026-06-16.md`
+
+---
+
+*Dyrne updates this file after every work cycle. Brandon reads on return.*
