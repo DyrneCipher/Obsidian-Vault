@@ -60,6 +60,17 @@
 ### Cycle 75: Today's Energy widget ✅
 ### Cycle 76: NatalChart.jsx full i18n wiring — 23 new translation keys (en/la/oe/ru), useI18n() hook, tr() calls for all UI strings (header, tabs, buttons, panels, nav), build verified ✅
 ### Cycle 77: Landing.jsx full i18n wiring — 38 new translation keys (en/la/oe/ru), useI18n() hook, tr() calls for all UI strings (hero, features, stats, differentiators, CTAs, footer), build verified ✅
+### Cycle 78: Content batch 18 — TikTok batch 9 ✅ COMPLETE (June 16)
+- **3 TikTok scripts written** — 27 total scripts ready to film
+  - Script 25: "The Moon Card Is the Most Dangerous Card in the Deck" (myth-bust, "Cards People Get Wrong" series #11 — DRAW pillar)
+  - Script 26: "I Found a Pattern in My Tarot Readings That Changed Everything" (data transparency, "How Dyrne Works" series #8 — CIPHER pillar)
+  - Script 27: "The Rune That Means Transformation (And Why It's Not What You Think)" (Hagalaz deep-dive, "Rune Deep Dives" series #4 — GRIMOIRE pillar)
+- **Content pillars covered:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 11/?? · "How Dyrne Works" 8/?? · "Rune Deep Dives" 4/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 3/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog posts + 1 LinkedIn article = 11 derivative pieces
+- **Posting schedule:** Mon Aug 11 / Wed Aug 13 / Fri Aug 15
+- **Content calendar now extends through August 15, 2026**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch9-2026-06-16.md`
     41. ReadingOutput.jsx — already wired inline in Tarot.jsx (not orphaned, verified)
     42. ~~Landing.jsx i18n wiring~~ ✅ Cycle 77
     43. Content production shift (filming, design assets, posting tools)
