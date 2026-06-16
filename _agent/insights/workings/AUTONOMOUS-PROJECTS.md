@@ -1105,4 +1105,19 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 85: i18n translation keys — 201 keys added for 6 screens ✅ (June 16)
+- **Problem found**: 6 screens (SpreadDesigner, SpreadEditor, TarotLearning, ProfilesScreen, ThreadDetail, ReadingOutput) called `tr()` with translation keys that didn't exist in translations.js — all falling back to raw key names (ugly UI strings like "sdPosition", "roPass1", "tlAll78")
+- **Added 201 translation keys** across all 4 languages (en/la/oe/ru):
+  - SpreadDesigner: 38 keys (sd*) — node types, connection types, follow-up conditions
+  - SpreadEditor: 31 keys (se*) — editor UI, position editing, spread management
+  - TarotLearning: 22 keys (tl*) — learning modes, quiz types, progress labels
+  - ProfilesScreen: 43 keys — profile form fields, relationship types, onboarding questions
+  - ThreadDetail: 15 keys (thread*) — timeline, reading management, recurring cards/runes
+  - ReadingOutput: 52 keys (ro*) — two-pass reading pipeline, MBTI patterns, position prefixes, elemental practice
+- **All screens now have complete i18n coverage** — no more raw key name fallbacks
+- **Build verified** — 4.29s, 30 chunks, zero errors
+- **Committed & pushed** — `08fd8dc`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
