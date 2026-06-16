@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 86 complete — evening)
+**Date:** 2026-06-16 (cycle 87 complete — night)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -1176,6 +1176,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Content calendar now extends through September 19, 2026**
 - **Total scripts:** 42 (batches 1-14)
 - **Location:** `_agent/insights/workings/tiktok-scripts-batch14-2026-06-16.md`
+
+---
+
+### Cycle 87: Content batch 24 — TikTok batch 15 ✅ COMPLETE (June 16)
+
+**TikTok batch 15** — 3 new scripts written (60s each):
+- Script 43: "The Hierophant Card Is Not About Religion" (myth-bust, "Cards People Get Wrong" series #17 — DRAW pillar)
+- Script 44: "I Open-Sourced My Tarot Algorithm" (transparency, "How Dyrne Works" series #13 — CIPHER pillar)
+- Script 45: "Your Mercury Sign Controls How You Think" (astrology education, "Astrology Corrected" series #5 — VEIL pillar)
+- **Content pillars:** DRAW + CIPHER + VEIL
+- **Series progress:** "Cards People Get Wrong" 17/?? · "How Dyrne Works" 13/?? · "Rune Deep Dives" 9/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 5/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog posts = 12 derivative pieces
+- **Posting schedule:** Mon Sep 22 / Wed Sep 24 / Fri Sep 26
+- **Content calendar now extends through September 26, 2026**
+- **Total scripts:** 45 (batches 1-15)
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch15-2026-06-16.md`
 
 ---
 
