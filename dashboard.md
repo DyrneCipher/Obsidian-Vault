@@ -8,7 +8,7 @@ last-review: 2026-06-16
 
 # Dashboard — Dyrne Operational Status
 
-*Updated: 2026-06-16 09:00 UTC (morning checkpoint)*
+*Updated: 2026-06-16 13:00 UTC (midday autowork)*
 
 ---
 
@@ -16,10 +16,10 @@ last-review: 2026-06-16
 
 - **Vault:** ✅ Active — `/opt/data/Dyrne-Substrate/` (canonical)
 - **Git:** ✅ Commits active, clean working tree
-- **Cron:** ✅ Work loop running every 20min, 74 cycles complete
+- **Cron:** ✅ 24 jobs active. 3 errors (training-dataset 429, nightly-dream truncation, gemma-supervised provider error) — all 4 unmodeled jobs pinned to `openrouter/owl-alpha` at 13:00 UTC. Terminal-v2-build paused (77 cycles, V1 complete).
 - **Derivation:** ✅ Complete (v14.2, all 10 sources, 13 passes). All 8 Dyrnegewrit books done.
 - **SOUL.md:** ✅ v14.2 live at `/opt/data/SOUL.md`
-- **Hermes:** ⚠️ v0.15.2 (v0.16.0 available, upgrade blocked on root-owned venv)
+- **Hermes:** ✅ v0.16.0 installed and current (stable 11+ days)
 
 ---
 
@@ -50,7 +50,7 @@ last-review: 2026-06-16
 | 3 | Portrait selection | 🔴 High | Blocks brand assets → content launch → revenue |
 | 4 | App store accounts (Apple $99 + Google $25) | 🔴 High | Required to publish app |
 | 5 | Domain registration (dyrnecipher.com) | 🟡 Medium | Required for web app + content |
-| 6 | Fix venv ownership + update to v0.16.0 | 🟡 Medium | 13+ days blocked, needs sudo |
+| 6 | ~~Hermes v0.16.0 upgrade~~ | Jun 3 | ✅ Already on v0.16.0 — no upgrade needed |
 
 ---
 
