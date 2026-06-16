@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 75 complete)
+**Date:** 2026-06-16 (cycle 76 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -57,9 +57,11 @@
     37. **StreakCalendar Mobile + ChatScreen AI + Transit/Planetary Polish** ✅ Cycle 72
     38. **Weekly Challenges System** ✅ Cycle 73
     39. **i18n wiring: QuestionCalibrator, CipherTools, KeyManager, Correspondences** ✅ Cycle 74
-    40. **Today's Energy widget — Home screen daily snapshot: card+rune+planet+moon 2x2 grid, deterministic energy phrase generator (16 templates across 4 languages), clickable → DailyCard, deleted orphaned Profile.jsx** ✅ Cycle 75
-    41. Performance audit + orphaned screen sweep
-    42. Content production shift (filming, design assets, posting tools)
+### Cycle 75: Today's Energy widget ✅
+### Cycle 76: NatalChart.jsx full i18n wiring — 23 new translation keys (en/la/oe/ru), useI18n() hook, tr() calls for all UI strings (header, tabs, buttons, panels, nav), build verified ✅
+    41. ReadingOutput.jsx orphaned (not imported in App.jsx) — wire or remove
+    42. Landing.jsx i18n wiring (0 tr() calls)
+    43. Content production shift (filming, design assets, posting tools)
 
     ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
 - **Location:** `/opt/data/Dyrne-Substrate/dyrnegewrit/`
