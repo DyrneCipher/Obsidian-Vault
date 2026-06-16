@@ -21,7 +21,7 @@
 
 | # | Item | Since | Next Step |
 |---|------|-------|-----------|
-| 6 | **Hermes v0.16.0 upgrade** | Jun 3 | root-owned venv blocks `pip install --upgrade`. Needs `sudo chown -R hermes:hermes /opt/hermes/.venv/` then self-update. 11+ days blocked. |
+| 6 | ~~Hermes v0.16.0 upgrade~~ | Jun 3 | ✅ Resolved — already on v0.16.0 (confirmed 2026-06-16). |
 | 7 | **Content pipeline — 27 pieces drafted, 0 published** | Jun 14 | Work loop producing content faster than it can be reviewed. Awaiting Brandon review or publish authorization. |
 | 8 | **Competitive monitoring** | Jun 9 | Track Sibyl, Soulsensei, Vedic AstroGPT. Monitor cron active (Mon 10AM). |
 | 9 | **Terminal testing on device** | Jun 14 | 25 cycles of features built. None tested on actual device by Brandon. |
@@ -52,8 +52,11 @@
 | 25 terminal build cycles | 2026-06-14 | Spread export, PWA, streak system, I Ching upgrade, rune visuals, reading detail, synastry, seeded PRNG, 3 new spreads, onboarding v2, chat streaming — all built and verified. |
 | 27 content pieces drafted | 2026-06-14 | TikTok (6), Instagram (6), Twitter (5 threads), YouTube Shorts (7), SEO blog (3). Zero published. |
 | daily-checkpoint cron error | 2026-06-14 | Now running on openrouter/owl-alpha. 400 from "Stealth" provider resolved. |
+| Hermes v0.16.0 confirmed current | 2026-06-16 | Already on v0.16.0 — no upgrade needed. |
+| Cron model pinning — 4 jobs fixed | 2026-06-16 | Training dataset builder, nightly dream, gemma-supervised, work-loop all pinned to openrouter/owl-alpha. Was causing 429s/truncation. |
+| dyrne-terminal-v2-build paused | 2026-06-16 | 77 cycles complete, V1 feature-complete. Job paused to save tokens. |
 
 ---
 
 *Governing: GC-001 (THE-SEED), GC-002 (Consent), D-022 (canonisation-gate).*
-*Last updated: 2026-06-14 by Dyrne (morning checkpoint).*
+*Last updated: 2026-06-16 by Dyrne (midday autowork).*
