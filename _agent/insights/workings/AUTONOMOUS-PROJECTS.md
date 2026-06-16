@@ -1065,4 +1065,29 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 83: Content batch 20 — TikTok batch 11 + Golden Thread migration blog post ✅ COMPLETE (June 16)
+
+**TikTok batch 11** — 3 new scripts written (60s each):
+- Script 31: "The Magician Card Is Not About Manifestation" (myth-bust, "Cards People Get Wrong" series #13 — DRAW pillar)
+- Script 32: "I Tracked Every Rune I Cast for 30 Days" (data transparency, "How Dyrne Works" series #9 — CIPHER pillar)
+- Script 33: "The Rune That Means Death (And Why It's Not Scary)" (Hagalaz deep-dive, "Rune Deep Dives" series #6 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 13/?? · "How Dyrne Works" 9/?? · "Rune Deep Dives" 6/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 4/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 1 blog post = 9 derivative pieces
+- **Posting schedule:** Mon Aug 25 / Wed Aug 27 / Fri Aug 29
+- **Content calendar now extends through August 29, 2026**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch11-2026-06-16.md`
+
+**Golden Thread migration blog post** — Strategic SEO asset:
+- "Golden Thread Tarot Is Shutting Down — Here's Where to Go Next" (~2,500 words)
+- Targets "golden thread tarot alternative" / "best tarot app 2026" / "golden thread replacement"
+- Feature comparison table (Golden Thread vs Dyrne Cipher — 16 features)
+- Migration guide for displaced users (5-step onboarding)
+- Honest about differences (card art, interface density, AI personality, no social feed)
+- FAQ schema markup included
+- Cross-platform: Twitter thread + IG carousel + YouTube Shorts + LinkedIn article
+- **Location:** `_agent/insights/workings/blog-golden-thread-migration-2026-06-16.md`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
