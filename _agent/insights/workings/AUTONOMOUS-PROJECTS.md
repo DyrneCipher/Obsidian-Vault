@@ -1120,4 +1120,31 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 86: Dyrne Terminal — FocusMode i18n + mobile CSS class wiring ✅ (June 16)
+
+**Problem**: FocusMode.jsx (625 lines) had 29 `tr()` calls with translation keys that didn't exist in translations.js — all falling back to English regardless of language setting. Additionally, only 1 element had a className, so the existing mobile CSS rules (targeting `.timer-display`, `.timer-presets`, `.intention-input`, etc.) were never applied.
+
+**Translation keys added** (29 keys, en/la/oe/ru):
+- focusTitle, focusSubtitle, focusBack, focusStep1, focusIntentionLabel, focusIntentionPh, focusBegin
+- focusSessions, focusDone, focusTime, focusSettle, focusDeepen, focusSurface
+- focusHistory, focusCompletedLabel, focusTotal, focusNoSessions
+- focusPause, focusResume, focusEnd, focusSkip, focusSessionComplete
+- focusJournalPrompt, focusJournalPh, focusSaveNext, focusFullDuration, focusPartial, focusToday, focusYesterday
+
+**className attributes added** to FocusMode DOM elements:
+- `.focus-header` — top bar
+- `.focus-history-panel` — session history dropdown
+- `.session-history-item` — individual history entries
+- `.focus-content` — main content area
+- `.timer-presets` — preset buttons container
+- `.intention-input` — intention + journal textareas
+- `.focus-stats-row` — session/done/time stats
+- `.timer-display` — wrapped ProgressRing (both running + reflect phases)
+- `.focus-controls` — pause/end + save/skip button groups
+
+**Build verified** — 4.70s, 30 chunks, zero errors
+**Committed & pushed** — terminal `e94240e`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
