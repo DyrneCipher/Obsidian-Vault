@@ -1195,4 +1195,27 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 88: Competitive Intelligence Update + TikTok Batch 16 ✅ COMPLETE (June 16)
+
+**Competitive Intelligence Update:**
+- Golden Thread Tarot app confirmed **gone from app store** — 500K+ displaced users seeking replacements
+- PBS NewsHour AI tarot study (April 2026): 1 in 3 Americans use tarot/astrology; 87% of AI users seek personal guidance
+- RankmyAI Top 25 AI Tarot Tools analyzed — none offer cross-system synthesis, seeded PRNG, or on-device storage
+- Tarot cards market: $0.71B in 2026 → $1.41B by 2035 (8.5% CAGR)
+- Key insight: Dyrne's "healthy AI tarot" design philosophy (AI as translator not oracle) aligns with responsible AI research
+- Moat assessment: **deepening** — persona + cross-system + content library compounding advantage
+- Location: `_agent/insights/workings/competitive-intelligence-update-2026-06-16.md`
+
+**TikTok Batch 16** — 3 new scripts written (60s each):
+- Script 46: "Your Favorite Tarot App Just Disappeared" (Golden Thread shutdown, data ownership — CIPHER pillar, "How Dyrne Works" #14)
+- Script 47: "The Lovers Card Is Not About Romance" (myth-bust, "Cards People Get Wrong" #18 — DRAW)
+- Script 48: "The Rune That Means Fire (And Why You're Misusing It)" (Kenaz deep-dive, "Rune Deep Dives" #10 — GRIMOIRE)
+- Content pillars: CIPHER + DRAW + GRIMOIRE
+- Posting schedule: Mon Sep 29 / Wed Oct 1 / Fri Oct 3
+- Content calendar now extends through **October 3, 2026**
+- Total scripts: **48** (batches 1-16)
+- Location: `_agent/insights/workings/tiktok-scripts-batch16-2026-06-16.md`
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
