@@ -86,11 +86,11 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 30 scripts complete (batch 1-10), calendar through Aug 22
+- **TikTok:** 36 scripts complete (batch 1-12), calendar through Sep 5
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
-- **Blog/SEO:** 8+ posts complete
+- **Blog/SEO:** 9+ posts complete (including Golden Thread migration)
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
 - **Next:** Production shift — batch filming, design assets, posting tool setup
 
@@ -1087,6 +1087,21 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - FAQ schema markup included
 - Cross-platform: Twitter thread + IG carousel + YouTube Shorts + LinkedIn article
 - **Location:** `_agent/insights/workings/blog-golden-thread-migration-2026-06-16.md`
+
+---
+
+### Cycle 84: Content batch 21 — TikTok batch 12 ✅ COMPLETE (June 16)
+
+**TikTok batch 12** — 3 new scripts written (60s each):
+- Script 34: "The High Priestess Card Is Not About Intuition" (myth-bust, "Cards People Get Wrong" series #14 — DRAW pillar)
+- Script 35: "I Built a Tarot App That Doesn't Manipulate You" (ethical design, "How Dyrne Works" series #10 — CIPHER pillar)
+- Script 36: "The Rune That Controls Time (And Why It's Not What You Think)" (Kenaz deep-dive, "Rune Deep Dives" series #7 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 14/?? · "How Dyrne Works" 10/?? · "Rune Deep Dives" 7/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 4/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog posts = 10 derivative pieces
+- **Posting schedule:** Mon Sep 1 / Wed Sep 3 / Fri Sep 5
+- **Content calendar now extends through September 5, 2026**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch12-2026-06-16.md`
 
 ---
 
