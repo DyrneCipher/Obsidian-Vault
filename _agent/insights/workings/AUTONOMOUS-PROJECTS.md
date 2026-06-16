@@ -86,7 +86,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 24 scripts complete (batch 1-8), calendar through Aug 8
+- **TikTok:** 30 scripts complete (batch 1-10), calendar through Aug 22
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
@@ -1028,6 +1028,18 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 **Build verified** — passes `npm run build` cleanly (4.48s, 30 chunks)
 **Committed & pushed** — terminal `c26cb64`
+
+### Cycle 79: Content batch 19 — TikTok batch 10 ✅ COMPLETE (June 16)
+- **3 TikTok scripts written** — 30 total scripts ready to film
+  - Script 28: "Why Your Rising Sign Matters More Than Your Sun Sign" (astrology education, "Astrology Corrected" series #4 — VEIL pillar)
+  - Script 29: "I Pulled the Same Three Cards for a Week Straight" (seeded PRNG transparency, "Cards People Get Wrong" series #12 — DRAW pillar)
+  - Script 30: "The Rune That Protects You (And Why You're Not Using It)" (Othala deep-dive, "Rune Deep Dives" series #5 — GRIMOIRE pillar)
+- **Content pillars covered:** VEIL + DRAW + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 12/?? · "How Dyrne Works" 8/?? · "Rune Deep Dives" 5/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 4/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog posts = 10 derivative pieces
+- **Posting schedule:** Mon Aug 18 / Wed Aug 20 / Fri Aug 22
+- **Content calendar now extends through August 22, 2026**
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch10-2026-06-16.md`
 
 ### Cycle 78: Dyrne Terminal — i18n wiring for TransitCalendar, CardDetail, ThreadList ✅ (June 16)
 - **TransitCalendar.jsx** — Full i18n wiring (439 lines): added `useI18n()` hook + `tr()` calls for all UI strings including month names (12), day names (7), day tone labels (4), advice messages (5), aspect legend (5), moon phase names (8), section headers (5), button labels (2)
