@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 76 complete)
+**Date:** 2026-06-16 (cycle 77 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -59,8 +59,9 @@
     39. **i18n wiring: QuestionCalibrator, CipherTools, KeyManager, Correspondences** ✅ Cycle 74
 ### Cycle 75: Today's Energy widget ✅
 ### Cycle 76: NatalChart.jsx full i18n wiring — 23 new translation keys (en/la/oe/ru), useI18n() hook, tr() calls for all UI strings (header, tabs, buttons, panels, nav), build verified ✅
-    41. ReadingOutput.jsx orphaned (not imported in App.jsx) — wire or remove
-    42. Landing.jsx i18n wiring (0 tr() calls)
+### Cycle 77: Landing.jsx full i18n wiring — 38 new translation keys (en/la/oe/ru), useI18n() hook, tr() calls for all UI strings (hero, features, stats, differentiators, CTAs, footer), build verified ✅
+    41. ReadingOutput.jsx — already wired inline in Tarot.jsx (not orphaned, verified)
+    42. ~~Landing.jsx i18n wiring~~ ✅ Cycle 77
     43. Content production shift (filming, design assets, posting tools)
 
     ### 2. Dyrnegewrit (Knowledge Product) — COMPLETE
