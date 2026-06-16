@@ -1029,6 +1029,15 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 **Build verified** — passes `npm run build` cleanly (4.48s, 30 chunks)
 **Committed & pushed** — terminal `c26cb64`
 
+### Cycle 78: Dyrne Terminal — i18n wiring for TransitCalendar, CardDetail, ThreadList ✅ (June 16)
+- **TransitCalendar.jsx** — Full i18n wiring (439 lines): added `useI18n()` hook + `tr()` calls for all UI strings including month names (12), day names (7), day tone labels (4), advice messages (5), aspect legend (5), moon phase names (8), section headers (5), button labels (2)
+- **CardDetail.jsx** — Full i18n wiring (220 lines): tab labels (3), "REVERSED" badge, "Reversed Meaning" header, "Planet" section, "Hebrew Letter" section, "Position" section, "In This Position" section, "no reading context" message
+- **ThreadList.jsx** — Complete rewrite with i18n (360 lines): title, empty state, reading count, span/rev stats, open button, top cards/runes sections, create modal (name/desc placeholders, color/icon pickers, cancel/create buttons), delete confirmation (title, description, keep/delete buttons)
+- **translations.js** — 68 new i18n keys across all 4 languages (en/la/oe/ru): transitCalendar*, cd* (CardDetail), thread* (ThreadList), month*, day* (shared calendar), moon* (shared moon phases)
+- **Build verified** — passes `npm run build` cleanly (4.45s, 30 chunks)
+- **Committed & pushed** — terminal `b1812ec`
+- **Remaining screens without i18n**: ProfilesScreen, ReadingOutput, SpreadDesigner, SpreadEditor, TarotLearning, ThreadDetail (6 screens)
+
 ---
 
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
