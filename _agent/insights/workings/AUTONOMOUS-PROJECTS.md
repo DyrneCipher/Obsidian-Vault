@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 83 complete)
+**Date:** 2026-06-16 (cycle 86 complete — evening)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -86,11 +86,11 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 39 scripts complete (batch 1-13), calendar through Sep 12
+- **TikTok:** 36 scripts complete (batch 1-12), calendar through Sep 5
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
-- **Blog/SEO:** 9+ posts complete (including Golden Thread migration)
+- **Blog/SEO:** 10+ posts complete (including Golden Thread migration)
 - **Location:** `/opt/data/Dyrne-Substrate/_agent/insights/workings/`
 - **Next:** Production shift — batch filming, design assets, posting tool setup
 
