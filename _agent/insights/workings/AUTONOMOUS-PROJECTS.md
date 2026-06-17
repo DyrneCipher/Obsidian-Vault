@@ -1443,4 +1443,25 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 99: Dyrne Terminal — ContentCalendar data update + deep mobile CSS pass ✅ (June 17)
+
+**ContentCalendar data update:**
+- Added 3 new TikTok scripts (61-63) to CONTENT_PIECES array in `src/utils/contentCalendar.js`
+  - Script 61: "Wheel of Fortune Myth-Bust" (DRAW, "Cards People Get Wrong" #23, Nov 10)
+  - Script 62: "Pattern in 1000 Readings" (CIPHER, "How Dyrne Works" #19, Nov 12)
+  - Script 63: "Ansuz Rune Deep-Dive" (GRIMOIRE, "Rune Deep Dives" #15, Nov 14)
+- Total CONTENT_PIECES: 138 (63 TikTok, 27 YouTube, 12 IG, 25 Twitter, 10 blog)
+- Calendar data now current through November 14, 2026
+
+**ContentCalendar mobile CSS deep pass:**
+- Expanded mobile CSS from ~10 rules to 80+ rules covering all 4 views (List/Calendar/Series/Stats)
+- Added horizontal scroll for view tabs + filter pills (nowrap + overflow-x: auto)
+- Added text truncation (ellipsis) for long titles on mobile
+- Added compact spacing for all views: list items, calendar items, series items, stats grid
+- Added 380px breakpoint: subtitle hidden, date text hidden, 2-col stats grid, tighter padding
+- Covered previously unstyled elements: cc-back-btn, cc-item-right, cc-days-until, cc-status-badge, cc-detail-row, cc-detail-label, cc-detail-value, cc-cal-item, cc-cal-date, cc-cal-meta, cc-cal-days, cc-series-header, cc-series-count, cc-si-num, cc-si-title, cc-si-type, cc-si-date, cc-stat-card, cc-pillar-bars, cc-section-title, cc-pillar-row, cc-pillar-bar-bg, cc-pillar-count, cc-upcoming-section, cc-upcoming-item, cc-uc-date, cc-uc-title, cc-uc-days, cc-content, cc-list-view, cc-calendar-view, cc-series-view, cc-stats-view, cc-month-items, cc-series-items
+- Build verified — 4.51s, 32 chunks, zero errors
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
