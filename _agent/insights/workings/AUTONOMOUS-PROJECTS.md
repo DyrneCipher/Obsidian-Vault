@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-16 (cycle 91 complete — night)
+**Date:** 2026-06-17 (cycle 92 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -86,7 +86,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 51 scripts complete (batch 1-17), calendar through Oct 10
+- **TikTok:** 54 scripts complete (batch 1-18), calendar through Oct 17
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
@@ -1299,6 +1299,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 **Build verified** — 4.75s, 30 chunks, DailyOracleScreen chunk created
 **Committed & pushed** — terminal `cd3f2bb`
+
+---
+
+### Cycle 92: Content batch 26 — TikTok batch 18 ✅ COMPLETE (June 17)
+
+**TikTok batch 18** — 3 new scripts written (60s each):
+- Script 52: "The Judgement Card Is Not About the Apocalypse" (myth-bust, "Cards People Get Wrong" series #20 — DRAW pillar)
+- Script 53: "I Read Tarot for 100 Days Here's What I Learned About AI" (data transparency, "How Dyrne Works" series #16 — CIPHER pillar)
+- Script 54: "The Rune That Means Harvest (And Why You Keep Ignoring It)" (Jera deep-dive, "Rune Deep Dives" series #12 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 20/?? · "How Dyrne Works" 16/?? · "Rune Deep Dives" 12/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 5/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 1 YouTube Shorts + 1 blog post seed = 8 derivative pieces
+- **Posting schedule:** Mon Oct 13 / Wed Oct 15 / Fri Oct 17
+- **Content calendar now extends through October 17, 2026**
+- **Total scripts:** 54 (batches 1-18)
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch18-2026-06-17.md`
 
 ---
 
