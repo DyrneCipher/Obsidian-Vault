@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-17 (cycle 92 complete)
+**Date:** 2026-06-17 (cycle 95 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -1346,5 +1346,43 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Location:** `_agent/insights/workings/tiktok-scripts-batch19-2026-06-17.md`
 
 ---
+
+### Cycle 95: Dyrne Terminal — Soundscape (Full-Screen Ambient Audio) ✅ (June 17)
+
+**New `src/utils/soundscape.js`** — Procedural Web Audio API engine (371 lines):
+- 6 ambient layers: drone (deep harmonic pad), rain (filtered noise), fire (crackling), wind (sweeping), crystal (ethereal tones), void (sub-bass pulse)
+- Zero external dependencies, zero audio files — pure synthesis
+- Layer crossfade, volume control, localStorage mute persistence
+
+**New `src/screens/Soundscape.jsx`** — Full-screen ambient audio experience (280 lines):
+- Particle visualizer canvas with layer-colored particles
+- Now Playing panel with animated play/pause button + layer-colored glow
+- 6-layer selector grid with icons + i18n labels
+- Volume slider with percentage display
+- Visualizer toggle (on/off)
+- Info section explaining procedural audio
+- Full i18n: 10 new translation keys (scPlaying, scPaused, scChooseLayer, scVisualizerOn, scVisualizerOff, scInfo, scSoundscape, scSoundscapeDesc + existing scDrone/scRain/scFire/scWind/scCrystal/scVoid)
+- Mobile responsive: 2-col layer grid ≤600px, compact ≤380px
+
+**New `src/screens/SoundscapeMini.jsx`** — Floating mini-player (145 lines):
+- Collapsible: tap icon to expand, shows layer selector + volume + play/pause
+- Fixed position bottom-right, z-index 9000
+- Glowing border when playing
+
+**App.jsx** — Added `Soundscape` lazy import, `soundscape` to isFullScreen array + title + render case
+
+**Home.jsx** — Added ♪ Soundscape tool card (after Cipher Key, before Focus Mode)
+
+**translations.js** — Fixed `oeg` → `oe` typo in scFire key; added 10 new i18n keys
+
+**index.css** — 80 lines: soundscape-screen, now-playing transitions, play-btn hover/active, layer-btn hover, volume slider thumb, visualizer fade, pulse animation
+
+**mobile.css** — 48 lines: 600px (2-col layers, compact padding), 380px (smaller cards/text)
+
+**Build verified** — 4.19s, 31 chunks, Soundscape chunk: 11.06 kB / 3.59 kB gzipped
+**Committed & pushed** — terminal `66dd8a7`
+
+---
+
 
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
