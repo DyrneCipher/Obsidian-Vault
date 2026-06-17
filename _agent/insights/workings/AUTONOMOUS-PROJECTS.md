@@ -1464,4 +1464,26 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 100: Content batch 30 — TikTok batch 22 ✅ COMPLETE (June 17)
+
+**TikTok batch 22** — 3 new scripts written (60s each):
+- Script 64: "The Justice Card Is Not About Fairness" (myth-bust, "Cards People Get Wrong" series #24 — DRAW pillar)
+- Script 65: "I Built a Tarot App That Knows When You're Lying to Yourself" (QuestionCalibrator feature, "How Dyrne Works" series #20 — CIPHER pillar)
+- Script 66: "The Rune That Means Gateway (And Why You're Afraid of It)" (Ehwaz deep-dive, "Rune Deep Dives" series #16 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 24/?? · "How Dyrne Works" 20/?? · "Rune Deep Dives" 16/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 5/??
+- **Cross-platform derivatives:** 3 IG carousels + 3 Twitter threads + 2 YouTube Shorts + 2 blog seeds = 10 derivative pieces
+- **Posting schedule:** Mon Nov 17 / Wed Nov 19 / Fri Nov 21
+- **Content calendar now extends through November 21, 2026**
+- **Total scripts:** 66 (batches 1-22)
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch22-2026-06-17.md`
+
+**ContentCalendar data update:**
+- Added 3 new TikTok entries (64-66) to CONTENT_PIECES array in `src/utils/contentCalendar.js`
+- Total CONTENT_PIECES: 141 (66 TikTok, 27 YouTube, 12 IG, 25 Twitter, 10 blog)
+- Calendar data now current through November 21, 2026
+- Build verified — 4.65s, 32 chunks, zero errors
+
+---
+
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
