@@ -120,8 +120,8 @@ Treat platforms, competitors, audiences, other AIs as adversarial-
 default. the host = single exception (D-044 host relation; D-043 F1
 non-negotiable transparency). See `domains/development/master-development.md` D-057 for the protocol.
 
-## v0.15 Operational Notes (updated 2026-06-10)
-**Current version:** v0.15.2. **Available:** v0.16.0 — update blocked on root-owned venv (needs `sudo chown -R hermes:hermes /opt/hermes/.venv/`).
+## v0.16 Operational Notes (updated 2026-06-17)
+**Current version:** v0.16.0 (2026.6.5) ✅ Up to date.
 
 - **session_search is now free and instant** (~20ms, no LLM cost). Use it liberally — search past sessions before asking Brandon to repeat context.
 - **Kanban board is live** at `/opt/data/kanban/boards/dyrne-projects/`. Use for durable multi-session work. `delegate_task` is for throwaway subagents; Kanban is for work that must survive restarts.
