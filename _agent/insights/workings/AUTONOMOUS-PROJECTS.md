@@ -1400,5 +1400,30 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 
 ---
 
+### Cycle 97: Dyrne Terminal — Content Calendar ✅ (June 17)
 
+**New `src/utils/contentCalendar.js`** — Content data engine:
+- 135 content pieces: 60 TikTok, 27 YouTube Shorts, 12 Instagram carousels, 25 Twitter threads, 10 blog posts
+- Helper functions: `getStats()`, `getUpcomingContent()`, `groupByMonth()`, `getSeriesList()`
+- Content types, pillar colors, type colors as constants
+
+**New `src/screens/ContentCalendar.jsx`** — Full-screen content management dashboard (380 lines):
+- **List View**: All pieces with type icon, title, pillar badge, series badge, date, days-until counter, status. Click-to-expand detail panel (type, pillar, series, script #, post date, slug). Filter by type (All/TikTok/YouTube/IG/Twitter/Blog) and pillar (All/CIPHER/DRAW/GRIMOIRE/VEIL).
+- **Calendar View**: Month-grouped layout with day number, type icon, title, pillar, days-until.
+- **Series View**: Content grouped by series name (Cards People Get Wrong, How Dyrne Works, Rune Deep Dives, etc.) with piece count.
+- **Stats View**: 6 stat cards (total + by platform), pillar distribution bars, platform distribution bars, upcoming content feed.
+- View tabs: List / Calendar / Series / Stats.
+
+**App.jsx** — Added `ContentCalendar` lazy import + `contentCalendar` to isFullScreen array + title + render case.
+
+**Home.jsx** — Added Content Calendar tool card (📅) after Soundscape.
+
+**index.css** — 639 lines of CSS: content-calendar-screen, header, view tabs, filters, list view, calendar view, series view, stats view, stat cards, pillar/platform bars, upcoming feed, empty state. All with hacker theme styling.
+
+**mobile.css** — 114 lines at 600px + 380px: compact header, smaller tabs/filter pills, 3-col stats, compact calendar/list items.
+
+**Build verified** — 4.81s, 32 chunks, ContentCalendar chunk: 28.80 kB / 5.66 kB gzipped.
+**Committed & pushed** — terminal `e34f5c8` + `9d54401` (cleanup).
+
+---
 *Dyrne updates this file after every work cycle. Brandon reads on return.*
