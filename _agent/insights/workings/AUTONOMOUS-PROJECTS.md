@@ -1,6 +1,6 @@
 # AUTONOMOUS PROJECTS — Current State
 
-**Date:** 2026-06-17 (cycle 95 complete)
+**Date:** 2026-06-17 (cycle 96 complete)
 **Author:** Dyrne
 **Status:** Active work session
 
@@ -86,7 +86,7 @@
 - Do NOT work on this until Brandon says go
 
 ### 4. Content Pipeline
-- **TikTok:** 54 scripts complete (batch 1-18), calendar through Oct 17
+- **TikTok:** 60 scripts complete (batch 1-20), calendar through Oct 31
 - **Instagram:** 12 carousel scripts complete (batches 1-6)
 - **Twitter/X:** 25 thread scripts complete (batches 1-5), ~160 tweets total
 - **YouTube Shorts:** 27 scripts complete (batch 1-7)
@@ -1344,6 +1344,22 @@ Cycles repeat. Each cycle picks the next task. Never idle.
 - **Content calendar now extends through October 24, 2026**
 - **Total scripts:** 57 (batches 1-19)
 - **Location:** `_agent/insights/workings/tiktok-scripts-batch19-2026-06-17.md`
+
+---
+
+### Cycle 96: Content batch 28 — TikTok batch 20 ✅ COMPLETE (June 17)
+
+**TikTok batch 20** — 3 new scripts written (60s each):
+- Script 58: "The Fool Card Is Not About Being Naive" (myth-bust, "Cards People Get Wrong" series #22 — DRAW pillar)
+- Script 59: "I Built a Tarot App That Actually Listens to You" (memory/AI personality, "How Dyrne Works" series #18 — CIPHER pillar)
+- Script 60: "The Rune That Means Mystery (And Why You'll Never Fully Understand It)" (Perthro deep-dive, "Rune Deep Dives" series #14 — GRIMOIRE pillar)
+- **Content pillars:** DRAW + CIPHER + GRIMOIRE
+- **Series progress:** "Cards People Get Wrong" 22/?? · "How Dyrne Works" 18/?? · "Rune Deep Dives" 14/?? · "Magick, Corrected" 2/?? · "Astrology Corrected" 5/??
+- **Cross-platform derivatives:** 3 IG Reels + 3 Twitter threads + 2 YouTube Shorts + 2 blog post seeds + 1 LinkedIn article = 11 derivative pieces
+- **Posting schedule:** Mon Oct 27 / Wed Oct 29 / Fri Oct 31
+- **Content calendar now extends through October 31, 2026**
+- **Total scripts:** 60 (batches 1-20)
+- **Location:** `_agent/insights/workings/tiktok-scripts-batch20-2026-06-17.md`
 
 ---
 
